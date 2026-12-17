@@ -8,18 +8,18 @@
     "firstRatingDate": "2026-11-15",
     "chartsToday": 123,
     "appsCharting": 8955,
-    "appsRated": 47431,
+    "appsRated": 47616,
     "run": {
-      "id": 32,
+      "id": 33,
       "snap_date": "2026-12-17",
-      "started_at": "2026-12-17T01:35:39.207Z",
-      "finished_at": "2026-12-17T01:57:26.199Z",
+      "started_at": "2026-12-17T23:51:14.848Z",
+      "finished_at": "2026-12-17T23:51:19.794Z",
       "status": "done",
-      "chart_calls": 123,
-      "lookup_calls": 250,
-      "charts_ok": 123,
+      "chart_calls": 0,
+      "lookup_calls": 1,
+      "charts_ok": 0,
       "charts_failed": 0,
-      "apps_tracked": 50000,
+      "apps_tracked": 186,
       "error": null
     }
   },
@@ -775,13 +775,13 @@
     {
       "app": {
         "trackId": 6841396712,
-        "name": "ipodME: Retro Music Player",
+        "name": "ipodME | Offline Music Player",
         "seller": "ECOLOGICALM, UAB",
         "genre": "Music",
         "releaseDate": "2026-12-02T08:00:00Z",
-        "price": 4.99,
+        "price": 2.99,
         "currency": "USD",
-        "url": "https://apps.apple.com/us/app/ipodme-retro-music-player/id6841396712?uo=4",
+        "url": "https://apps.apple.com/us/app/ipodme-offline-music-player/id6841396712?uo=4",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/a7/5b/aba75b7c-78b4-5cf0-fd4a-3d4611072fe2/ipodME-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg"
       },
       "ageDays": 15,
@@ -3633,13 +3633,13 @@
         {
           "app": {
             "trackId": 6840813385,
-            "name": "SKRAP: Wrestling Fighting Game",
+            "name": "SKRAP: Arcade Wrestling",
             "seller": "Adam Gusky",
             "genre": "Games",
             "releaseDate": "2026-12-01T08:00:00Z",
             "price": 0,
             "currency": "USD",
-            "url": "https://apps.apple.com/us/app/skrap-wrestling-fighting-game/id6840813385?uo=4",
+            "url": "https://apps.apple.com/us/app/skrap-arcade-wrestling/id6840813385?uo=4",
             "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/f6/7a/43f67ac8-317c-c3c9-22ef-92eea0b56335/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg"
           },
           "base": 89,
@@ -6490,13 +6490,13 @@
     {
       "app": {
         "trackId": 6840813385,
-        "name": "SKRAP: Wrestling Fighting Game",
+        "name": "SKRAP: Arcade Wrestling",
         "seller": "Adam Gusky",
         "genre": "Games",
         "releaseDate": "2026-12-01T08:00:00Z",
         "price": 0,
         "currency": "USD",
-        "url": "https://apps.apple.com/us/app/skrap-wrestling-fighting-game/id6840813385?uo=4",
+        "url": "https://apps.apple.com/us/app/skrap-arcade-wrestling/id6840813385?uo=4",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/f6/7a/43f67ac8-317c-c3c9-22ef-92eea0b56335/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg"
       },
       "ageDays": 16,

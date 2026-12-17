@@ -4,8 +4,8 @@ Apps gaining fast on the App Store, from daily snapshots of Apple's public top c
 
 ## Coverage
 
-- Snapshot run: **done**. 123 charts fetched; rating counts of 50,000 apps in 250 Lookup calls.
-- Today: 123 charts (top 100 each; Top Free, Top Paid, Top Grossing; all apps plus 40 genres) with 8,955 distinct apps; rating counts for 47,431 apps.
+- Snapshot run: **done**. 0 charts fetched; rating counts of 186 apps in 1 Lookup calls.
+- Today: 123 charts (top 100 each; Top Free, Top Paid, Top Grossing; all apps plus 40 genres) with 8,955 distinct apps; rating counts for 47,616 apps.
 - History: chart snapshots on 32 days since 2026-11-15; rating snapshots on 32 days since 2026-11-15. Apple keeps no history, so 7- and 30-day comparisons fill in as snapshots accumulate.
 - Tracked for ratings: apps in any chart in the last 60 days and apps from the new-apps reports of the last 30 days. An app outside every top 100 that the daily scan didn't list is not covered.
 - Rating counts stand in for downloads (only a small share of users rate). They are per storefront and Apple updates them with a lag of up to a day.
@@ -50,7 +50,7 @@ Released in the last 30 days and in at least one top chart today. Overall charts
 | 32 | [Tiles Survive!](https://apps.apple.com/us/app/tiles-survive/id6738109752?uo=4) | Games | 2026-11-17 | #12 Top Free · Games: Role Playing | 4 | 35,719 |
 | 33 | [Daily Dive Game](https://apps.apple.com/us/app/daily-dive-game/id6845081374?uo=4) | Games | 2026-12-10 | #12 Top Free · Games: Trivia | 2 | 0 |
 | 34 | [The Last Road](https://apps.apple.com/us/app/the-last-road/id6842523428?uo=4) | Games | 2026-12-04 | #13 Top Paid · Games: Role Playing | 2 | 0 |
-| 35 | [ipodME: Retro Music Player](https://apps.apple.com/us/app/ipodme-retro-music-player/id6841396712?uo=4) | Music | 2026-12-02 | #13 Top Paid · Music | 1 | 2 |
+| 35 | [ipodME \| Offline Music Player](https://apps.apple.com/us/app/ipodme-offline-music-player/id6841396712?uo=4) | Music | 2026-12-02 | #13 Top Paid · Music | 1 | 2 |
 | 36 | [Put Out The Sun!](https://apps.apple.com/us/app/put-out-the-sun/id6845463976?uo=4) | Entertainment | 2026-12-11 | #13 Top Paid · Entertainment | 1 | 3 |
 | 37 | [Go Go Flight](https://apps.apple.com/us/app/go-go-flight/id6827442299?uo=4) | Games | 2026-11-19 | #14 Top Paid · Games: Puzzle | 2 | 3 |
 | 38 | [PropHatCat Sky Simulation](https://apps.apple.com/us/app/prophatcat-sky-simulation/id6831883176?uo=4) | Travel | 2026-11-25 | #14 Top Paid · Travel | 1 | 15 |
@@ -199,7 +199,7 @@ Compared with 2026-12-10 (7 days back). Sorted by growth: new ratings ÷ the ear
 | 10 | [Halo: GPS Dog Fence](https://apps.apple.com/us/app/halo-gps-dog-fence/id6746632522?uo=4) | Lifestyle | 131 | 407 | +276 | +211% | 4.6 | — |
 | 11 | [A Button](https://apps.apple.com/us/app/a-button/id6833645852?uo=4) | Games | 50 | 257 | +207 | +207% | 4.1 | #20 Top Free · Games: Simulation |
 | 12 | [Light Wars AR: Laser Tag Party](https://apps.apple.com/us/app/light-wars-ar-laser-tag-party/id6508168951?uo=4) | Games | 190 | 562 | +372 | +196% | 4.7 | #1 Top Free · Games: Action |
-| 13 | [SKRAP: Wrestling Fighting Game](https://apps.apple.com/us/app/skrap-wrestling-fighting-game/id6840813385?uo=4) | Games | 89 | 281 | +192 | +192% | 4.8 | #49 Top Free · Games: Sports |
+| 13 | [SKRAP: Arcade Wrestling](https://apps.apple.com/us/app/skrap-arcade-wrestling/id6840813385?uo=4) | Games | 89 | 281 | +192 | +192% | 4.8 | #49 Top Free · Games: Sports |
 | 14 | [ReelTrek](https://apps.apple.com/us/app/reeltrek/id6824844859?uo=4) | Lifestyle | 205 | 596 | +391 | +191% | 4.7 | #75 Top Free · Lifestyle |
 | 15 | [DynoRacer: Racing & Car Tuning](https://apps.apple.com/us/app/dynoracer-racing-car-tuning/id6837690327?uo=4) | Games | 0 | 188 | +188 | +188% | 5.0 | #10 Top Grossing · Games: Racing |
 | 16 | [Hexa Word!](https://apps.apple.com/us/app/hexa-word/id6820968108?uo=4) | Games | 5,267 | 14,458 | +9,191 | +175% | 4.9 | #1 Top Free · Games: Word |
@@ -339,7 +339,7 @@ Released in the last 30 days with at least 20 ratings, by ratings per day since 
 | 36 | [Playout: Get Rewarded](https://apps.apple.com/us/app/playout-get-rewarded/id6839538233?uo=4) | Entertainment | 2026-12-11 | 112 | 18.7 | 4.7 | #51 Top Free · Entertainment |
 | 37 | [Super C80: Epic Synth + MPE](https://apps.apple.com/us/app/super-c80-epic-synth-mpe/id6830418753?uo=4) | Music | 2026-12-04 | 239 | 18.4 | 4.9 | #27 Top Paid · Music |
 | 38 | [Dynasty Bowl: Retro Football](https://apps.apple.com/us/app/dynasty-bowl-retro-football/id6832334356?uo=4) | Games | 2026-12-05 | 212 | 17.7 | 4.8 | #54 Top Free · Games: Sports |
-| 39 | [SKRAP: Wrestling Fighting Game](https://apps.apple.com/us/app/skrap-wrestling-fighting-game/id6840813385?uo=4) | Games | 2026-12-01 | 281 | 17.6 | 4.8 | #49 Top Free · Games: Sports |
+| 39 | [SKRAP: Arcade Wrestling](https://apps.apple.com/us/app/skrap-arcade-wrestling/id6840813385?uo=4) | Games | 2026-12-01 | 281 | 17.6 | 4.8 | #49 Top Free · Games: Sports |
 | 40 | [Soul Stealer : Devouring Blade](https://apps.apple.com/us/app/soul-stealer-devouring-blade/id6835444082?uo=4) | Games | 2026-11-24 | 384 | 16.7 | 4.6 | #52 Top Grossing · Games: Action |
 | 41 | [الجون - Al Joon](https://apps.apple.com/us/app/%D8%A7%D9%84%D8%AC%D9%88%D9%86-al-joon/id6825665662?uo=4) | Games | 2026-12-01 | 258 | 16.1 | 4.7 | — |
 | 42 | [Coral Relics: Reef Mahjong](https://apps.apple.com/us/app/coral-relics-reef-mahjong/id6836245193?uo=4) | Games | 2026-11-19 | 445 | 15.9 | 4.8 | — |
