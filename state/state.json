@@ -1,21 +1,21 @@
 {
   "frontier": {
     "max_hit_id": 6843060911,
-    "observed_at": "2026-12-18T11:25:03.351Z"
+    "observed_at": "2026-12-19T10:52:29.375Z"
   },
   "lastRun": {
-    "id": 45,
-    "run_date": "2026-12-18",
+    "id": 46,
+    "run_date": "2026-12-19",
     "status": "done",
     "phase": "rescan",
-    "calls": 5807,
-    "hits": 208,
-    "new_releases": 198,
+    "calls": 5808,
+    "hits": 228,
+    "new_releases": 220,
     "next_id": 6842320910,
-    "finished_at": "2026-12-18T16:43:43.649Z",
+    "finished_at": "2026-12-19T16:11:07.883Z",
     "error": null
   },
-  "reportDate": "2026-12-18",
-  "newApps": 201,
-  "updatedAt": "2026-12-18T16:43:43.649Z"
+  "reportDate": "2026-12-19",
+  "newApps": 221,
+  "updatedAt": "2026-12-19T16:11:07.883Z"
 }
