@@ -1,0 +1,1322 @@
+[
+  {
+    "track_id": 6842861154,
+    "name": "AresLink",
+    "seller_name": "Vincenzo Valvano",
+    "primary_genre": "Productivity",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-25T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/areslink/id6842861154?uo=4",
+    "bundle_id": "com.areslink.AresLink",
+    "description": "AresLink brings your company's computers to your iPhone and iPad: see them, control them with your fingers and fix a problem even when you are out of the office. And when you are the one who needs help, show your device's screen to the person assisting you.\n\nCONNECT TO A COMPUTER\n• Type the computer's ID, or pick it from your recent connections or from your company's address book, sorted by organization and site.\n• Works with Windows, Mac and Linux computers and with Android devices running AresLink.\n• Your finger works as a trackpad, or you tap right where you want to click. Scroll and zoom with two fingers; a two-finger tap is a right click.\n• Above the keyboard you find the keys it lacks: Esc, Tab, Ctrl, Alt, Shift, Win, the arrow keys and F1 to F12. Ctrl+Alt+Del and other key combinations are one tap away.\n• Hear the computer's sound, share text through the clipboard, send and receive files, and write messages to the person at the computer.\n• Where the computer allows it, you can restart it, block the mouse and keyboard of the person there and, on Windows, black out the screen while you work.\n\nSHOW THE SCREEN OF YOUR iPHONE OR iPAD\n• On the \"This iPhone\" page (\"This iPad\" on iPad), tap \"Share the screen\" and read the ID and the one-time password aloud to the person helping you.\n• They see your screen, hear the sound of your apps and guide you by voice. Nobody can touch your device remotely.\n• You always see who is connected, with the name and company attested by the AresLink server, and you can end the connection, report abuse or stop sharing at any time.\n• The one-time password changes every time you share. You need no account to show your screen.\n\nSECURITY\n• Every session is end-to-end encrypted: screen, input, files, clipboard and sound, even when the connection goes through a relay server.\n• The keys of each session come from X-Wing, which combines X25519 and ML-KEM-768, designed to resist even a quantum computer. Data is encrypted with ChaCha20-Poly1305.\n• AresLink remembers the identity of every computer and warns you if it changes.\n• The person at the computer always has the last word: getting in takes the computer's password or the approval of whoever is there.\n\nGOOD TO KNOW\n• Connecting to a computer requires an AresLink account of your company.\n• Connecting requires iOS or iPadOS 15 or later; showing your screen requires iOS or iPadOS 27 or later.\n• AresLink speaks English, Italian, German and Spanish."
+  },
+  {
+    "track_id": 6842947131,
+    "name": "Battery Monitor – boatsync",
+    "seller_name": "Lorenz Pinck",
+    "primary_genre": "Utilities",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-25T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/battery-monitor-boatsync/id6842947131?uo=4",
+    "bundle_id": "cloud.boatsync.battery",
+    "description": "Battery Monitor shows state of charge, current, voltage and time left of your lithium batteries on board or in your camper – directly via Bluetooth, no cloud, no account.\n\n• Detects many batteries automatically: JBD/Xiaoxiang (incl. Liontron, Fritz Berger, Supervolt), LiTime/Redodo, Power Queen, Daly, JK BMS, Offgridtec, WhisperPower\n• Victron: SmartShunt, BMV, lithium batteries, Lynx Smart BMS, Phoenix inverters and MultiPlus via Instant Readout\n• Cell voltages, temperatures, charge cycles\n• History from 10 minutes to 7 days with events like charging started, fully charged, new charge cycle\n• Multiple batteries, sorted by boat or vehicle\n• Red night mode for night sailing\n• Battery not supported? Send us a diagnosis with one tap\n\nThe app only reads values and never changes anything on your devices.\n\nAll readings are provided without guarantee. The app does not replace fuses, a BMS or alarm systems."
+  },
+  {
+    "track_id": 6842810476,
+    "name": "BoughtIt: Warranty Tracker",
+    "seller_name": "Daniel Yevlanov",
+    "primary_genre": "Productivity",
+    "price": 4.99,
+    "currency": "USD",
+    "release_date": "2026-12-25T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/boughtit-warranty-tracker/id6842810476?uo=4",
+    "bundle_id": "com.danielyevlanov.WarrantyVault",
+    "description": "Bought a fridge, a TV or headphones, and a year later the receipt is gone? BoughtIt keeps every receipt in one place and reminds you before a warranty runs out.\n\n• Quick scan: snap the receipt, and the item, store, date and total fill in for you\n• Reminders: 30 days and 7 days before a warranty expires\n• Every receipt: even purchases without a warranty, with fast search\n• Your currency: dollars, pounds, euros and more\n• Widget: the next warranty to expire, right on your Home Screen\n• Share as PDF or image: ready to send to the store or repair shop\n\nPrivate by design: everything stays on your device and in your own private iCloud. No account, no ads, no tracking.\n\nPay once and get everything. No subscription, no in-app purchases, no limits."
+  },
+  {
+    "track_id": 6842655593,
+    "name": "Warranty Sage: Receipt Vault",
+    "seller_name": "Christos Dematas",
+    "primary_genre": "Productivity",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-25T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/warranty-sage-receipt-vault/id6842655593?uo=4",
+    "bundle_id": "com.warrantysage",
+    "description": "Your warranties, on your device, with no account to lose.\n\nWarranty Sage keeps receipts and warranties on the iPhone or iPad you carry. Add an item at the till, set how long the warranty runs, and get a reminder before it ends. There is no sign-up screen between you and your own receipts: install, add the first item, done. Sign in later if you want a backup, or never.\n\nNO SIGN-UP WALL\nThe whole vault works before any account exists. Items, photos, reminders, search, the calendar and every export run on your device, with no signal and no email address.\n\nADD AN ITEM ONCE\nPhotograph the receipt and the product, or pick the photos from your library. Enter the name, store, price and purchase date. Pick a warranty length: 6 months, 1, 2, 3, 5 or 10 years, lifetime, or a custom number of months. Add a serial number and a note when they will help a later claim.\n\nREMINDERS\nEach item gets one reminder, 30 days before the warranty ends. Set it to 7, 30 or 90 days on any item. Lifetime items stay quiet.\n\nTHE VAULT\nSearch by name or store. Sort by what runs out first. Each item shows whether it is active, expiring or expired, and expired items move to an Archive on their own.\n\nCALENDAR\nSee every expiry on a month grid, or export them all as a standard calendar file that Calendar and other calendar apps can read. Export again after a change and the entries update instead of doubling up.\n\nCLAIM PDF\nShare any item as a PDF with its details and photos, ready to hand to a shop or an insurer.\n\nSCAN A RECEIPT\nSign in and you can photograph a receipt to prefill the form. The purchase date, the total and the serial number come back as marked guesses you confirm field by field; the store name is left for you to type. The image is sent to be read and then discarded, never stored and never logged. Accounts get 10 scans a month.\n\nCLOUD BACKUP AND SYNC: FREE, AND OFF UNTIL YOU SIGN IN\nSign in with Apple or with Google and your vault mirrors to storage we run: lose the device, sign in on a new one, and your items come back. Sync, photo backup and a second device cost nothing. Your device always holds the original, so losing the account loses the mirror, never the vault. Every account gets 100 MB of cloud photo storage, which holds an ordinary vault photographed from every angle. Over that, new photos stay on the device and the app tells you so. Nothing already uploaded is ever removed.\n\nA DOOR OUT\nExport the whole vault as a single zip file whenever you like, signed in or not, and restore it on any device. Restore checks every file before it replaces anything. Delete your account from inside the app; the vault on your device stays.\n\nPRIVATE BY DEFAULT\nSigned out, nothing leaves your device: Warranty Sage makes no network calls of its own. No ads, no ad code, no analytics, no trackers, no crash reporters.\n\nPERMISSIONS\nCamera and photos, asked for only when you add a photo. Notifications, for the reminders.\n\nDARK MODE\nFollow the system theme, or set light or dark yourself.\n\nPRICE\nFree, with no subscription, no in-app purchases, no ads and no cap on how many items you keep. Cloud backup, sync and receipt scanning are free with a sign-in.\n\nBuilt for iPhone and iPad, by a developer who answers email: christos@sudo-ezekiel.com"
+  },
+  {
+    "track_id": 6842929257,
+    "name": "GCP Exam Prep 2027",
+    "seller_name": "NEURAL NETWORK",
+    "primary_genre": "Education",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-25T02:07:19Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/gcp-exam-prep-2027/id6842929257?uo=4",
+    "bundle_id": "com.neuralnetapps.GooglePrep",
+    "description": "Five Google Cloud certifications in one app, with a plan for the one you're sitting. Free to start, on any exam.\n\nGCP Exam Prep won't hand you a thousand questions and wish you luck. Give it ten minutes a day and it works on the topics standing between you and a pass.\n\nWHAT IT DOES FOR YOU\n\n• Picks what you answer next, so you never wonder what to revise.\n• The topics you keep getting wrong come back until you've got them.\n• Shows how ready you are, section by section of the official exam guide.\n• Over 7,000 questions across the five certifications.\n• Exam-level scenarios, options that all look right, some with two answers.\n• Explains every answer, right and wrong, with links to the Google Cloud docs.\n• Full practice exams timed like the real thing, or quick 20-question tests.\n\nSo you book the exam when you're ready, not when you're hoping.\n\nTHE 5 CERTIFICATIONS\n\n• Cloud Digital Leader\n• Associate Cloud Engineer\n• Professional Cloud Architect\n• Professional Data Engineer\n• Professional Cloud Developer\n\nAll written to the current official exam guides.\n\nWHAT IT COSTS\n\nTry any exam free before you pay. A subscription then gives you unlimited practice and every practice exam, on all five certifications.\n\n• 1 month: US$12.99\n• 3 months: US$29.99, first 3 months US$19.99\n• 12 months: US$69.99, less than one exam attempt\n\nYour local price is shown before you buy. Subscriptions renew automatically unless auto-renew is turned off at least 24 hours before the period ends. Manage or cancel any time in your Apple Account settings.\n\nPrivacy Policy: https://www.neuralnetapps.com/privacy-policy\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n\nGCP Exam Prep is an independent study app, not affiliated with or endorsed by Google LLC. Google Cloud and the certification names are trademarks of Google LLC."
+  },
+  {
+    "track_id": 6842375570,
+    "name": "Lucky Hillside",
+    "seller_name": "HRENADYN PLIUS TOV",
+    "primary_genre": "Entertainment",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T20:39:39Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/lucky-hillside/id6842375570?uo=4",
+    "bundle_id": "com.htovrady.plshre",
+    "description": "Find a holiday style that connects with what you enjoy in Lucky Hillside. Choose three activities, from shoreline walks and local food to museums and village days, and explore two profiles that reflect your choices.\n\nLucky Hillside introduces five ways to spend a break: Beach Escape, City Break, Nature Retreat, Culture Trip and Countryside Stay. Each profile explains its connection to your interests, describes the experience and offers three concrete activity ideas.\n\nCompare two styles in Lucky Hillside to explore their rhythm, activities and practical considerations. Change your selections whenever you want a different perspective, or browse all five profiles beyond your shortlist.\n\nSave the styles that appeal to you and revisit them at your own pace. Lucky Hillside works entirely offline, keeping your activity choices and favourites on your device."
+  },
+  {
+    "track_id": 6842965167,
+    "name": "Gloop Blocks",
+    "seller_name": "Suhan Tudorel-Bogdan",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T17:05:26Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/gloop-blocks/id6842965167?uo=4",
+    "bundle_id": "com.moveloop.gloopblocks",
+    "description": "Fit. Fill. Clear.\n\nGloop Blocks is a crisp, satisfying 8×8 block puzzle game built for quick breaks and deep high-score runs. Drag colorful polyomino pieces onto the board, complete full rows or columns to clear them, and chain consecutive clears for massive combo multipliers.\n\nNo timers. No rush. Play offline anytime and pick up right where you left off.\n\nFEATURES\n\n• Classic 8×8 Block Puzzle, Elevated\nSimple to learn in seconds with deep strategic placement. Clear multiple lines at once or trigger a full-board Clean Sweep for huge bonus points and celebratory effects.\n\n• 4 Tactical Power Boosters\nEarn boosters through multi-line clears and score milestones — or recharge when you're in a tight spot:\n  – Hammer: Smash any single stubborn block.\n  – Bomb: Blast a 3×3 area wide open.\n  – Shuffle: Deal a fresh tray of 3 new pieces.\n  – Board Sweep: Clear the entire board for a fresh start.\n\n• 50 Hand-Crafted Block Skins\nStart with 20 vibrant themes — including Sushi, Candy, Ocean, Azulejo, Origami, Casino Dice, Quilt, and Retro OS — and unlock 12 more as you climb past 100,000 points. Turn on Automatic Switch to reveal a fresh look every time you clear the whole board.\n\n• Satisfying Visuals & Tactile Feel\nSmooth 60fps drag-and-drop, clear-lane previews, juicy combo badges, crisp sound effects, and toggleable haptics (plus Reduce Motion support).\n\n• Built for Real Play\nAuto-saves your active run so you never lose progress when switching apps, tracks your personal Best Score, and works completely offline.\n\nHow high can you score? Drop your first block and find out."
+  },
+  {
+    "track_id": 6842594308,
+    "name": "4h4 Workspace",
+    "seller_name": "4h4 Management GmbH",
+    "primary_genre": "Business",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/4h4-workspace/id6842594308?uo=4",
+    "bundle_id": "com.4h4management.workspace",
+    "description": "4h4 Workspace brings daily work together for employees and authorized partners of 4h4 Management GmbH. You need an approved 4h4 account to access company records.\n\n• Start and stop your work timer, review recorded hours and submit timecards.\n• Check your leave balance and request time off.\n• Create expense reports and attach receipts.\n• Read messages and follow up on items that need your attention.\n\nThe sections and records you can see depend on your assigned permissions. If you have just registered, a designated staff member must approve your account before you can sign in to the workspace."
+  },
+  {
+    "track_id": 6842693139,
+    "name": "A+ Lawn Care",
+    "seller_name": "A+ Lawn Care LLC",
+    "primary_genre": "Business",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/a-lawn-care/id6842693139?uo=4",
+    "bundle_id": "com.lawncaremadisonwi.hub",
+    "description": "A+ Lawn Care is the work app for the crew and office of A+ Lawn Care LLC. It is for our employees only. Please sign in with the username and password our office gave you. Accounts are made by our office for its employees; nobody can sign up in the app.\n\nOur crew use the app to see the day's sites and jobs, clock in and out, record their work with photos and notes, and send messages to each other and to the office. Our office uses it to run the day: leads and estimates, jobs and crews, timekeeping and invoices. The app brings each person our notifications about their messages and their day.\n\nWhile you are clocked in, A+ Lawn Care collects this phone's location once a minute, even when the app is not in use or the phone is locked. The office uses it for the crew map and for the time spent at each site. The app also reminds you to start or end a job when you arrive at or leave a site. Customers whose contract asks for proof of service receive the times the crew was at their site. During a snow event, crew members who are clocked in and called in can see each other on the map. It stops when you clock out or the office ends your shift.\n\nOur privacy policy explains what we collect and how we use it: https://www.lawncaremadisonwi.com/privacy-policy"
+  },
+  {
+    "track_id": 6842969277,
+    "name": "AGXEL Telematics",
+    "seller_name": "ADAMIC INNOVATIONS, SRL",
+    "primary_genre": "Utilities",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/agxel-telematics/id6842969277?uo=4",
+    "bundle_id": "com.agxel.telematics",
+    "description": "AGXEL Telematics is an advanced mobile application designed for real-time monitoring and efficient management of agricultural machinery.\n\nBy combining modern telematics technologies with real-time data analytics, AGXEL Telematics enables farmers and agricultural enterprises to track machinery location and activity, monitor fuel consumption, optimize operational processes, and improve overall fleet efficiency.\n\nAs a dedicated application within the AGXEL ecosystem, AGXEL Telematics provides a foundation for future innovations, smarter fleet management, and more productive and sustainable agricultural operations."
+  },
+  {
+    "track_id": 6842863375,
+    "name": "Aster Alarm",
+    "seller_name": "Pavankumar Nagaraj",
+    "primary_genre": "Utilities",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/aster-alarm/id6842863375?uo=4",
+    "bundle_id": "com.pavan.asteralarm",
+    "description": "Aster is an alarm for the days that matter, not just tomorrow morning.\n\nSet an alarm for any date — next week, next year or years from now — and give it a name, a note and a photo, so when it rings you know exactly why you set it.\n\nANY DATE, ANY REPEAT\n• Ring once on a date you choose, even years ahead\n• Repeat every day, or on the weekdays you pick\n• Repeat every month on the same date — months without that date are skipped, never moved\n• Repeat every year, or every leap year on 29 February\n• Alarms never ring before their start date\n\nRINGS THROUGH SILENT\nOn iOS 26.1 and later, Aster uses iOS alarms, so it rings full screen on the Lock Screen even when your iPhone is on Silent or in a Focus. Snooze straight from the ringing screen, for 1 to 30 minutes.\n\nREMEMBER WHY\nAdd a note and a photo to any alarm. The ringing screen shows the alarm's name and the first line of its note; tap Stop to see the full note and photo.\n\nTIDY AND CLEAR\n• Your alarms grouped by day and sorted by time\n• A seven-day view built from your real alarms\n• One-time alarms can delete themselves a day after they ring\n\nPRIVATE BY DESIGN\nNo account, no tracking, no ads, no internet connection. Your alarms, notes and photos stay on your iPhone.\n\nAster works on iOS 17 and later. On iOS versions before 26.1, alarms are delivered as notifications, which follow your Silent switch and Focus settings."
+  },
+  {
+    "track_id": 6842963129,
+    "name": "Bayrise",
+    "seller_name": "高飞 张",
+    "primary_genre": "Games",
+    "price": 4.99,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/bayrise/id6842963129?uo=4",
+    "bundle_id": "com.gaofeizhang.bayrise",
+    "description": "Welcome to Bayrise — a serene yet thrilling 3D private island builder and global maritime shipping tycoon crafted in minimalist Nordic satin-lacquer style.\n\nBUILD YOUR DREAM PRIVATE ISLAND\n• Lay seamless auto-merging coastal foundations, winding cliffside roads, villas, marinas, lighthouses, and golden beach resorts.\n• Enter Voxel Building Studio on any empty foundation to sculpt custom architecture block by block with 100% refund on demolition.\n• Preview every building in 360° real-time 3D before placing, and admire your island from noon sun to golden sunset and starry night.\n\nCOMMAND A 10-VESSEL GLOBAL FLEET\n• Start with a nimble coastal freighter and expand up to a 205,000 DWT Polar Icebreaker across 4 ship classes.\n• Inspect every ship in 360° 3D inside the Ship Store, manage fuel, 4-grade cargo hold cleaning, hull barnacles, and 4-component maintenance.\n• Upgrade your Home Port up to Level 4 with expanded deepwater berths, maintenance discounts, and VIP freight bonuses.\n\nSAIL 15 ICONIC WORLD PORTS & DYNAMIC SEAS\n• Navigate across East Asia, Southeast Asia, Middle East, Europe, and extreme storm routes — each port featuring recognizable real-world skyline landmarks including Shanghai, Wenzhou, Qingdao, Kaohsiung, Manila, Busan, Singapore, Mumbai, Dubai, Port Hedland, Los Angeles, Rotterdam, Cape Town, and Bergen.\n• Take the helm from an illuminated 3D Bridge Cockpit, Bow Deck, or 360° Orbit view with your choice of ergonomic Left/Right thumb buttons (with 0° center snap) or classic Helm Wheel.\n• Face dynamic weather from serene seas and advection sea fog to towering 35m rogue waves, typhoon cores, and emergency maritime calls.\n\nPLAY IN 7 LANGUAGES\n• English, Simplified Chinese, Japanese, Korean, Spanish, French, and German — switchable live anytime in Settings.\n• Offline single-player with 3 local save slots, zero ads, and zero tracking."
+  },
+  {
+    "track_id": 6842812778,
+    "name": "BBYF - Buy Back Your Freedom",
+    "seller_name": "4AM Group (Pty) Ltd",
+    "primary_genre": "Book",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/bbyf-buy-back-your-freedom/id6842812778?uo=4",
+    "bundle_id": "za.co.buybackyourfreedom.app",
+    "description": "Buy Back Your Freedom is a calm, practical guide to taking charge of your money. This app is where you listen to the audiobook and, if you are a Money Reset Challenge member, follow the programme.\n\nLog in with the account you already have. The app is for existing listeners and members.\n\nAudiobook\n- Listen chapter by chapter.\n- Pick up where you stopped.\n- Keep listening with the screen locked or while you use other apps.\n- Control playback from your lock screen, including 15 second skips.\n- Choose the playback speed that suits you.\n- Use the worksheets that go with the book.\n\nMoney Reset Challenge (for members)\n- Watch the videos and listen to the recordings at your own pace.\n- Build your own Money Reset System: income, spending, debt and savings.\n- Complete your Day Zero and Day 30 scorecard to see your progress.\n- Save a Money Day each month, with a reminder if you want one.\n- Send a question to Marcius for the live session.\n- Chat with Marcius and the team, and hear their voice notes.\n\nYour privacy\nYour Money Reset System is stored encrypted. You choose whether to share any of it with a partner or the team. You can delete your account from inside the app.\n\nAbout\nMarcius van Antwerp teaches in plain language for South African households. The material is general education and is not personal financial advice."
+  },
+  {
+    "track_id": 6842641599,
+    "name": "Bi Bak - İngilizce",
+    "seller_name": "Mehmet sahin",
+    "primary_genre": "Education",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/bi-bak-i-ngilizce/id6842641599?uo=4",
+    "bundle_id": "com.mehmetsahin.english",
+    "description": "Telefona her baktığında bir İngilizce kelime.\n\nBi Bak, ezber yapmadan kelime öğrenmenin en kolay yolu. Kilit ekranına eklediğin widget sana bir kelime ve Türkçe anlamıyla karşına çıkar; bildiysen onay, bilmediysen çarpı tuşuna bas, sıradaki gelsin. Uygulamayı açmana bile gerek yok. Günde birkaç saniye, ayda yüzlerce kelime.\n\nKİLİT EKRANINDA İNGİLİZCE\n• Kilit ekranı widget'ı: kelime + Türkçe anlam, yanında Bubu\n• Ana ekran widget'ı: günün kelimesi ve günlük hedefin\n• Çalıştıkça widget'taki kelimeler sana göre güncellenir\n\nAKILLI TEKRAR\n• Aralıklı tekrar sistemi: unutmak üzere olduğun kelimeyi tam zamanında sorar\n• Zorlandığın kelimeler ayrıca listelenir\n• Günlük hedef, seri ve seri dondurucu\n\n6 FARKLI ÇALIŞMA YOLU\n• Kartlar: gör, hatırla, kendini puanla\n• Quiz: dört şıktan doğru anlam\n• Boşluk doldurma: YDS tarzı cümle soruları\n• Dinle ve seç: kulağını eğit\n• Ters quiz ve yazma: İngilizcesini sen bul\n\nDİLBİLGİSİ EVRENLERİ\n• 18 konu evreni: am/is/are'dan geçmiş ve gelecek zamanlara, koşul cümlelerine ve edilgene kadar\n• Her adada kısa ders, şıklı sorular, dinleme, yazma ve cümle sıralama\n• \"Anlamadım\" dersen Bubu aynı konuyu daha basit anlatır\n• Yanlışların tekrar sorulur; evren sonunda 10 soruluk final testi\n• Dilbilgisi anlatım ve örnek cümleleri yapay zekâ sesiyle okunur\n\n12 KÜÇÜK OYUN\n• Kelime eşleştirme, hafıza kartları, balon, kelime yağmuru, koşu, uçan Bubu ve daha fazlası\n• Kelimeler seviyene göre gelir; bilemediklerin Zorlandıklarım listene düşer\n\n3.300'DEN FAZLA KELİME\n• A1'den C1'e seviye paketleri\n• YDS / YÖKDİL ve IELTS paketleri\n• Günlük konuşma, iş İngilizcesi ve phrasal verb paketleri\n• Paketler bir kere iner, sonra internetsiz çalışır\n\nGERÇEK İNSAN SESİ\n• Kelimeler gerçek insan kayıtlarıyla seslendirilir\n• Amerikan veya İngiliz aksanı, yavaş okuma seçeneği\n• Binlerce örnek cümle ve Türkçe çevirisi\n\nSENİ TAKİP ETMEZ\n• Hesap yok, takip yok\n• Tüm ilerlemen yalnızca telefonunda kalır\n\nSınava hazırlanıyorsan sınav tarihini gir: Bi Bak geri sayımı tutar ve en uygun çalışma yolunu öne çıkarır."
+  },
+  {
+    "track_id": 6842564322,
+    "name": "Bobabuba: Jelly Merge Puzzle",
+    "seller_name": "Future Systems LLC",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/bobabuba-jelly-merge-puzzle/id6842564322?uo=4",
+    "bundle_id": "com.gravitylabs.bobabuba",
+    "description": "Squish, slingshot, and merge wobbling soft-body jelly bobas in Bobabuba — a tactile physics merge puzzle inspired by Suika and 2048.\n\nAIM & LAUNCH 360°\nForget rigid vertical drops. Grab any waiting boba along the top rail, drag in any direction (even upward for bank shots!), feel the elastic recoil, and fire it right into the cup. Soft-body jelly physics bend, squish, and bounce realistically against every wall and neighbor.\n\nMERGE FROM 1 TO 2048 & BEYOND\nTouch two matching bobas and watch them fuse in a juicy liquid merge, launching chain reactions across the entire tank. Push past 2048, trigger huge combo cascades, and keep the cup from overflowing.\n\nTACTICAL ABILITIES WHEN IT GETS TIGHT\n• Shake — jolt the cup to settle jammed bobas and spark surprise chain merges.\n• Pop 1 — target and remove any single boba blocking your combo.\n• 10s Shield — lock the top overflow valves for 10 seconds to survive a clutch finish.\nEarn bonus abilities by completing Daily Goals or recharge anytime with an optional rewarded ad.\n\nUNLOCKABLE STYLES & CUSTOMIZATION\nComplete 14 in-game achievements to unlock style tokens and customize your look — Dark Mode, Light Mode, Candy, CMYK, Abyss, Everforest, Ampere, and more — plus customizable boba faces (expressive eyes, numerals, minimalist pips), outlines, and aim sights.\n\nDAILY GOALS, OFFLINE PLAY & GLOBAL LEADERBOARDS\n• Play anywhere offline — core physics gameplay works smoothly with zero internet connection.\n• Pick an optional leaderboard nickname and compete on Daily, Weekly, Monthly, and All-Time Global Top 100 rankings.\n• Challenge friends with a single tap via native score sharing.\n• Smooth responsive support for touch, dark/light themes, and touch haptics.\n\nPRIVACY & FAIR PLAY\n• No account or email sign-up required.\n• Free to play, supported by Google AdMob (skippable post-game interstitials and optional rewarded ads, with EEA/UK consent controls).\n• Delete your leaderboard profile and local save anytime via Menu → Settings → Delete My Data.\n\nQuestions or feedback: hello@oonak.ai\nPrivacy Policy: https://bobabuba.ludonis.com/privacy.html\nTerms of Service: https://bobabuba.ludonis.com/terms.html"
+  },
+  {
+    "track_id": 6842991326,
+    "name": "BS Mobile - Sensi Emulator",
+    "seller_name": "Nick Ltda",
+    "primary_genre": "Utilities",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/bs-mobile-sensi-emulator/id6842991326?uo=4",
+    "bundle_id": "com.senxit.bsmobile",
+    "description": "BS Mobile brings together a variety of tools and features in one app, offering convenience and useful resources for Free Fire.\n\nTOOLS\n\n• Sensitivity Generator: choose your desired sensitivity type, enter your DPI, and generate a configuration.\n\n• Sensi Assistant (AI): chat with an artificial intelligence assistant, share your preferences, and receive sensitivity suggestions based on your play style.\n\n• Sensitivities: explore a dedicated section with different sensitivity options available in the app.\n\n• And much more!\n\nFEATURES\n\n• X and Y Axis\n• Y Multiplier\n• Resolution Simulator\n• And much more!\n\nThe app brings together different tools and features in an organized, easy-to-use interface.\n\nDownload BS Mobile and explore everything it has to offer!\n\nTerms of Use (EULA):\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+  },
+  {
+    "track_id": 6842781843,
+    "name": "Canalix Player",
+    "seller_name": "DEBORA DANIELLE KIMBEMBE TONDA",
+    "primary_genre": "Photo & Video",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/canalix-player/id6842781843?uo=4",
+    "bundle_id": "com.canalixtv.player",
+    "description": "Canalix est un lecteur vidéo rapide et simple pour tes propres listes de lecture (M3U ou HLS). Regarde le direct en HD, consulte le guide des programmes, mets le direct en pause, reviens en arrière avec le rattrapage, programme des enregistrements et retrouve tes films et séries avec la reprise de lecture.\n\n• Guide TV avec rappels\n• Pause du direct et rattrapage\n• Enregistrements, même chaque semaine\n• Films et séries avec fiches et reprise\n• Profils, favoris et contrôle parental\n• AirPlay et image dans l'image\n• Français, anglais, espagnol et portugais\n\nIMPORTANT : Canalix ne fournit aucune chaîne ni aucun contenu. Tu dois ajouter une liste fournie par ton propre fournisseur et n'utiliser que des contenus que tu as le droit de regarder.\n\nAbonnement Canalix Premium : 7 jours gratuits pour les nouveaux abonnés, puis mensuel (2,99 $), 3 mois (7,99 $), 6 mois (12,99 $) ou annuel (19,99 $), renouvelé automatiquement sauf annulation au moins 24 h avant la fin de la période. Le paiement est porté à ton compte Apple. Gère ou annule ton abonnement dans les réglages de ton compte Apple. Achat unique « Canalix à vie » aussi offert (199,00 $). Prix en dollars canadiens.\n\nConditions d'utilisation : https://maloxmusique-ux.github.io/Lecteur-IPTV/conditions.html\nConfidentialité : https://maloxmusique-ux.github.io/Lecteur-IPTV/confidentialite.html"
+  },
+  {
+    "track_id": 6842779770,
+    "name": "CarpetSeamFit: Carpet Planner",
+    "seller_name": "家宝 戴",
+    "primary_genre": "Graphics & Design",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/carpetseamfit-carpet-planner/id6842779770?uo=4",
+    "bundle_id": "com.daa.bao.CarpetSeamFit",
+    "description": "CarpetSeamFit helps flooring installers, estimators and homeowners plan a wall-to-wall carpet job on iPhone or iPad. Use room measurements and the supplier's roll width to prepare a layout, seam schedule, cutting plan and itemized estimate before you order or quote.\n\nMeasure the rooms\nStart with the inside width and length of a rectangular room. For an L-shaped room, enter the outer dimensions and the width and length of the corner cutout. The plan shows the pieces over the floor outline so you can check how they fit. Add named rooms to the same project to move between their plans while keeping quantities and costs together. Enter millimeters, centimeters, meters, inches or feet. You can also enter a measurement such as 12 3/8 in the selected unit.\n\nSet up the carpet\nChoose a roll width preset or enter the actual width from your supplier. Set a trim allowance per edge so the cut sizes include material for trimming on site. If the product has a pattern repeat, enter the repeat length to round up the lengths of the cuts. Check the starting point and alignment of the pattern on the actual roll before cutting. A pile direction restriction limits the directions you can use in the room.\n\nCompare layouts and seams\nReview lengthwise and crosswise layouts when the material permits both. Each option shows the seam count, combined seam length, waste, roll length to order and carpet cost at your entered rate. Ask for a recommendation based on a shorter order or fewer seams, then apply the layout that suits the room. Adjust the first strip's width to see where the seams fall after the remaining strips are recalculated. The seam schedule gives the labels of the adjoining pieces, endpoints and length for each join.\n\nRead the roll cutting plan\nSee the placement of numbered pieces across the roll and along its length. Refer to the cut list for each piece's dimensions and coordinates. Pieces keep their orientation during packing so the pile runs consistently. Compare the installed floor area with the amount of carpet purchased, and check how much of the order goes to trim and unused material. Add a reserve and the supplier's order increment to round the required length up to a quantity you can buy. Each room is packed and rounded separately, with its own roll requirement.\n\nBuild an itemized estimate\nPrice carpet by the area purchased and underlay and installation labor by the floor area. Enter a rate for seaming by length, any extra charges, a markup and tax. The project total shows the amount of carpet, floor area, waste and number of pieces alongside the cost breakdown. Save your price settings as defaults when you use the same rates across jobs. The estimate updates as you revise room measurements, roll widths or prices.\n\nShare the job as a PDF\nGenerate an A4 or US Letter PDF with room layouts, seam positions, cut lists and a material and cost summary. Share it from the device with a customer or installer so everyone can review the same quantities and piece labels. Open a sample to explore the workflow, or duplicate a saved project to work out a second material option. Projects are saved on your device. Planning works offline without an account, ads or a subscription.\n\nUse the plan to prepare for installation. Confirm room measurements, actual roll width, seam positions, pile direction, pattern alignment and the manufacturer's instructions at the job site before making cuts.\n\nPrivacy Policy:\nhttps://woodcuttool.com/legal/CarpetSeamFit/privacy/\nTerms of Use:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+  },
+  {
+    "track_id": 6843037325,
+    "name": "CaterPixel: Color Puzzle",
+    "seller_name": "CANER OZTURK",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/caterpixel-color-puzzle/id6843037325?uo=4",
+    "bundle_id": "tr.com.cospark.caterpixel",
+    "description": "Every level is a pixel picture made of colorful cubes, and every caterpillar eats only one color. Choose who goes first, clear the picture cube by cube and fill your garden with butterflies.\n\nHow it plays\nTap a caterpillar in the tray. It moves to a slot and eats the cubes of its own color. Once it is full it turns into a butterfly, flies away and frees its slot. Finish the whole picture to win.\n\nThe puzzle\nA caterpillar only reaches cubes that are open from the outside. If its color is still buried, it waits and keeps its slot. When every slot is blocked, you are stuck. The order you choose is everything, so it pays to think two moves ahead.\n\nWhat you get\n• 100 levels in 10 themes: garden, fruits, animals, sea, desserts, vegetables, farm, vehicles, winter and space\n• Three obstacles that join along the way: hidden colors, linked caterpillars, and locks with a key inside the picture\n• A steady rhythm: every 5th level is hard, every 10th is super hard\n• Four boosters for tight spots: +1 Slot, Shuffle, Pick Up and Tornado\n• A butterfly garden that grows with every level you win\n• Original pixel art made for this game\n\nMade to relax\n• No timer and no lives, so you set the pace\n• Works without internet and needs no account\n• Symbols on the colors for color-blind players\n• Sound, music, vibration and language settings\n\nGood for you if you like logic games, color matching, block puzzles and pixel art.\n\nThe game contains ads and optional in-app purchases. Buying \"Remove ads\" turns off the banner and the ads between levels."
+  },
+  {
+    "track_id": 6842482394,
+    "name": "Charms Curiosity",
+    "seller_name": "Yevhen Sokol",
+    "primary_genre": "Entertainment",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/charms-curiosity/id6842482394?uo=4",
+    "bundle_id": "com.yeveok.nsohl",
+    "description": "An empty-looking hat, a hidden star, a ribbon waiting for its reveal. Charms Curiosity explores four fictional stage scenes to show how concealment, viewpoint, lighting and preparation can shape what an audience sees.\n\nSwitch between Audience and Backstage in Charms Curiosity to uncover a different explanation in each scene. Inspect a concealed compartment, follow a blocked sightline or compare lighting without moving the objects. Illustrated details and short articles explain what changes and what stays the same.\n\nEach scene in Charms Curiosity includes a question with feedback, inviting you to look again at the principle behind the presentation. Save examples you want to revisit and explore them in any order.\n\nCharms Curiosity works entirely offline without an account. Your saved scenes stay on your device, ready whenever another detail catches your attention."
+  },
+  {
+    "track_id": 6842545823,
+    "name": "ChurchVolunteer: Church App",
+    "seller_name": "Damian Oliva",
+    "primary_genre": "Lifestyle",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/churchvolunteer-church-app/id6842545823?uo=4",
+    "bundle_id": "com.deepyze.churchvolunteer",
+    "description": "ChurchVolunteer is the app your church runs on, and the place your people gather all week.\n\nFOR YOUR COMMUNITY\n• Join your church by scanning its QR code — free for every member\n• A private feed with posts from your pastor and leaders, stories and announcements\n• A prayer wall: ask for prayer, tap \"I'm praying\", celebrate answered prayer\n• Message your pastor, your group or your team\n\nFOR VOLUNTEERS\n• See your next serve date, confirm in one tap from the notification, widget or Live Activity\n• Ask for a swap and we suggest who's free and qualified\n• Block out dates once; your leaders see it when they schedule\n• Stage mode: offline setlists, chords in any key, autoscroll and metronome\n\nFOR LEADERS AND PASTORS\n• Build schedules in minutes, with conflicts flagged before you publish\n• Kids check-in with security codes and printed labels\n• Small groups and cell networks, events with registration, room booking\n• Follow-up workflows, counseling appointments and private pastoral notes\n• Sermons, reading plans, attendance and reports\n\nBUILT FOR SUNDAY\nWorks offline when the signal drops. No forced password resets. Notifications that actually arrive.\n\nYour church subscribes; members never pay. Plans for churches start free.\nTerms: https://churchvolunteer.app/en/legal/terms · Privacy: https://churchvolunteer.app/en/legal/privacy"
+  },
+  {
+    "track_id": 6842438302,
+    "name": "CleanStreak – Daily Streaks",
+    "seller_name": "VUSAL ABDULLAYEV",
+    "primary_genre": "Health & Fitness",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/cleanstreak-daily-streaks/id6842438302?uo=4",
+    "bundle_id": "com.vusalra.cleanstreak",
+    "description": "CleanStreak helps you quit smoking and shows what quitting gives back, in days and in money.\n\nEnter how many cigarettes you smoked and what a pack costs. Confirm each smoke-free day with one swipe. Every confirmed day adds to the money you keep. Days you do not confirm add nothing, so the number you see is honest.\n\nWHAT YOU GET\n- Today: your streak, best streak and the money you kept, confirmed with a swipe\n- A calendar of confirmed days and a 66-day path, shown as an average, never as a promise\n- Grace days: three a month, so one slip does not erase your progress\n- One savings goal with an estimated reach date\n- \"A craving came\": one button for the hard moment. Drink a glass of water, take 3 minutes of slow breathing or go for a walk, then note whether the craving passed\n- Water tracking with a daily target, linked to your cravings as a replacement\n- Walks with time, distance and steps, plus a route map if you allow location. Location is used only while a walk is running and stays on your phone\n- A history of your cravings and what helped\n- A health timeline with general information from the World Health Organization, with the source shown\n- A calm, no-shame way to log a slip\n- An optional evening reminder\n- Home screen and lock screen widgets\n- Achievements and an impact summary\n- English, Azerbaijani, Turkish and Russian\n\nPRIVATE BY DESIGN\nNo account and no sign-in. Everything you enter stays on your phone. No ads, no analytics, no tracking, and nothing is sent to a server.\n\nTerms of Use: https://vusalrabdullayev.github.io/cleanstreak-web/terms\nPrivacy Policy: https://vusalrabdullayev.github.io/cleanstreak-web/privacy\n\nCleanStreak is not a medical product and does not give medical advice. Health information in the app is general and comes from public WHO material. If quitting is hard, a doctor, a pharmacist or a local quit line can help."
+  },
+  {
+    "track_id": 6842968717,
+    "name": "Crazy Tome",
+    "seller_name": "FREDERIKKE SARA CHRISTIANSEN",
+    "primary_genre": "Lifestyle",
+    "price": 4.99,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/crazy-tome/id6842968717?uo=4",
+    "bundle_id": "com.CrazyTome.app",
+    "description": "Crazy Tome is a lifestyle app for capturing interesting facts, everyday discoveries, and useful knowledge before they fade from memory. Designed as a personal encyclopedia that expands with your curiosity, it brings curated short reads, structured note-taking, and an AI guide together in one focused place.\n\nBegin on the Home screen with the Fact of the Day, daily rotated Editor's picks, and themed Curated Trails such as Light and Sky or Ancient Wonders. Explore the built-in Library of sixty concise articles spanning science, history, technology, culture, and unusual natural phenomena, from auroras and moonbows to the Rosetta Stone and the secret of the Stradivarius. Search by facts, topics, or tags, filter by saved and unread entries, and track how many stories you have finished. Most articles take just a few minutes and include a Read Aloud mode that plays sentence by sentence while lighting up the active line in gold. You can also share stories, save favorites, place reads onto custom shelves, or attach a note straight from any page.\n\nTurn quick discoveries into lasting knowledge inside My Tome, your personal book of ideas. Use Quick Capture to save a new observation or log an open question for further study, picking ready-made prompts and assigning topics like science, history, or technology. Organize entries across personal shelves, search your entire collection at any time, and watch your totals for notes, shelves, and open questions steadily grow.\n\nWhenever a topic sparks a deeper question, ask Quill, the built-in AI assistant. Type or speak into the microphone to get clear explanations in plain language, uncover how seemingly unrelated facts connect across stories, or request a fresh fact tailored to your curiosity. Every answer from Quill can be listened to aloud or saved directly into My Tome as a note.\n\nBuild a lasting habit with the Journey section, which tracks your streak, weekly reading activity, experience points, levels, and twenty curiosity milestones. Pick a daily goal ranging from one to eight actions per day and gradually shape a rich personal archive filled with discoveries worth keeping."
+  },
+  {
+    "track_id": 6842575260,
+    "name": "CrispStats",
+    "seller_name": "OG APPS LLC",
+    "primary_genre": "Business",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/crispstats/id6842575260?uo=4",
+    "bundle_id": "com.crispstats.app",
+    "description": "CrispStats shows who is on your website right now, where they came from, and which of them paid. It is the iPhone app for CrispStats, privacy-first web analytics built for founders.\n\nSEE EVERY SALE WITH ITS SOURCE\nWhen someone pays, you get a notification with the amount, the country and where that customer first came from. Revenue is broken down by channel, source, page and country, so you know which posts, searches and links bring money, not only visits.\n\nWATCH YOUR SITE LIVE\nA live globe shows visitors as they arrive. Follow a launch from the Lock Screen and the Dynamic Island with a Live Activity.\n\nTHE WHOLE DASHBOARD, MADE FOR A PHONE\nVisitors, pages, sources, countries, devices, funnels, events, retention, web vitals, errors, uptime and AI traffic, with the same date ranges and filters as the web dashboard.\n\nASK IN PLAIN WORDS\nType or say a question such as \"where did yesterday's signups come from\" and get an answer drawn from your own numbers.\n\nALERTS THAT MATTER\nGet told when a site goes down or comes back, when errors spike, when traffic jumps and when a goal is reached. Choose a sale sound, set quiet hours, and get a daily digest and a weekly report.\n\nWIDGETS\nHome Screen and Lock Screen widgets show today's visitors and revenue at a glance.\n\nPRIVATE BY DESIGN\nCrispStats uses no cookies and stores no IP addresses for the people who visit your site. Lock the app with Face ID, and hide amounts when someone is looking over your shoulder.\n\nTRY IT FIRST\nExplore the demo site from the first screen, no account needed. Sign in with Apple, Google, GitHub or e-mail to start a 14-day trial of every feature, with no charge.\n\nSUBSCRIPTIONS\nPlans are billed monthly or yearly and renew automatically until cancelled. Payment is charged to your Apple Account when you confirm the purchase. The subscription renews unless it is cancelled at least 24 hours before the end of the current period. Manage or cancel it in your App Store account settings.\n\nTerms of use: https://crispstats.com/legal/terms\nPrivacy policy: https://crispstats.com/legal/privacy"
+  },
+  {
+    "track_id": 6842849866,
+    "name": "Daily Budget Planner: OkayDuck",
+    "seller_name": "Huong Le Dieu",
+    "primary_genre": "Finance",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/daily-budget-planner-okayduck/id6842849866?uo=4",
+    "bundle_id": "app.okayduck",
+    "description": "Know what's safe to spend today, with a little duck cheering you on. No bank login needed.\n\nOkayDuck turns your pay schedule, your upcoming bills and what you owe on your cards into one friendly number: what's safe to spend today. Bills and card payments are set aside first, then the rest is split across the days until payday.\n\nSAFE TO SPEND TODAY\n- Works with weekly, every 2 weeks, twice a month, monthly or irregular pay\n- Bills and subscriptions due before payday are set aside, and so is what you owe on your cards\n- Irregular pay works from a monthly budget, never more than the money you have\n- Days till payday at a glance, and your runway after your first week\n- The number updates the moment you log\n\nA DUCK THAT GETS YOU\n- 14 expressions that follow how your day is going\n- \"Logged!\" and \"Whoa!\" reactions when you save\n- Over today? It's okay! Tomorrow's a fresh start.\n- Name your duck anything you like\n\nADD SPENDING IN A FEW TAPS\n- Tap +, type the amount, tap a category: done\n- Undo right after you save\n- Or type a sentence like \"lunch 12.99\" and let the duck fill it in\n- Move money between accounts, or pay a card, from the same screen\n\nYOUR MONEY ON ONE SCREEN\n- An overview of your accounts and cards on Home\n- One tap hides every amount when someone is looking\n- Today, Spending and Bills widgets for the Home Screen and Lock Screen\n\nBILLS, CALENDAR AND INSIGHTS\n- Bills and subscriptions with reminders and one-tap \"paid\"\n- Card payments can be tracked like a bill\n- A calendar that shows how each day went\n- Insights by category, compared with the period before\n- Notes and tags on any entry\n- Streaks with a gentle welcome back after a break\n\nPRIVATE BY DESIGN\n- No bank connection, no account, no sign-up\n- No ads, no tracking, no analytics\n- Your data stays on your device\n- Optional iCloud sync, free, in your own private iCloud\n- Works on iPhone and iPad\n- Optional Face ID lock, free\n- Export everything to CSV, free\n- Works offline\n\nPREMIUM (OPTIONAL)\n- Excel export with an overview sheet\n- Medium and Large widgets, the Quick log widget with one-tap buttons, and more widget styles\n- Deeper insights: a whole year or any range of days, older periods, the trend, when you spend, tags, and every duck note\n- More than 2 accounts and more than 5 custom categories\n- Nine more app icons\n\nPremium is available as a monthly or yearly subscription, or as a one-time Lifetime purchase. Eligible new subscribers can start the yearly plan with a 7-day free trial. Payment is charged to your Apple Account when you confirm the purchase. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. You can manage or cancel your subscription in your App Store account settings.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://okayduck.app/privacy/"
+  },
+  {
+    "track_id": 6842483171,
+    "name": "Dalti Slow",
+    "seller_name": "SANGIL JEON",
+    "primary_genre": "Photo & Video",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/dalti-slow/id6842483171?uo=4",
+    "bundle_id": "com.dalti.slow",
+    "description": "Dalti Slow helps you study movement on iPhone and iPad. Find the moment a racket meets the ball, compare two landings, or watch a movement back as soon as you finish.\n\n• Frame analysis: Import a video from Photos or Files. Drag the frame ruler or use the previous and next buttons to move one frame at a time. Adjust playback speed, repeat a section, and save a still from the selected frame.\n\n• Two-video comparison: Open two clips and line up a shared moment, such as foot strike. Step through them together or move one clip independently to refine the alignment.\n\n• Delay Mirror: Choose a camera delay, perform a movement, and watch it back without leaving your position.\n\n• Practice Mirror: Watch a reference video alongside your live camera view to match timing and body position."
+  },
+  {
+    "track_id": 6842928843,
+    "name": "Dark Galaxy MMO",
+    "seller_name": "FARIS BUGRA KARSLI",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/dark-galaxy-mmo/id6842928843?uo=4",
+    "bundle_id": "com.fbkgames.darkgalaxyonlinemmo",
+    "description": "Dark Galaxy MMO is a real-time space MMO. Everyone flies in the same galaxy at the same time: hunt monsters, fight other pilots, team up with your clan and take down giant bosses together.\n\nFEATURES\n• Real-time battles – every pilot shares one living galaxy\n• 16 ships to unlock and upgrade\n• 17 maps and portals to jump between them\n• 43 bosses, from lone hunters to huge clan raids\n• 16 flight formations to change how your ship fights\n• Choose your target: monsters, players or both\n• Clans, group chat and push-to-talk group voice chat\n• Pets that fly and fight by your side\n• Lasers, ammo and gear upgrades as you level up\n• Watch optional ads to earn VIP time and auto-farm for free\n• Play as a guest, or create an account to keep your progress\n• Available in English, Turkish, French, Spanish, Korean, Japanese and Chinese\n\nDark Galaxy MMO needs an internet connection."
+  },
+  {
+    "track_id": 6843023374,
+    "name": "DozRehber",
+    "seller_name": "Furkan lbay",
+    "primary_genre": "Health & Fitness",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/dozrehber/id6843023374?uo=4",
+    "bundle_id": "com.dozrehber.app",
+    "description": "DozRehber, doktorunuzun yazdığı reçetedeki ilaçları zamanında ve eksiksiz almanızı sağlayan sade, güvenilir ve tamamen gizlilik odaklı kişisel ilaç asistanınızdır.\n\nÖNE ÇIKAN ÖZELLİKLER: • Günlük Doz Takibi: Sabah, öğle, akşam ve gece gruplarıyla gün içindeki tüm ilaçlarınızı ve ilerlemenizi tek ekranda takip edin. • Tam Ekran İlaç Alarmı: Saati geldiğinde sesli ve titreşimli hatırlatma alın; \"Aldım\", \"Ertele\" veya \"Atla\" seçenekleriyle anında işaretleyin. • Akıllı Stok ve Tedavi Süresi: Kutudaki kalan ilaç adedini girin, ilacınız bitmeden günler önce uyarı alın. Süreli tedaviler bittiğinde alarmlar otomatik durur. • 81 İlde Canlı Nöbetçi Eczaneler: Türkiye'nin tüm illerindeki güncel nöbetçi eczaneleri haritada ve listede görün, tek dokunuşla arayın veya yol tarifi alın. • Haftalık Tedavi Uyumu: Son 7 günlük ilaç kullanım oranınızı, serinizi ve haftalık grafiğinizi inceleyin. • Hesapsız ve %100 Gizli: Üyelik, giriş veya bulut sunucu yoktur. Tüm verileriniz yalnızca kendi telefonunuzda saklanır.\n\nÖNEMLİ TIBBİ UYARI: DozRehber yalnızca bir hatırlatma aracıdır, tıbbi tavsiye vermez. İlaçlarınızı her zaman doktorunuzun ve eczacınızın talimatına göre kullanınız."
+  },
+  {
+    "track_id": 6842460740,
+    "name": "Dudalo: ¿es estafa?",
+    "seller_name": "Enrique Garcia Baumgartner",
+    "primary_genre": "Utilities",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/dudalo-es-estafa/id6842460740?uo=4",
+    "bundle_id": "app.dudalo.ios",
+    "description": "¿Te llegó un link raro? ¿Un mensaje de \"tu banco\"? ¿Un alias para transferir? Antes de pagar, dudalo.\n\nDudalo responde una sola pregunta, ¿es estafa?, en 3 segundos y desde el botón Compartir de tu iPhone. No hace falta copiar, pegar ni salir del chat.\n\nCÓMO FUNCIONA\n• En WhatsApp, Mail, Safari o Fotos, mantené apretado el mensaje, tocá Compartir y elegí Dudalo.\n• Mirá el semáforo: rojo, amarillo o verde, con tres hechos concretos y sin jerga técnica.\n• Si es estafa, tocá \"Avisar al grupo\" y pegá la tarjeta en el chat de la familia para frenar la cadena.\n\nQUÉ VERIFICA\n• Links y páginas: si imitan a tu banco o billetera, hace cuánto existe el dominio, si está en listas de phishing o malware, a dónde redirige.\n• Mensajes: reconoce los guiones típicos de estafa (urgencia, multas, \"cambié de número\", premios, soporte falso) en español rioplatense y de otros países.\n• Alias, CBU, CVU, CLABE y teléfonos: valida el formato y consulta la red de reportes de otras personas.\n• Comprobantes en PDF y capturas de pantalla: detecta rastros de edición y lee el texto de la imagen para analizarlo. El archivo nunca sale de tu teléfono.\n• Códigos QR: escanealos con la cámara o compartí la foto. Dudalo lee a dónde llevan sin abrirlos.\n• Lo que tenés copiado: al abrir Dudalo, un toque y lo verifica. También con Siri: \"Verificar lo copiado con Dudalo\".\n\nHONESTO POR DISEÑO\nEl verde nunca dice \"seguro\": dice \"sin señales de alerta\". El rojo nunca acusa a una empresa: describe hechos. Cuando Dudalo no puede saber algo, lo dice.\n\nPRIVACIDAD\n• Sin cuenta, sin correo, sin teléfono.\n• Sin publicidad y sin rastreo.\n• Solo sale de tu teléfono lo que elegís verificar. Tu historial queda en tu iPhone.\n\nPARA QUIÉN\nPara vos, que comprás y vendés online. Para tus padres, que reciben mensajes de \"el banco\" todos los días. Para el grupo de la familia, donde las cadenas corren más rápido que las dudas.\n\nGRATIS\nVerificar links, mensajes, alias y cuentas es gratis. Dudalo es un proyecto hecho en Argentina para toda la comunidad de habla hispana.\n\nAnte la duda, no pagues ni compartas. Dudalo."
+  },
+  {
+    "track_id": 6842897818,
+    "name": "Duomni: Couple Wishlist",
+    "seller_name": "Serhii Yushchenko",
+    "primary_genre": "Lifestyle",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/duomni-couple-wishlist/id6842897818?uo=4",
+    "bundle_id": "app.duomni",
+    "description": "Duomni remembers dates and gift ideas for you. Did Emma mention something she wants? Save it in one sentence, and two weeks before her birthday Duomni reminds you and shows what you already have. Date nights, groceries and chores are shared by the two of you, and surprises stay private to you.\n\nGift ideas. Jot down an idea or paste a link, and the name, price and photo come from the page. Ideas for Emma are surprises by default: only you see them, and they never show up in notifications or widgets. Emma keeps her own wishlist, so you see what she wants and for which occasion. Tap “I’ll give it” and Duomni tells you when to order by. Once Emma has her gift, she adds a reaction, and “Gifts given” helps you avoid repeats. Stuck for ideas? AI suggestions explain why each gift fits, based on what Emma shared about herself.\n\nDates. Your birthdays, your anniversary, holidays like Valentine’s Day and Christmas, family and friends. Duomni reminds you two weeks and one week before, and the date card has your prep: what to buy, what to order and by when. With Plus, you can plan holiday gifts for family together: who gets what, who buys it and the budget.\n\nDate nights and places. Save places from links, reels and Maps to “Places to go” and tap “Me too”. The date night generator suggests ideas to fit your budget and mood, you both vote, and a plan can stay a surprise. Afterwards, each of you says how it went.\n\nEvery day. With “I’m at the store” you check off “Groceries” right at the shelf. Paste a list from a chat and Duomni splits it into items. “Chores” have due dates and an “On it” button, so nobody has to ask who’s doing what. There are also requests to each other, shared expenses and trips. Offline, your changes wait on the phone and don’t get lost.\n\nAt the end of December, “Your year together” sums up your year: date nights, new places, gifts for each other and trips.\n\nWidgets with your couple photo, a countdown to the date and groceries, and “Share” from any app: add to a list without opening Duomni.\n\nDuomni Plus. One Plus per couple: one of you pays, both of you get it. Free: your wishlist and unlimited gift ideas, lists, chores, requests, date nights, trips and “Places to go”, 5 couple dates and all holidays, date prep with your own items, “Your year together” and 3 AI suggestions a month. With Plus: unlimited suggestions, every date for family and friends, smart prep for dates and date nights, the family gift plan, the full “Gifts given” history and “A year ago”, dates and date nights in iPhone Calendar, four more app icons, older expense months and a year summary, and filling in an idea from a price tag photo.\n\nTry yearly Plus free for 14 days. The yearly or monthly subscription renews automatically until you cancel it in your Apple ID settings. “Duomni Plus lifetime”, when the app offers it, is a one-time purchase. The App Store shows the price.\n\nTerms: https://duomni.app/en/terms\n\nPrivacy: https://duomni.app/en/privacy"
+  },
+  {
+    "track_id": 6842892607,
+    "name": "Falanks",
+    "seller_name": "Mert TURK",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/falanks/id6842892607?uo=4",
+    "bundle_id": "com.mertturk.falanks",
+    "description": "Beş askerin var. Karşında antik çağın orduları. Yendiğin her ordu senin safına geçer; senden büyüklerden ise kaçman gerekir.\n\nORDUNU TOPLA\nTek parmakla ordunu yürüt, küçük ordulara çarp, paralı askerleri topla. Dört dakikalık turlarda haritanın en büyük ordusu ol.\n\nÖNCE DÜZEN, SONRA HÜCUM\nFalanks düzeni önden gelen hücumu kırar. Kanattan vuran üstün gelir. Tepe, nehir, zeytinlik ve hava savaşın gidişini değiştirir.\n\nSURLARI AŞ\nŞehirler gerçek surlarla çevrili; her halkın kendi suru, kapısı ve sarayı var. Koçbaşını kapıya götür, surdan dökülen kızgın yağa dikkat et, doğru anda vurup kapıyı kır, sarayı alıp sancağını dik.\n\nKALE SAVAŞLARI\nHerkesin küçük bir kalesi var. Kendi kaleni koru, rakiplerinkini fethet. Tek başına da çevrimiçi de oynanır.\n\n14 SENARYO, 14 ÖNDER\nLeonidas, Büyük Kyros, İskender, Mete ve diğerleri. Haritada ordularını yürüt, şehirleri al, hazineni yönet, kararlarınla hikâyeni sürdür. Dilediğin senaryoya baştan başlayabilirsin.\n\nHALKINI SEÇ\nSparta, Pers, Makedon, Roma, Kartaca, Mısır, İskitler, Hunlar ve daha fazlası. Komutanını geliştir, yetenekler aç, günün meydan okumasına katıl.\n\nÇEVRİMİÇİ SAVAŞ\nBir takma ad yaz, doğrudan savaşa gir. Üyelik ve oda kurma derdi yok. Çevrimiçi savaş için internet gerekir; oyunun geri kalanı internetsiz oynanır.\n\nREKLAM YOK, SATIN ALMA YOK\nHesap açman da gerekmez. Kayıtların telefonunda kalır."
+  },
+  {
+    "track_id": 6842916822,
+    "name": "Food Match 3D: Korean Feast",
+    "seller_name": "Ogulcan YILDIZ",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/food-match-3d-korean-feast/id6842916822?uo=4",
+    "bundle_id": "com.foodmatchh.app",
+    "description": "Welcome to Food Match 3D, a cozy triple-match puzzle full of Korean food!\n\nTap the dishes on the table to drop them into your tray. Collect three of the same food to clear them. Keep the tray from filling up, plan your moves, and clear every dish to win the level.\n\nFEATURES\n• 1000 hand-tuned levels across 10 colorful regions\n• Kimchi, bibimbap, tteokbokki, dumplings and many more delicious dishes\n• 6 helpful boosters for tricky moments\n• 5 obstacles to master: ice, boxes, stone, vines and chains\n• Daily rewards, quests, events and achievements\n• A food collection to complete as you play\n• Easy to learn, satisfying to master: every level is checked to be solvable\n\nRelax with a quick level or play for hours. How far can your feast go?"
+  },
+  {
+    "track_id": 6842735601,
+    "name": "Fruit Slicer: Juice It Up!",
+    "seller_name": "Enfinity Games Private Limited",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/fruit-slicer-juice-it-up/id6842735601?uo=4",
+    "bundle_id": "com.eg.fruitmaster",
+    "description": "Get ready to slice, collect, juice, and deliver! Fruit Slicer: Juice It Up! is a satisfying fruit-cutting game where every slice helps keep your orchard business moving. Break through colorful fruit blocks, gather the pieces, turn your harvest into juice bottles, and send orders out by truck. Earn cash, upgrade your setup, and work your way through each orchard.\nSLICE THROUGH COLORFUL FRUIT BLOCKS\nStep into the orchard and start cutting. Break apart fruit-filled blocks to release slices, then collect them and carry your harvest back to the production area. Discover different fruit varieties as you work through the orchard and make progress toward clearing each area.\nCOLLECT YOUR HARVEST\nEvery slice has a purpose. Gather the fruit you cut and bring it to the Slice Pad to keep your production line supplied. Manage your carrying capacity and make each trip count as you move fruit from the orchard to the Juicer.\nMAKE FRESH JUICE\nTurn collected fruit into bottled juice with the Juicer. Feed slices into the machine, watch your harvest get processed, and collect the finished bottles from the output tray. Different fruit varieties have their own processing times and sale values, giving you more to work toward as your orchard grows.\nLOAD TRUCKS AND EARN CASH\nYour bottles are ready to go! Carry them to the Sell Pad and load them onto delivery trucks. Complete orders, send out your bottled juice, and collect the cash earned from each delivery. Keep the flow moving from cutting to collecting, juicing, and selling.\nUPGRADE YOUR PRODUCTION\nPut your delivery earnings to work at the Upgrade Station. Improve your cutting power, carrying capacity, Juicer speed, and truck capacity. Each upgrade helps improve a different part of your operation, so you can build a smoother and more efficient fruit-to-juice process.\nCLEAR THE ORCHARD AND KEEP GROWING\nCut through fruit blocks, reach orchard milestones, and work toward completing each area. Earn rewards for your progress and move on to the next orchard when you're ready. There is always more fruit to slice and more room to improve your production.\nWHY PLAY FRUIT SLICER: JUICE IT UP?\n• Satisfying fruit block cutting.\n• Colorful fruit varieties to discover.\n• Fruit slice collecting and carrying.\n• Interactive juice-making production.\n• Bottled juice orders and truck deliveries.\n• Upgrades for cutting, carrying, juicing, and delivery.\n• Orchard milestones, rewards, and progression.\nReady to turn every slice into something bigger? Start cutting, make juice, complete deliveries, and grow your orchard in Fruit Slicer: Juice It Up!"
+  },
+  {
+    "track_id": 6842644842,
+    "name": "Game of Names: Party Trivia",
+    "seller_name": "Barry Nix",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/game-of-names-party-trivia/id6842644842?uo=4",
+    "bundle_id": "com.cedarwebservice.gameofnames",
+    "description": "Where do you meet the most Marcis? When was Linda most popular? What's the most common way to spell Caitlin?\n\nGame of Names is a party trivia game about first names. Play solo for free, join any friend's game for free, and unlock Game of Names Pro once to host your own.\n\nFREE\n- Solo play in Time Period, Older or Newer and Spelling, plus a Mixed Bag of the three\n- Join any game with a four-letter code or a QR code, on the app or at namegame.cedarwebservice.com in any web browser. No account, no download needed to join\n\nGAME OF NAMES PRO ($2.99, one payment, shared with Family Sharing)\n- Host games for up to 12 players, in the same room or anywhere: friends join free\n- All eleven modes plus the full Mixed Bag: Region, Time Period, Older or Newer, Class Photo, Popular, Famous Last Names, Facts, Nicknames, Sounds Like, Spelling, Name Your Baby\n- Play together on one phone: pass it around, Buzz In, or Table Mode with the phone in the middle\n- Teams, and Beat the Deck, where everyone plays together against the game\n\nEVERY PLAYER GETS\n- Family, Standard or Expert questions, so children and grandparents can play together\n- Questions about your own names, an award for every player, and table talk to get everyone chatting\n- Read aloud with captions, sound effects, and big-text, VoiceOver and Switch Control support\n- Interactive US map of names by state and decade\n- Put the scoreboard on your TV with AirPlay\n- Stats for bragging rights, light and dark mode\n- No ads. No tracking. No account. Pro is not a subscription."
+  },
+  {
+    "track_id": 6842406818,
+    "name": "GeoRede Logpro",
+    "seller_name": "LOGPRO SERVICOS ADMINISTRATIVOS PARA TERCEIROS LTDA",
+    "primary_genre": "Business",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/georede-logpro/id6842406818?uo=4",
+    "bundle_id": "com.logpro.georedeapp",
+    "description": "Destinado ao processamento de dados georreferenciados,\no GeoRede permite a geração de mapas temáticos,\nrelatórios, arquivos digitais, etc."
+  },
+  {
+    "track_id": 6842860579,
+    "name": "HappilyApps Simply English",
+    "seller_name": "BRENT LEIGHTON THOMAS",
+    "primary_genre": "Education",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/happilyapps-simply-english/id6842860579?uo=4",
+    "bundle_id": "com.happilyapps.pronounce",
+    "description": "“I would like to check in for my flight.”\n\nYou know what it means. Now try saying it out loud.\n\nSimply English helps you practice everyday American English in short lessons. Listen to a phrase, hear it more slowly, then take your turn. See which words the app heard and play back your voice to compare it with the example.\n\nPRACTICE AT YOUR PACE\n• Try six words or phrases per lesson, from a friendly hello to a full sentence.\n• Follow the “Say it like” guide, switch voices or look up a word as you go.\n• Skip a tricky phrase and come back to it. Revisit words you missed in Extra practice.\n\nGET READY FOR REAL CONVERSATIONS\nStart with five free main-course lessons. Replay them as often as you like. You can also practice individual sounds and download Travel starter for free. Try checking in for a flight, asking about a bus or finding your way around a hotel.\n\nSEE YOUR PROGRESS\nSet a daily goal and see how much you’ve practiced this week. Each lesson ends with an XP summary. Collect awards and share a picture of your wins, with or without your nickname. Progress is saved on your device, with manual export and restore available.\n\nCHOOSE WHAT TO LEARN NEXT\n• Simply English monthly unlocks the rest of the 72-lesson main course and included course updates while you subscribe.\n• Ordering Food, Everyday Life in America, Work & Job Interviews and Health Appointments are separate, one-time purchases. Each pack has 72 lessons and 432 phrases. No subscription is needed for these packs. If you cancel your subscription, you keep the packs you bought. Health Appointments teaches English for visits to a clinic and does not provide medical advice.\n\nGETTING STARTED\nNo learner account is required. Connect to the internet to download a free AI-generated example voice and any extra packs you choose. You can play installed examples offline. Speaking practice uses the microphone and speech recognition. Offline word checking depends on your device’s English speech resources. Optional online recognition needs internet access.\n\nWord feedback shows what was recognized. For optional sound-level feedback, Sound Coach requires your own Microsoft Azure Speech account and may incur separate charges.\n\nApple shows the local price before purchase. The monthly subscription renews automatically unless canceled. Manage or cancel it in your Apple Account subscriptions.\n\nPrivacy: https://support.happilyapps.com/simply-english/privacy/\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+  },
+  {
+    "track_id": 6842980643,
+    "name": "HiddenCatalog",
+    "seller_name": "Guillaume Contat",
+    "primary_genre": "Entertainment",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/hiddencatalog/id6842980643?uo=4",
+    "bundle_id": "com.hiddencatalog.app",
+    "description": "Streaming services push what everyone is already watching. HiddenCatalog does the opposite: every day, it suggests a handful of little-seen films that are available on the subscriptions you already pay for.\n\nA DAILY SELECTION\n• Every day, a few films that favour what few people have watched, within the rating range you choose.\n• Forgotten classics, world cinema, films from the Sight & Sound poll or the Criterion Collection.\n• A varied selection across services and decades.\n• Each film says why it was picked (\"Foreign gem\", \"Forgotten classic\"…).\n• Another draw when nothing appeals to you.\n\nMADE FOR YOU\n• Tell us which services you subscribe to: we suggest films from their catalogue in your country.\n• Set your tastes, the genres to avoid, and how you feel about subtitles and older films.\n• Pick a discovery mode, from better known to more hidden.\n• Keep the films you like and find them again anytime. Films you have watched or rejected don't come back.\n\nONE TAP AWAY\n• Open the film on the service that streams it, in its app or on its website.\n\nStreaming catalogues change often: availability is refreshed regularly but may have changed in the meantime.\n\nAvailable in English, French, German, Spanish, Portuguese (Brazil and Portugal), Arabic and Chinese.\n\nHiddenCatalog is not affiliated with Netflix, Amazon Prime Video or Disney+. Film data: TMDB. Availability data: JustWatch (via TMDB) and the Streaming Availability API (Movie of the Night)."
+  },
+  {
+    "track_id": 6843052945,
+    "name": "HoldPro: Holding Trainer",
+    "seller_name": "HoldPro Limited",
+    "primary_genre": "Education",
+    "price": 4.99,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/holdpro-holding-trainer/id6843052945?uo=4",
+    "bundle_id": "net.holdpro.app",
+    "description": "Become a Holding Pro\n\nYou can fly a heading and altitude. You understand the theory of which entry to use and how to adjust the turns and legs for wind. You know when to start the timer and adjust the heading bug. You know when to roll out of the turn to be exactly on track. But doing it all at once is a challenge and you need practice to make it second nature. It's just reps you need, and an hour or two saved in the real thing is worth a small fortune.\n\nHoldPro has what you need, and strips out the parts where a full personal flight simulator or procedure trainer gets in the way. HoldPro makes it easy to set up what you need to practice, fly it, pause it, rewind it, try it again, review it, over and over.\n\nHoldPro is a holding pattern trainer for instrument pilots. Fly hold after hold on a simplified EFIS-style HSI, then see exactly what you flew.\n\nPRACTICE THE HOLDS YOU WANT\n• VOR, NDB and GPS holds, at the station or on a VOR radial out to 30 DME\n• Direct, parallel and teardrop entries, or start on a DME arc\n• Let HoldPro pick everything at random, or fix the parts you want to work on\n\nNDB AND ADF TRAINER\nHoldPro is also an NDB and ADF trainer. On an NDB hold you fly the bearing pointer, as with an ADF, and in turns the needle can dip toward the lower wing, as it does with many real ADF installations (ADF dip, or dip error). Choose how far it dips, or turn it off.\n\nONLY THE CONTROLS THAT MATTER\nRoll into and out of turns, start and reset the timer, and set the heading bug and CDI course. No yoke, throttle or rudder to fight.\n\nREWIND AND TRY AGAIN\nTurned in too late? Tap rewind to go back 20 seconds, as many times as you like. Position, heading, bank, heading bug, course and timer all go back exactly as they were.\n\nPAUSE, LOOK AT THE MAP, MOVE THE AIRCRAFT\nTap pause to stop and talk it through: the timer stops, but the heading bug and course still turn, and rewind counts flight time only. Open the map at any time to see your track so far, then drag the aircraft somewhere awkward and fly on from there with the same hold and wind.\n\nMAKE IT HARDER\n• Wind up to 60 kt, with up to ±30% variation in speed and ±30° in direction\n• Turn off the track marker and wind arrow, and fly on heading, needles and clock\n\nMATCH YOUR AIRCRAFT\n• True airspeed from 60 to 250 kt sets the rate-one bank angle\n• Separate roll rates into and out of turns\n• Bearing pointer style, course arrow, and ADF dip in turns on NDB holds\n• ICAO or FAA wording\n\nSEE WHAT YOU FLEW\nYour track drawn over the ideal hold, with miss distance and track at every fix crossing, lap times and a replay.\n\nWorks offline. One purchase: no subscription, no ads, and no data collected.\n\nHoldPro is a training aid for practice. It is not an approved flight simulation training device and does not count toward logged flight time."
+  },
+  {
+    "track_id": 6842742274,
+    "name": "Holywinder",
+    "seller_name": "Barclay McFadden",
+    "primary_genre": "Weather",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/holywinder/id6842742274?uo=4",
+    "bundle_id": "com.mcfiv.holywinder",
+    "description": "Holywinder tells you where and when the wind is good for wing foiling, kiting and surfing on the Charleston coast, from Folly Beach to Bulls Bay.\n\nThe map shows every spot with live wind and the forecast hour by hour for the week: wind speed and gusts, direction against the shore, rain, tide and daylight. Each spot gets a plain score for your sport, so the best place and the next good window are easy to see.\n\nWidget\nPut the next good window at your spot on your Home Screen or Lock Screen. Pick the spot and your sport in the app; the widget updates through the day and opens the map on that spot when you tap it.\n\nMy spots and alerts\nChoose your spot, turn notifications on or off, and get a notice when a good window is coming.\n\nAccount\nThe map and the widget work without an account. Sign in with Apple or Google to save your settings and get alerts. You can delete your account in the app at any time.\n\nHolywinder is free. It has no ads and no purchases."
+  },
+  {
+    "track_id": 6842955846,
+    "name": "Human In The Loop: Recharge",
+    "seller_name": "Bengisu Halezeroglu",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/human-in-the-loop-recharge/id6842955846?uo=4",
+    "bundle_id": "com.thirtyappsthirtydays.humanintheloop",
+    "description": "Robots need charging. Humans need coffee. You're the human in the loop.\n\nYour teammates keep rolling and walking in, and every one of them has a patience bar. Tap a robot and hit Charge. Tap a human and hit Coffee. Pick several of the same kind to serve them all at once for a combo. Give the wrong thing, or let a bar fill up, and you lose a heart.\n\nWHAT'S INSIDE\n• Levels that get harder in fair steps, with 3 stars for a perfect shift\n• Endless mode: how long can you keep everyone running?\n• A daily challenge that's the same for everyone, with streaks\n• Golden bots, twin bots and Monday 9am rushes\n• Power nap slows everyone down; Coffee run serves every human at once\n• Daily missions and a wardrobe of hats, shades and headphones to unlock\n• Game Center leaderboards and achievements\n• A 40-second hands-on tutorial, or skip it\n\nNo ads. No accounts. Works offline."
+  },
+  {
+    "track_id": 6842918766,
+    "name": "India Gold Rate Live: 24K 22K",
+    "seller_name": "Hassan Mehboob",
+    "primary_genre": "Finance",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/india-gold-rate-live-24k-22k/id6842918766?uo=4",
+    "bundle_id": "com.indiagoldrate.live.indiaGoldRateLive",
+    "description": "India Gold Rate Live is India's trusted real-time gold and silver bullion price tracking app. Get official IBJA (India Bullion and Jewellers Association) benchmark rates, MCX live futures, city-wise gold prices, and an advanced 3% GST & BIS Hallmarking jewellery calculator.\n\nWhether you are a jewellery buyer, retail investor, gold trader, or goldsmith, India Gold Rate Live delivers instant market intelligence with bilingual English & Hindi support.\n\nKEY FEATURES:\n\n1. LIVE OFFICIAL BENCHMARK RATES\n- IBJA Official Rates: Morning (AM) & Evening (PM) benchmark rates updated daily.\n- MCX Live Futures: Real-time Multi Commodity Exchange rates for Gold & Silver.\n- All Karat Purities: 24K Pure Gold (999), 24K Standard Gold (995), 22K Hallmark Jewellery Gold (916), 18K Gold (750), 14K Gold (585).\n- Silver 999 Fine Bullion Rate (Per 10 Grams & Per 1 Kg).\n- Platinum 999 Pure Bullion Rate.\n\n2. INDIAN WEIGHT UNITS & MEASUREMENTS\nInstant conversion across traditional and modern Indian bullion units:\n- 10 Grams (Standard Indian retail & trading unit)\n- 1 Gram, 8 Grams (1 Sovereign / Pavan)\n- 1 Tola (11.664 Grams), 10 Tola Gold Bar (116.64 Grams)\n- 1 Kilogram (1000 Grams), 1 Troy Ounce (31.1035 Grams)\n\n3. CITY-WISE GOLD RATES ACROSS INDIA\nTrack live retail jeweller prices in major Indian cities: Mumbai, New Delhi, Chennai, Bengaluru, Hyderabad, Kolkata, Kerala, Ahmedabad, Pune, Jaipur, Lucknow, and Surat.\n\n4. 3% GST & JEWELLERY MAKING CHARGES CALCULATOR\nCalculate the exact bill breakdown before stepping into a jewellery showroom:\n- Base Gold Rate based on purity (24K, 22K, 18K, 14K)\n- Weight in Grams, Milligrams, or Tolas\n- Jeweller Making Charges (Percentage % or Flat INR per gram)\n- BIS Hallmarking Fee & 3% Gold GST (1.5% CGST + 1.5% SGST)\n- Generate a clean itemized digital bill memo with 1-tap sharing.\n\n5. INTERACTIVE TECHNICAL CHARTS\n- Historical price trends: 1 Day, 1 Week, 1 Month, and 1 Year interactive charts.\n- High / Low tracking and percentage price change indicators.\n\n6. BULLION ASSET PORTFOLIO TRACKER\n- Track your physical gold bars, coins, sovereign pavans, and jewellery.\n- Real-time Profit & Loss (P&L) dashboard based on live market spot prices."
+  },
+  {
+    "track_id": 6842997603,
+    "name": "IORIS MOBILE APP",
+    "seller_name": "BCN GROUP LTD",
+    "primary_genre": "Business",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/ioris-mobile-app/id6842997603?uo=4",
+    "bundle_id": "uk.co.bcn.ioris",
+    "description": "The IORIS Mobile App seamlessly connects maritime operations and rescue coordination centres, port, customs and fisheries authorities, as well as military and law enforcement, through a secure, browser-based environment accessible both at sea and ashore. It enables rapid, discreet and real-time communication, enhances maritime situational awareness, and facilitates timely, coordinated and effective incident response.\nThe IORIS Mobile App is part of the IORIS platform, which is used by more than 150 navies, authorities and agencies in over 60 countries across the global maritime domain.\n\nADDED VALUE\nThe IORIS Mobile App extends maritime connectivity beyond the office, enabling policymakers, operational managers, merchant vessel masters, and port and fisheries inspectors to remain connected, informed and responsive wherever they are. It provides immediate access to:\n\n•\tReal-time alerts – Receive timely notifications on incidents, emerging threats and operational developments.\n•\tGroup messaging – Exchange information and coordinate activities securely within designated communities.\n•\tPrivate messaging – Communicate directly and discreetly with other authorised users.\n\nKEY FEATURES\n•\tCommunity Areas – Access dedicated operational groups, with frequently used communities pinned for quick access.\n•\tInteractive Maritime Map – View AIS vessel positions, monitor vessels of interest, and access detailed vessel information, including position, course, speed, vessel type, threat category and threat level, as well as historical tracks.\n•\tOperational Resources – Access shared documents, operational forms, checklists and lists of active users.\n•\tSecure Authentication – Sign in securely and conveniently using biometric authentication or a PIN code.\n\nACCESS\nThe IORIS Mobile App is designed for authorised users across the maritime community, enabling secure, real-time connectivity, operational coordination and situational awareness, both at sea and ashore.\n\n•\tMaritime Operations and Rescue Coordination Centres – Managers and duty officers in MRCCs, Maritime Operations Centres (MOCs) and Information Fusion Centres can receive and exchange messages and alerts while away from their workstations, supported by an interactive maritime map and standardised reporting templates.\n\n•\tNaval, Maritime Law Enforcement and Inspection Authorities – Naval and coast guard personnel, marine police, and customs, fisheries and port inspectors can maintain operational connectivity while deployed at sea or ashore, with access to checklists, operational documents, and the ability to upload reports and photographic evidence.\n\n•\tMerchant Ship Masters – Masters underway can communicate securely, discreetly and in real time with military headquarters and deployed naval assets, share vessel positions, receive tactical guidance and security alerts, and coordinate directly with ports and Maritime Rescue Coordination Centres.\n\n•\tSenior Decisionmakers and Policy-Makers – Senior officials can maintain situational awareness, monitor evolving incidents and crises, and remain informed of operational developments, even when away from their offices"
+  },
+  {
+    "track_id": 6842990973,
+    "name": "Kintsugi: Our Little World",
+    "seller_name": "BRANDON ALEXANDER HARPER",
+    "primary_genre": "Lifestyle",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/kintsugi-our-little-world/id6842990973?uo=4",
+    "bundle_id": "app.floot.u2b50526e3b7646e4817fe76913821020",
+    "description": "Enter our little world.\n\nInspired by the Japanese art of repairing pottery with gold, Kintsugi gives two partners a place to make room for each other, one thoughtful moment at a time.\n\nSAY WHAT WOULD HELP\nSend a check-in, ask for quality time or write a request in your own words. Your person can acknowledge it and reply.\n\nNEVER GUESS\nSave wishes, little favorites and practical ways to offer support. Share what matters to you, from a favorite meal to a helping hand.\n\nMAKE ROOM FOR US\nKeep shared plans, goals and milestones together. Explore date ideas and answer five questions to find a dinner idea you can both enjoy.\n\nKEEP YOUR STORY\nSave photos, voice notes and meaningful moments. Leave a note for later, and cancel it before its scheduled delivery.\n\nA LITTLE SPACE FOR YOU\nWrite in your private journal. Preview a care suggestion and choose whether to share it. Your original reflection and mood stay private.\n\nYOUR SHARED FREQUENCY\nShare audio you have permission to use and control your listening session together. Save music and audiobook links to open in their provider's player. Provider accounts may be required; third-party playback is not automatically synchronized.\n\nCONNECTION BY CHOICE\nEach person has their own account. Partner requests and acceptance happen inside Kintsugi. You can leave a connection, block future requests, export your records or delete your account in Settings.\n\nKintsugi is for adults 18 and older. It provides everyday relationship tools, not therapy or emergency support. Notifications, scheduled delivery and shared playback depend on network, device permissions and service availability.\n\nPublished by Brandon Harper.\nSupport: Kintsugisupport@gmail.com\nPrivacy: https://mykintsugiapp.com/privacy\nTerms: https://mykintsugiapp.com/terms"
+  },
+  {
+    "track_id": 6842997501,
+    "name": "Learn & Run — רצים ולומדים",
+    "seller_name": "yaari weisman",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/learn-run-%D7%A8%D7%A6%D7%99%D7%9D-%D7%95%D7%9C%D7%95%D7%9E%D7%93%D7%99%D7%9D/id6842997501?uo=4",
+    "bundle_id": "com.runandlearn.adventure",
+    "description": "Learn & Run הוא משחק ריצה תלת־ממדי שמשלב מרוץ מהיר עם למידה.\n\nרצים בשלושה נתיבים, קופצים, מחליקים ומתחמקים ממכשולים. כשנתקלים במכשול, עונים על חידה וממשיכים.\n\nמה בפנים\n• 30 רמות שהקושי שלהן עולה\n• 8 עולמות, מהעיר ועד החלל\n• יותר מ־1,000 שאלות במתמטיקה, אנגלית וידע כללי\n• טבלת מובילים כשיש חיבור לאינטרנט\n• מסך מלא ופקדי מגע\n\nהמשחק חינמי. אין פרסומות ואין רכישות בתוך האפליקציה. לשחקנים מתחת לגיל 13 מומלץ הורה בקרבת מקום."
+  },
+  {
+    "track_id": 6842867471,
+    "name": "Let Me Tidy Up: Cozy Sorting",
+    "seller_name": "Shanghai Rutang Internet Technology Co., Ltd.",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/let-me-tidy-up-cozy-sorting/id6842867471?uo=4",
+    "bundle_id": "com.vividogames.letmetidyup",
+    "description": "Your friend's downstairs. The remote is under a sweater. Where do you start?\n\nTap an object on top, uncover what's underneath, and put each find in the right bin. The tray holds what you can't sort just yet. With only a few slots, which thing you pick next matters.\n\n• Uncover familiar finds like socks, snack wrappers, and that missing remote.\n• Sort them into matching bins and watch each room come together.\n• Explore 200 main puzzles and two practice rooms at your own pace.\n• Settle in with warm artwork, gentle sound effects, and a solo nylon-string guitar soundtrack.\n• Play offline. An optional rewarded video for an extra tray slot needs a connection."
+  },
+  {
+    "track_id": 6842864077,
+    "name": "LocalBazar",
+    "seller_name": "Pratik Kumar",
+    "primary_genre": "Food & Drink",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/localbazar/id6842864077?uo=4",
+    "bundle_id": "store.localbazar",
+    "description": "LocalBazar brings food from local restaurants to your door.\n\n• Browse restaurants near you and see which are open\n• Explore dishes: dosa, momos, pizza, biryani, burgers, sweets and more\n• Choose sizes and variations\n• Use your current location to check delivery\n• Pay online securely\n\nOrder from your favourite local kitchens with LocalBazar."
+  },
+  {
+    "track_id": 6842837872,
+    "name": "Loop Mobility",
+    "seller_name": "Ryan Needle",
+    "primary_genre": "Health & Fitness",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/loop-mobility/id6842837872?uo=4",
+    "bundle_id": "com.loopmobility.app",
+    "description": "Loop Mobility builds you a short daily stretching and mobility flow, then coaches you through it move by move.\n\nA FLOW MADE FOR YOU\nTell it where you feel tight (hips, back, shoulders, hamstrings, ankles, neck), what your week looks like (desk job, running, lifting or just moving better), your level, and how many minutes you have. Every day you get a new flow that fits, opens with a warm-up and moves from standing to the floor in a sensible order.\n\nGUIDED, HANDS-FREE\n• Animated figure for every move, so you always know what to do\n• Get-ready countdown, per-side holds with a \"switch sides\" cue and rest between moves\n• Optional dings and vibrations so you can follow along without looking\n• Pause, skip and go back; the screen stays awake\n\nADAPTS TO YOU\nRate a workout too easy, just right or too hard and hold times adjust next time. Skip kneeling or floor work if they don't suit you.\n\n49 MOVES AND QUICK ROUTINES\nBrowse the full library by body area, save favourites and start a timer on any move. Quick routines for a morning wake-up, a desk reset, before a run, before lifting, and winding down. Build and save your own workouts too.\n\nTRACK YOUR PROGRESS\nWeekly goal ring, daily minutes, current and longest streak, and your history.\n\nMEASURE YOUR RANGE OF MOTION\nMeasure a standing side leg raise with the camera. Your joints are detected on the phone, the angle is drawn live, and your best result for each leg is saved so you can see how it changes over time.\n\nPRIVATE BY DESIGN\nNo account, no ads, no tracking. Everything stays on your device.\n\nLoop Mobility offers general movement guidance and is not medical advice. Stop any move that causes pain, and check with a health professional if you have an injury or condition."
+  },
+  {
+    "track_id": 6842357462,
+    "name": "Loopbreak Backyard Break Timer",
+    "seller_name": "Sebastian Krampe",
+    "primary_genre": "Sports",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/loopbreak-backyard-break-timer/id6842357462?uo=4",
+    "bundle_id": "Sebastian-Krampe.Loopbreak",
+    "description": "At a backyard ultra, every minute between loops counts. Loopbreak shows you how much break you have left – no maths, no thinking.\n\nLOOP DONE? TAKE A BREAK!\nOne tap starts the countdown to the next full hour – the next start. During a race, it even starts by itself from the second break on: just open the app.\n\nTWO ALARMS THAT REALLY WAKE YOU\nSet two alarms, for example 5 and 2 minutes before the start. For each alarm, choose: a loud alarm clock that rings even in silent mode until you dismiss it – or a short 20-second sound that stops on its own. So you can close your eyes without worrying.\n\nALWAYS IN VIEW\nThe countdown runs live on the Lock Screen and in the Dynamic Island. Just tap the screen to see the seconds.\n\nSTART WITHOUT UNLOCKING\nAfter your first break, Loopbreak stays on your Lock Screen for the whole race. After each loop, just tap \"Break\" there – no Face ID, no opening the app. Also via Control Center, Action button, widget and Siri.\n\nSTOP FROM THE LOCK SCREEN\nReady early? End your break right on the Lock Screen – without opening the app.\n\nYOUR INTERVAL\nThe default is the full hour. For other formats, choose 30 minutes or enter your own interval.\n\nSTATS\nHow long were your breaks? Loopbreak groups them by race automatically – with average, shortest and longest break. No need to set up races.\n\nBATTERY FRIENDLY\nNothing runs in the background. iOS itself handles the countdown and alarms – important when the race gets long.\n\nSIMPLE AND BEAUTIFUL\nBig digits, calm colours, light and dark mode. Made for tired eyes at 3 a.m.\n\nGERMAN OR ENGLISH\nSwitch any time in the settings.\n\nYOUR DATA STAYS WITH YOU\nNo accounts, no ads, no tracking. Everything stays on your iPhone.\n\nTRY IT FREE FOR 7 DAYS\nUse Loopbreak with all features for a week. After that, unlock it forever with a one-time purchase – no subscription."
+  },
+  {
+    "track_id": 6842693542,
+    "name": "Mail Mania: Sorting Game",
+    "seller_name": "Mark Fairless",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/mail-mania-sorting-game/id6842693542?uo=4",
+    "bundle_id": "com.fairware.mailmania",
+    "description": "The mail is piling up, and it's your job to sort it.\n\nMail Mania is a fast arcade sorting game. Letters, packages and magazines ride down the conveyor belt. Drag each one into its matching bin before it reaches the shredder. Soda cans, banana peels and other trash ride along too. Leave the trash on the belt and let the shredder eat it.\n\nThe longer you last, the faster the belt runs. How long can you keep up?\n\nHOW TO PLAY\n• Drag each piece of mail into its matching bin.\n• Leave the trash on the belt.\n• You start with 3 lives. You lose one when mail reaches the shredder, when mail goes in the wrong bin, or when you bin trash.\n• A postcard bin opens partway through a run.\n\nCHAIN COMBOS\nEvery correct sort scores points. Sort 10 in a row for x2 and 25 in a row for x3, with a bonus every 10. Fill a bin to empty it for bonus points. One mistake resets the combo.\n\nGRAB POWER-UPS\nTap a power-up on the belt to grab it:\n• Slow-Mo slows the belt down for 8 seconds.\n• Bonus Blitz doubles every point for 10 seconds.\n• Auto-Sort sends all the mail on the belt to its bin.\n• Extra Life gives you one more chance.\n\nCLIMB THE LEADERBOARD\nSign in with Apple or Google, choose a name, and every run you finish is posted to the global leaderboard. You don't need an account to play, only to post scores.\n\nONE MORE RUN\nPixel art, arcade sounds and quick runs make Mail Mania easy to pick up and hard to put down. One more run. Just one more."
+  },
+  {
+    "track_id": 6842755106,
+    "name": "Majlisa",
+    "seller_name": "Zeeshan Yousaf Muhammad Yousaf",
+    "primary_genre": "Business",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/majlisa/id6842755106?uo=4",
+    "bundle_id": "com.majlisa.ios",
+    "description": "Majlisa brings the Gulf's jobs and startups together in one app, in English and Arabic.\n\nJOBS\n• Search jobs by keyword, city, country and category\n• Apply with your profile and CV\n• List yourself as a job seeker so employers can find you\n• Post jobs and manage applicants\n\nSTARTUPS\n• Discover reviewed startups, projects and investors\n• Founders find investors who fit their sector, stage and amount\n• Connect by requesting an introduction\n• Report anything that looks wrong, and block members you don't want to see\n\nPosts written by members can be translated automatically between English and Arabic.\n\nStay safe: never pay money to get a job. Majlisa does not handle money or give investment advice."
+  },
+  {
+    "track_id": 6842666427,
+    "name": "Meme Battle: Meme & Quote Quiz",
+    "seller_name": "Dogukan Guler",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/meme-battle-meme-quote-quiz/id6842666427?uo=4",
+    "bundle_id": "com.premiumyazilim.memezeit",
+    "description": "Can you finish the legendary line? Which year did that video go viral?\nMeme Battle is a quiz packed with quotes, memes and unforgettable moments from all over the world – a flag shows where each one comes from.\n\nGAME MODES\n• Finish the line: fill in the missing word\n• What do you say here?: read the situation, pick the meme that fits\n• Which situation?: see the line, pick when people say it\n• Where's it from?: which film, show or meme?\n• Which year?: put the moment in the right year\n• Daily 5: the same questions for everyone – keep your streak and share your score\n• Party mode: pass the phone, 20 seconds each, most right answers wins\n• Blitz: how many can you get in 60 seconds?\n• Jokers: 50:50, hint and skip\n• My mistakes: replay the ones you got wrong\n• Challenge a friend: same 10 questions, send a code, see who wins\n\nMEME DICTIONARY\nFor every meme, line and slang word: what it means, where it comes from, when people say it in everyday chat – with an example message. Save favourites, share as a story card, and get a \"meme of the day\".\n\nLEVELS & BADGES\nEvery right answer earns XP. Level up, collect badges – and streak freezes save your streak if you miss a day.\n\nTIMELINE\nEverything you get right unlocks on your timeline, year by year.\n\nLEARN LANGUAGES\nGerman and Turkish lines come with meanings in English, plus every German \"Youth Word of the Year\".\n\n• English, German and Turkish\n• No subscription: \"Everything + no ads\" is a one-time purchase\n• No account needed\n\nScenes open in YouTube's official player; videos stay on YouTube."
+  },
+  {
+    "track_id": 6842408283,
+    "name": "Mitti Play",
+    "seller_name": "Kholmumin Tursinboev",
+    "primary_genre": "Entertainment",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/mitti-play/id6842408283?uo=4",
+    "bundle_id": "uz.mittiplay.ios",
+    "description": "Mitti Play is a calm video room for young children where a parent chooses every video.\n\nIt opens with hundreds of Uzbek cartoons, fairy tales and learning videos. In the Parents area you can hide anything you don't want your child to see. The home screen, Up Next and recommendations only ever show what you approved. No endless feed, no shorts, no comments.\n\nPARENTS STAY IN CHARGE\n• The Parents area opens only with your iPhone's Face ID, Touch ID or passcode.\n• Set a daily screen-time limit. When it runs out, a friendly break screen appears, and only you can add more time.\n• See how many minutes went to videos and games each day this week.\n\nGAMES WITHOUT THE INTERNET\n• Six simple games: Balloon Pop, Memory Match, How Many?, Number Merge, Catch the Moon and Pop the Number.\n• Children collect stickers in a sticker book as they play.\n\nPRIVATE BY DESIGN\n• No accounts, no sign-up, no analytics, no ads of our own.\n• The library, screen time and stickers stay on your device.\n\nAvailable in Uzbek and English."
+  },
+  {
+    "track_id": 6842948184,
+    "name": "Mırmır: 3D Pet Friends",
+    "seller_name": "Mert Sarper Buyuk",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/m%C4%B1rm%C4%B1r-3d-pet-friends/id6842948184?uo=4",
+    "bundle_id": "com.mirmirstudio.mirmir",
+    "description": "Start your day with the purr of a neighborhood cat. In Mırmır, your 3D pets react to your touch, play, nap and perform their own tricks.\n\n12 ANATOLIAN FRIENDS\nPaşa the ginger cat, Lülü the dancer, İnci the Van cat, Karabaş the Sivas Kangal, Pamuk the Angora cat, Maviş the budgie, Limon the cockatiel, Yumak the Angora rabbit, Tosbik the tortoise, Kınalı the lamb, Fındık the squirrel and Pofuduk the hedgehog.\n\nWHAT YOU CAN DO\n• Tap \"Call\": every friend has its own trick. The tortoise plays peekaboo, the lamb bounces, Lülü dances.\n• Feed, stroke, brush and play. Let Maviş copy your voice.\n• Complete care tasks that change every day and collect keepsakes.\n• Unlock gifts for your days together: Star Headband, Round Glasses, Party Hat.\n• A different friend visits for the whole day, every day.\n• Collect the keepsakes your friend brings in a 30-piece Keepsake Book.\n• Share the \"What we did today\" card with family after a parent check.\n• Beat your best in 3 mini games.\n• Discover where the friends come from in the Field Guide, with Read Aloud.\n• Take photos and keep them in your Polaroid Memory Album.\n• Cozy living room, Istanbul balcony, Anatolian highland, or your own room with AR.\n• Keep your friend in sight with the Home Screen widget.\n\nPEACE OF MIND\nNo ads, no subscriptions, no account. Photos stay on your device. Purchases, sharing and external links sit behind a parental gate.\n\nPaşa and Lülü are always free; the others take turns as the guest of the day. The Anatolian Friends Pack unlocks the other 10 friends and the Decor Pack unlocks Cappadocia and the snowy rooftop; both are optional one-time purchases."
+  },
+  {
+    "track_id": 6842892682,
+    "name": "Moto Brawl: Saigon Rush",
+    "seller_name": "Said Lamaarague",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/moto-brawl-saigon-rush/id6842892682?uo=4",
+    "bundle_id": "com.motobrawl.saigonrush",
+    "description": "Ride a scooter through the craziest streets of Vietnam — and punch your way to the top!\n\nWeave through Saigon traffic, dodge cars, buses, cows and potholes, and knock rival bikers off the road. When the police show up, things get serious. How long can you survive?\n\nLIVE STREET CLOCK — the streets follow your real time! Ride during rush hour for heavier traffic and DOUBLE score, or take a night ride through neon Saigon for x1.5.\n\n• 4 hand-crafted rides: Saigon by day, Saigon by night, the countryside and the Ha Giang mountain pass\n• Punch and kick rival bikers, take down the police boss\n• Customize your rider's helmet and shirt\n• Second chance: continue your run where you crashed\n• Free shield and boost before you ride\n• Local and worldwide Top Survivors leaderboard\n• Simple one-thumb steering, made for iPhone and iPad"
+  },
+  {
+    "track_id": 6842961706,
+    "name": "Music Notebook - Staff - Sheet",
+    "seller_name": "Davut Engin",
+    "primary_genre": "Music",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/music-notebook-staff-sheet/id6842961706?uo=4",
+    "bundle_id": "com.davutengin.notadefteri",
+    "description": "Put the tune in your head on the staff, add its chords, hear it right away and share it as a clean page of sheet music.\n\nWRITE\n• Tap the staff to enter notes, with durations, sharps, flats, quarter tones, ornaments and repeats close at hand\n• Stack several instruments in one score\n• Add lyrics below the notes\n\nWRITE CHORDS\n• Write chords above the notes and get guitar chord diagrams automatically\n• No notes needed: put chords over lyrics and keep a songbook\n• Export chords, with diagrams if you like, on your PDF and PNG pages\n\nLISTEN AND PRACTISE\n• Play it with a piano sound, or have it read or sung in solfège\n• Change the speed and start from any note\n• See note names and guitar chord diagrams while it plays\n\nSHARE\n• Export to PDF, PNG and MusicXML\n• Design your own page template\n• Import MIDI and MusicXML files\n\nSTAY ORGANISED\n• Search by region, style and tag to find a score fast\n• Your scores stay on your device, with no account needed\n\nThe app is available in English and Turkish. It contains ads; a single one-time purchase removes all of them."
+  },
+  {
+    "track_id": 6842481121,
+    "name": "Orbiq: Daily Brain Games",
+    "seller_name": "MUHAMMET AKKOC",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/orbiq-daily-brain-games/id6842481121?uo=4",
+    "bundle_id": "com.arvionstudios.orbiq",
+    "description": "Train your brain in about 4 minutes a day.\n\nOrbiq gives you 3 short exercises every day, picked from four areas: memory, focus, logic and visual thinking. Every exercise paints a piece of your mind. Play a little each day and watch it fill with color.\n\n27 EXERCISES\n• Memory: 2-Back, reverse span, hidden route, matching pairs\n• Focus: flip it, rule switch, trap, color vs word, number hunt\n• Logic: mental math, number sequences, sudoku, fruit math\n• Visual: mental rotation, patterns, connect paths, block puzzle\nEach one takes about a minute and gets harder as you improve.\n\nSEE YOUR PROGRESS\nFollow your own mind score and four skills, compare today with your first day and get a weekly report with tips from your coach.\n\nA 28-DAY PLAN\nStart a program for your weakest skill: short daily exercises for four weeks.\n\nCLIMB THE LEAGUE\nEvery exercise earns points. Start in Bronze and work your way up to Silver, Gold and Diamond.\n\nTHE WORLD RACE\nThe same 20 questions for everyone, every day. See where you rank and challenge your friends.\n\nA HABIT THAT STAYS SMALL\nOpen, play 3, done. Streaks and gentle reminders help you come back tomorrow. Missed a day? Nothing is erased.\n\nSHORT SELF-TESTS\nPersonality, stress level, procrastination type, chronotype, focus style and more. For fun and self-awareness, not a diagnosis.\n\nAvailable in 15 languages.\n\nOrbiq is a game. It is not a medical device or an IQ test, and it is not intended to diagnose, treat or prevent any condition. Scores are there to help you follow your own progress in the game."
+  },
+  {
+    "track_id": 6843033068,
+    "name": "Orvka",
+    "seller_name": "FigTech LLC",
+    "primary_genre": "Sports",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/orvka/id6843033068?uo=4",
+    "bundle_id": "com.orvka.app",
+    "description": "Orvka is the free way to predict soccer scores and compete with your friends, with the analysis to back up every pick.\n\nPick the score of every match, see how likely it is, and climb your league table as results come in. No money, no betting. Just bragging rights.\n\nKNOW BEFORE YOU PICK\n• Score map: the chance of every scoreline, drawn from bookmaker prices\n• Win, draw and loss chances on every match\n• Form, table position and home and away records for both teams\n• Team news: who is injured or suspended, and when they are back\n\nPLAYER ANALYSIS\n• Form chart: each player's recent ratings against their season average\n• Strength badges that show what a player is best at\n• Season stats ranked against players in the same position\n\nPLAY WITH FRIENDS\n• Create a private league and invite friends with a link\n• One pick per match counts in every league you play\n• See everyone's picks after kickoff and who moved up the table\n• Track your record against the bookmakers\n\nCOMPETITIONS\nInternational tournaments, including the World Cup, and top European and Latin American leagues. New competitions are added through the season.\n\nHOW IT WORKS\n1. Sign up free in seconds\n2. Pick a competition and predict scores before kickoff\n3. Earn points for correct results and exact scores\n4. Top your league\n\nNo wagering. No real money. Just you, your picks and your friends."
+  },
+  {
+    "track_id": 6842562679,
+    "name": "Pattern Tiles: Nonogram",
+    "seller_name": "Jenagan Indirasenan",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/pattern-tiles-nonogram/id6842562679?uo=4",
+    "bundle_id": "de.musterkachel.app",
+    "description": "Read the numbers. Fill the squares. Discover the picture.\n\nPattern Tiles is a calm nonogram game on warm paper. The numbers beside each row and column tell you how many squares are filled, and move by move a picture appears. Once it is solved, the grid fades away and your picture lights up in its own colors.\n\nEvery puzzle has exactly one solution and can be solved by line logic alone. You never have to guess.\n\nSMALL TO LARGE\n• 250 puzzles in 10 chapters, from First Prints to the Master Sheet: 94 motifs and 156 symmetric pattern sheets, a little harder step by step\n• Three sizes: 5×5 to warm up, 10×10 for a coffee break, 15×15 for long evenings\n• A new Daily Tile every day to keep your streak going, a little larger on Sundays\n• Unlimited random tiles with symmetric patterns in all three sizes\n\nFEELS RIGHT\n• Drag to fill a whole run in one stroke\n• Finished numbers check themselves off, completed lines get their crosses automatically\n• Undo and redo at any time\n• Subtle haptics and soft sounds that can be turned off\n\nHINTS THAT TEACH\nStuck? A hint first points out any mistakes, or else explains the next safe deduction in one sentence. You learn the technique instead of just getting the answer.\n\nMADE FOR EVERYONE\n• VoiceOver reads every square and offers fill, cross and clear as actions\n• Reduce Motion is respected\n• Light and dark mode, for iPhone\n• Play in English or German\n\nFREE AND OFFLINE\nAll 250 puzzles, the Daily Tile and the random tiles are free. No account, no subscription. Pattern Tiles works completely offline, and your progress stays on your device."
+  },
+  {
+    "track_id": 6842464346,
+    "name": "Popless: No Login Pop-ups",
+    "seller_name": "KUAN-CHIH HUANG",
+    "primary_genre": "Utilities",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/popless-no-login-pop-ups/id6842464346?uo=4",
+    "bundle_id": "com.accelease.Popless",
+    "description": "Tired of \"Log in to continue\" every time you open an Instagram link in Safari? Popless is a Safari extension that removes the login pop-up and the \"Open in app\" nag, keeps the page scrollable, and hides sponsored posts. Works on Instagram, Threads and X. No account needed.\n\nWHAT IT DOES\n• Removes the login and sign-up pop-ups that cover the page\n• Removes \"Open in app\" and \"Get the full experience\" cards and bars\n• Keeps the page scrollable (the scroll lock that comes with the pop-up is released)\n• Hides posts marked Sponsored or Promoted\n• Works in every language the sites show, not only English\n\nWHERE IT WORKS\nInstagram, Threads and X (Twitter), in Safari on iPhone. It runs only on those three sites and never touches any other page.\n\nPRIVATE BY DESIGN\n• Runs entirely on your iPhone. No network access, no account, no analytics, no tracking.\n• Never reads or stores cookies and never logs in for you.\n\nWHAT IT CANNOT DO\nThese sites show logged-out visitors only part of their content. Instagram shows the first rows of a profile, X the first posts, Threads a short feed. Popless removes the pop-ups that block what is already on the page; it does not fetch more. Pages that a site redirects to its own log-in page (for example the X home timeline) stay that way.\n\nHOW TO TURN IT ON\n1. Open Settings → Apps → Safari → Extensions → Popless (on iOS 17: Settings → Safari → Extensions).\n2. Turn on Allow Extension.\n3. Set each website to Allow.\nThe app shows the current status and walks you through it.\n\nQuestions, or a site that stopped working? Use the Support link on this page."
+  },
+  {
+    "track_id": 6842697078,
+    "name": "PowerCheckIn",
+    "seller_name": "PowerShift Tech Inc",
+    "primary_genre": "Productivity",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/powercheckin/id6842697078?uo=4",
+    "bundle_id": "com.powershifttech.powercheckin",
+    "description": "PowerCheckIn helps you set monthly goals and actually reach them, with the people who keep you accountable.\n\nSET GOALS THAT MOVE\n- Name a goal for the month and pick its life area: health, finances, career, family and more.\n- Break it into checklist steps. Progress updates as you tick them off.\n- Check in with an honest progress note, what got in the way, and your next step.\n- Every finished goal becomes a win you can look back on.\n\nDO IT TOGETHER\n- Create a partner or group space and invite your circle with a code.\n- See each other's goals and progress, without comparisons.\n- Share a goal so you work on it together, hand a goal to someone else, or assign a single step to the person doing it. They get a notification right away.\n\nSTAY ON TRACK\n- Check-in reminders on your phone.\n- Speak a check-in, goal or to-do instead of typing it.\n- Scheduled steps show on your calendar.\n\nVISION BOARD, TO-DOS AND WIDGETS\n- Build a vision board from your own words and photos, and turn it into one picture.\n- Keep a to-do list with sub-items.\n- Home Screen and Lock Screen widgets for your next step, to-dos and vision board.\n- Ask Siri: \"Check in with PowerCheckIn\", \"Add a to-do in PowerCheckIn\" or \"What's next in PowerCheckIn\".\n\nSAFE BY DESIGN\n- Report or block any member, from their card or their content. Our team reviews every report within 24 hours.\n- Delete your account from inside the app at any time.\n\nPLANS\nSolo is free forever. Circle unlocks partner and group spaces, invites, shared progress and printable worksheets. Circle Pro adds spreadsheet downloads and the interactive mini apps. The same account and plan work in the app and on powercheckin.com.\n\nSPONSORED CARDS\nThe app shows sponsored cards from businesses. PowerCheckIn sells these spaces directly: no ad networks and no tracking.\n\nSubscriptions renew automatically each month or year at the price shown until cancelled. Payment is charged to your Apple Account. Cancel at least 24 hours before the renewal date in Settings > your name > Subscriptions.\n\nTerms of Use: https://powercheckin.com/terms\nPrivacy Policy: https://powercheckin.com/privacy"
+  },
+  {
+    "track_id": 6842750567,
+    "name": "Pullback Pals: Toy Car Game",
+    "seller_name": "HORUS ENTERTAINMENT LIMITED",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/pullback-pals-toy-car-game/id6842750567?uo=4",
+    "bundle_id": "com.horusent.pullback.pals",
+    "description": "Pull back your toy car, let go, and watch it zoom, jump and fly through a giant house!\n\nPullback Pals is a cute toy car game about one big night-time adventure. Glim the moon lamp has gone dark, and the only spare battery is far away at the end of the garden. Pick a pal, stretch the hair band like a slingshot and launch your little car across bedroom floors, kitchen rugs, bathroom tiles and muddy garden paths.\n\nPULL BACK, LET GO, FLY\n• One-finger controls: drag down to pull the slingshot, let go to launch\n• Steer your mini car, jump off ramps and storybooks and earn air bonuses\n• Pick the right path: sticky tape, spilled juice, bubbles and oil slicks are waiting\n\nUPGRADE YOUR TOY CAR\n• Three simple upgrades: Sling, Car and Income\n• Every upgrade sends your car further than the run before\n• Watch your car being built part by part, from a bare crate to a real racer\n• Grab rockets and magnets on the road for a big boost\n\n5 WORLDS, 5 FUNNY BOSSES\n• The Bedroom, the Living Room, the Bathroom, the Garden and the Garage, each with its own car\n• Get past a toy train, a domino wave, a march of rubber ducks, a sprinkler and a robot vacuum\n• Every chapter is longer and trickier than the one before\n\n9 CUTE ANIMAL PALS\n• Bobo the bear cub, Mimi the bunny, Miso the kitten, Biscuit the puppy and more\n• Every pal has a skill: hop through paint, paddle across ponds, glide further off jumps\n• Switch pals any time and pick the best rider for each chapter\n\nCOZY AND RELAXING\n• No loud background music: soft, satisfying ASMR-style sounds\n• Wheels splash through puddles and leave tracks behind\n• Short runs, perfect for a quick break. Play offline, any time\n\nREWARDS EVERY DAY\n• Daily gifts and daily tasks with rewards that really help\n• Fill the ticket jar, open chests and unlock new pals\n\nLove car games, slingshot games, RC car and mini car racing, or just cute animals in tiny cars? Pullback Pals is for you. How far can your toy car go?"
+  },
+  {
+    "track_id": 6842687121,
+    "name": "QuadTalk",
+    "seller_name": "RoameoRoameo, LLC",
+    "primary_genre": "Social Networking",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/quadtalk/id6842687121?uo=4",
+    "bundle_id": "com.quadtalk.app",
+    "description": "QuadTalk is a local feed for your college campus. Read what people on campus are saying, post while you're there, and catch up from anywhere.\n\nNo sign-up. QuadTalk never asks for your name, email or phone number. You get a screen name made of a color, a mascot and a number.\n\nPosts belong to a place. You can post to a campus while you're on it, and for 6 months after your last post there, so breaks and semesters abroad still count. Anyone can read a campus feed.\n\nNothing lasts. Posts are deleted within 7 days.\n\nYour campus keeps it clean.\n• Posts are checked automatically before they appear.\n• Anyone on campus can flag a post. A flagged post is hidden right away while people from that campus review it.\n• Hide this person removes someone from your feed.\n• Threats and illegal content go to the QuadTalk team, who can block a device.\n\nAlso in QuadTalk:\n• A map of nearby campuses\n• Live updates while you're on campus\n• Translate a post into your language\n• Light and dark themes\n\nQuadTalk is for adults 18 and over.\n\nPrivacy policy: https://quadtalk.app/privacy/\nQuestions: support@roameoroam.com"
+  },
+  {
+    "track_id": 6842612256,
+    "name": "Reelplay: Short Micro Dramas",
+    "seller_name": "Hello Social Holdings Pty Ltd",
+    "primary_genre": "Entertainment",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/reelplay-short-micro-dramas/id6842612256?uo=4",
+    "bundle_id": "app.reelplay",
+    "description": "Reel Play is short drama made for your phone. Every series is filmed upright and cut into episodes of a minute or two, so a whole story fits into your day.\n\nSTART FREE The first 10 episodes of every series are free. You can look around and watch a few episodes before you make an account.\n\nA STORY FOR EVERY BREAK Billionaire romance, revenge, family secrets, second chances and fantasy. More than 100 series to choose from.\n\nMADE FOR ONE HAND Full-screen vertical video. Swipe to the next episode, and Reel Play remembers where you stopped. Keep the series you love in My List.\n\nSUBTITLES Choose a subtitle language or switch subtitles off, where a series has them.\n\nNO ADS Nothing interrupts the story.\n\nCOINS OR MEMBERSHIP Unlock the episodes you want with coins, or take a membership and watch without unlocking one by one.\n\nMemberships: monthly or yearly. Payment is charged to your Apple Account when you confirm. A membership renews automatically unless you cancel at least 24 hours before the end of the period. Manage or cancel it in your Apple Account settings. Coins can be used only inside Reel Play.\n\nTerms of Use: https://reelplay.app/terms-and-conditions Privacy Policy: https://reelplay.app/privacy-policy"
+  },
+  {
+    "track_id": 6842766298,
+    "name": "Roundr: WOD & Workout Timer",
+    "seller_name": "MW Cloud Solutions LLC",
+    "primary_genre": "Health & Fitness",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/roundr-wod-workout-timer/id6842766298?uo=4",
+    "bundle_id": "app.fewthings.roundr",
+    "description": "Simple workout timer. You bring the workout, Roundr keeps the clock.\n\nNo ads.\nNo account.\nNo subscription.\nYour log stays on your phone.\n\n▶ EVERY FORMAT\n• AMRAP, with sets and rest\n• EMOM, including Death By\n• For Time: counts up, optional cap, You go I go\n• Tabata: your own work, rest and sets\n• Mix: chain blocks of different formats\n• Stopwatch, Rest Timer, Get Ready countdown\n• Start Again: your last workout in one tap\n\n▶ A CLOCK YOU CAN READ FROM ACROSS THE GYM\n• Big ring and digits, landscape wall-clock mode\n• Clock Only: pinch until only the digits are left\n• Screen stays on at full brightness, flashes on cues\n• Keeps running with the screen locked, during calls and when you switch apps\n• Two-column layout on iPad\n\n▶ CUES OVER YOUR MUSIC\n• Spoken countdown, Go, halfway, 10 seconds, last round and Time\n• Recorded human voices or tones: Gym Timer, Chime, Bell, Gong, Soft\n• Signal Every: an extra signal at a fixed interval\n• Its own vibration for each signal\n• Your music keeps playing in any player; cue volume is separate\n• Lowering the music is a switch, never forced\n• Cues are timed from the start of the workout, so they stay on the second with the screen locked\n\n▶ ON YOUR WRIST (PRO)\n• Apple Watch app: every format and your presets on the wrist, even without your phone; results go to your log\n• Or follow your phone's clock on the wrist, with complication and Smart Stack\n• Apple Health: save your workouts with heart rate from Apple Watch\n\n▶ FILM YOUR WORKOUT (PRO)\n• The clock in the picture, one take, straight to Photos\n• Live numbers in the video: calories, meters, pace, rate and watts from Concept2 RowErg, SkiErg and BikeErg, air bikes such as the Echo Bike and other Bluetooth bikes and rowers, up to three machines\n• Heart rate in the video from Apple Watch, a chest strap or a watch that shares it, such as Garmin\n\n▶ YOUR LOG\n• Every workout saved automatically, with rounds, reps, weight and splits\n• Calendar, search, totals and your streak in weeks\n• CSV export, backup and restore\n\n▶ IN THE GYM\n• Classics: the Girls and Hero benchmark workouts, ready to start\n• On a TV with AirPlay, or as a web page on the same Wi-Fi, with your box's name and logo\n• Follow Live: a coach leads, up to 28 phones nearby follow\n\n▶ OUTSIDE THE APP\n• Siri and Shortcuts: start a workout by voice\n• Lock Screen and Dynamic Island with Pause, Round, Finish and Skip\n• Widgets, controls and the Action button\n\n▶ SHARE\n• Share your result as a card\n• Send a workout to a friend by link or QR code; their clock waits for Start\n\n▶ WHAT'S FREE?\nAll workout types: AMRAP, EMOM, For Time, Tabata and Mix. Plus everything else above that isn't marked Pro. No ads, no time limit.\n\n▶ WHAT'S PRO?\nOne purchase. No subscription.\n• Apple Watch app and Apple Health\n• Record Video with machine data and heart rate\n• Presets: save your workouts, each with its own sound and voice\n• Scan: a photo or text of a workout becomes a timer\n• Race Simulation: 8 × 1 km plus 8 stations, full or half\n• Competition: athletes, divisions, heats, lanes, up to five workouts, leaderboard and big screen\n• iCloud Sync for your log and presets\n• Chromecast and Google TV\n• More color sets and your own colors\n• Pro voices by native speakers (iOS 26.4 or later)\nLook before you pay: Scan reads, Race Simulation opens and the camera shows the clock before you buy.\n\n▶ PRIVACY\nYour log stays on your phone, or in your own iCloud with Pro. Anonymous usage statistics help us improve Roundr; turn them on or off in Settings.\n\nMade for functional fitness, HIIT, CrossFit-style workouts and HYROX race prep. Roundr is an independent app and is not affiliated with, endorsed or sponsored by CrossFit, LLC or HYROX."
+  },
+  {
+    "track_id": 6843047229,
+    "name": "RTS Book: UAE Accounting & VAT",
+    "seller_name": "RTS BUSINESS CONSULTING FZCO",
+    "primary_genre": "Business",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/rts-book-uae-accounting-vat/id6843047229?uo=4",
+    "bundle_id": "com.rtsbook.app",
+    "description": "RTS Book is accounting software built for UAE businesses and the accountants who work with them. Keep your invoices, expenses, VAT and Corporate Tax work in one place, on iPhone, iPad or computer.\n\nSALES AND INVOICES\n• Create and issue tax invoices and credit notes in English and Arabic\n• See who has paid and which invoices are overdue\n• Generate PDF invoices to share with customers\n\nEXPENSES AND PURCHASES\n• Record expenses and supplier bills\n• Photograph receipts and keep them with the transaction\n\nVAT\n• Prepare VAT 201 return figures by Emirate, tied to your ledger\n• Download a VAT working paper for review before filing\n• Generate the FTA Audit File (FAF) for a VAT period\n\nCORPORATE TAX\n• Follow Corporate Tax deadlines in the tax calendar\n• Prepare figures for your Corporate Tax return\n\nBANKING AND REPORTS\n• Import bank statements and reconcile them\n• Profit and Loss, Balance Sheet and Cash Flow Statement\n• Customer and supplier balances and aging reports\n\nDOCUMENT VAULT\n• Store documents privately with their retention dates\n• Every view and download is logged\n\nFOR ACCOUNTANTS\n• Work with several client companies and switch between them in one tap\n\nSECURITY\n• Each company's data is kept separate\n• Sign in with an authentication code for extra protection\n\nRTS Book is designed for professional review before filing. It does not file returns with the FTA for you.\n\nAn RTS Book account is required to use the app."
+  },
+  {
+    "track_id": 6842548929,
+    "name": "SabiLab",
+    "seller_name": "SabiLab Inc.",
+    "primary_genre": "Education",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/sabilab/id6842548929?uo=4",
+    "bundle_id": "com.sabilab.app",
+    "description": "Your child isn’t behind. They’re missing a step.\n\nSabiLab is maths practice built for Nigerian classrooms and homes. A short diagnostic finds exactly where each child is stuck, then Smart Practice works on that step until it clicks.\n\nFor pupils: sign in with a 4-digit PIN, practise at your own pace, and watch your progress map fill up as you earn XP and badges.\n\nFor parents: link your children, see what they're working on and where they need help, and get messages from their teachers.\n\nFor schools: set up classroom devices so a whole class can share tablets, and see which pupils need help and why."
+  },
+  {
+    "track_id": 6842962264,
+    "name": "Shadio: Speak English",
+    "seller_name": "ID-E Technologies LLC",
+    "primary_genre": "Education",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/shadio-speak-english/id6842962264?uo=4",
+    "bundle_id": "com.ergunakin.shadio",
+    "description": "Speak English without stopping to think. Shadio trains fluency with shadowing: you listen to a native-speed sentence and speak along with it, again and again, until it flows.\n\nEvery sentence climbs a six-step ladder:\n• Listen: hear the sentence at natural speed.\n• Shadow: speak together with the voice, half a second behind.\n• Blind shadow: same thing, text hidden.\n• Echo: hear it, then say it on your own.\n• Speed up: the voice gets faster; keep up.\n• Retell: say it from memory.\n\nShadio scores what matters for fluency: continuity and pace. Pauses, restarts and dragging behind the speaker cost points; a clean, even sentence earns stars. Pronunciation is not judged, so you can focus on rhythm first.\n\nWHAT YOU GET\n• 30 units from A2 to B2: daily life, work, travel, opinions, stories. 8 sentences each, with short hints in Turkish.\n• Your own texts: paste anything, an email, a script, a speech, and shadow it sentence by sentence.\n• A live flow line that shows where you spoke and where you stopped.\n• Streaks, daily goals, badges and a progress view that shows your pace improving.\n• Adjustable voice speed and voice selection.\n\nPRIVATE BY DESIGN\n• No account, no sign-up. Everything stays on your phone.\n• The microphone is used only to detect when you speak; your voice is never recorded or uploaded.\n• Works offline. No ads.\n\nSHADIO PRO\nThe first 4 units and one own text per day are free. Pro unlocks all 30 units and unlimited own texts. Choose a monthly or yearly subscription (yearly starts with a 7-day free trial) or a one-time lifetime purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period; manage them in your Apple ID settings.\n\nTerms of use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy policy: https://www.shadio.app/privacy"
+  },
+  {
+    "track_id": 6842499781,
+    "name": "SheetCraft",
+    "seller_name": "Thanet Wongsing",
+    "primary_genre": "Music",
+    "price": 17.99,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/sheetcraft/id6842499781?uo=4",
+    "bundle_id": "com.Thanet.ThaiSheet",
+    "description": "SheetCraft is a lead sheet editor for iPad, designed for musicians, teachers, and music learners. Bring chords, melody, rhythm, and lyrics together, then prepare your score for rehearsal, teaching, printing, or sharing.\n\nCREATE AND EDIT\n• Enter chords, melody, rhythm, lyrics, and musical markings.\n• Display melodies using staff notation or solfege syllables.\n• Set the key, time signature, and tempo, and transpose chords and melodies.\n• Work with slash chords such as A/C# and bass changes such as /E.\n\nWRITE AND ARRANGE\n• Write chords and annotate your score with Apple Pencil.\n• Customize page layout, fonts, and colors. Use Arrange Score to move, resize, or group score elements.\n• Place staff lines, six-string TAB guides, clefs, and other symbols with optional snap guides. Add notes and rests from the Melody tab.\n• Change equivalent chord spellings while preserving the bass.\n\nIMPORT AND REVIEW\n• Import an image or PDF page and review recognized chords measure by measure.\n• Adjust measure boundaries and rhythm subdivisions, correct chord names, and confirm a whole measure at once.\n• Import MusicXML and MIDI files for further editing.\nImage and handwriting recognition may produce errors. Review results against your original material before use.\n\nORGANIZE AND SHARE\n• Group songs in your library.\n• Export PDF, PNG, or JPEG for printing and sharing.\n• Save editable JSON copies for later use in SheetCraft.\n• Work in Thai or English and open the in-app guide whenever you need help.\n\nPRACTICE HANDWRITTEN CHORDS\nOpen App settings > Chord Handwriting > Practice and test handwriting. Try writing F#7 on the practice pad with your finger or Apple Pencil. Practice works offline.\n\n• Handwriting Guide gives tips for each chord and helps you distinguish similar symbols such as 4 and Δ.\n• Stroke Animation shows the stroke order. Slow it down or step through one stroke at a time.\n• Ghost Writing lets you trace a guide, adjust its opacity, then hide it to write unaided.\n• Smart Feedback offers hints when you pause, such as a missing crossbar in a sharp sign.\n• Personal Accuracy Report shows your saved test results and which symbols the app often confuses.\n\nYOUR HANDWRITING AND PRIVACY\nYou can let SheetCraft remember confirmed chord corrections on your iPad. Practice and saved tests do not automatically upload samples. Optional App Lock supports Face ID or Touch ID on compatible devices.\n\nIf you are 20 or older, you can opt in to share samples to help improve chord recognition. No invitation code is needed. After giving consent, you can select and review samples before confirming each upload. Submissions include handwriting shapes, confirmed labels, and associated identifiers. They exclude songs, PDFs, and original pen strokes. Submitted samples expire after 90 days. To withdraw and request deletion, open Manage participation on the original iPad.\n\nRequires iPadOS 17 or later. Apple Pencil is optional for basic editing. You can edit songs and practice without an account or participation in the program."
+  },
+  {
+    "track_id": 6843044505,
+    "name": "Shortwave: Learn Languages",
+    "seller_name": "Aaron Parecki",
+    "primary_genre": "Education",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/shortwave-learn-languages/id6843044505?uo=4",
+    "bundle_id": "com.aaronpk.shortwave",
+    "description": "Tune in to a new language, a few minutes a day.\n\nShortwave is a language trainer styled after an old shortwave radio. Learn new words station by station, keep them from fading with spaced review, and work through the grammar one short unit at a time. Pip, a radio wave with a face, reacts to every answer.\n\nTWO COURSES\n• German (Deutsch), A1 to B2: 960 words on 80 stations and 80 grammar units, with word choice that follows the Goethe-Zertifikat word lists for each level.\n• Croatian (Hrvatski), A1 to A2: 528 words on 44 stations and 44 grammar units, built around the order of the University of Zagreb's beginners' course, plus listening exercises with real recordings.\nStart from the very first word, or jump straight to your level. Each course keeps its own progress.\n\nWORDS ON STATIONS\nEach new word comes with its gender, plural, an example sentence and audio, six at a time. Then put it in a sentence by tapping the words in order.\n\nWORDS FADE, UNLESS YOU RETUNE THEM\nSpaced review brings each word back just before you'd forget it. A right answer holds the signal for 1, 2, 4, 8, 16, then 32 days. A miss starts it over.\n\nGETS HARDER AS YOU GET STRONGER\nA new word asks for its meaning. Later it asks for the German article or the Croatian gender, then a gap in a sentence, then for you to type it yourself. Can't find ä or č? Type ae or c and it still counts.\n\nGRAMMAR, ONE UNIT AT A TIME\nEach unit is a short rule, a table, examples to listen to, and 8 exercises: choose the form, type it, or put the words in order.\n\nA STREAK THAT TRAVELS WITH YOU\nEvery day with a lesson in either language keeps you on air. Days follow your local date wherever you are, so a flight across timezones never costs you a day. Turn on an evening reminder and Pip checks in only on days you haven't tuned in yet.\n\nNO ACCOUNT NEEDED\nNo signup, no account, no ads, no subscription. Open it and start learning. Your progress stays on your iPhone. Anonymous usage statistics help improve the courses, and you can switch them off."
+  },
+  {
+    "track_id": 6842527926,
+    "name": "Sprumie.",
+    "seller_name": "EUGENIO DI VAIO",
+    "primary_genre": "Health & Fitness",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/sprumie/id6842527926?uo=4",
+    "bundle_id": "com.sprumie.app",
+    "description": "sprumie. brings the things you do every day to feel good into one app: habits, workouts, meals and study. Small steps, real progress.\n\nHABITS\n• Check off a habit with one tap, or track amounts (glasses of water, pages, minutes)\n• Steps from Apple Health on the Today screen\n• Streaks, consistency, goals and a monthly overview\n• A daily note on how it went\n\nWORKOUTS\n• Log sets, reps and weights with a rest timer\n• Personal records and weekly stats\n• Weekly program, guided and timed workouts (Tabata, EMOM, AMRAP)\n• Body measurements and a weight goal\n\nFOOD\n• Weekly meal plan with alternatives\n• Daily calories and macros\n• Automatic shopping list and barcode scanner\n• Fasting timer\n\nSTUDY\n• 25/5 and 50/10 focus timer per subject, with your exam date\n• Log study time even without the timer\n• University transcript (Italian system): weighted and arithmetic average, credits, graduation base and next-exam simulation\n• A stack of the books you've read\n\nAnd Sprumie, the mascot that grows with you as you go.\n\nYOUR DATA IS YOURS\nNo account, no ads, no tracking. Everything stays on your phone and you can export a copy whenever you like."
+  },
+  {
+    "track_id": 6842374755,
+    "name": "Squirrulo: Peg Solitaire",
+    "seller_name": "Jens Tore Fremmegaard",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/squirrulo-peg-solitaire/id6842374755?uo=4",
+    "bundle_id": "no.fremmegaard.squirrulo",
+    "description": "One squirrel left, snug in the nest.\n\nSquirrulo is peg solitaire on the branches of a night forest. Squirrels sit on perches along the branches. Tap a squirrel, then the perch it lands on: it glides along a branch over the friend on the next perch, to the free perch just beyond, and the friend it glided over heads home. Glide until one squirrel is left. On Nest levels the last one must end in the nest; on Classic levels it can be anywhere.\n\nNo glide is wrong in itself. A level goes wrong when there is no way through any more, and you find out at a dead end, where Undo takes you back. Every level has at least one way through, and often many.\n\nGetting started\nA short introduction, then ten little levels made by hand, each with a tip: Classic first, then Nest. Undo and hints are free throughout. Know peg solitaire already? Skip it.\n\nForests and traditional boards\nA new forest is grown for every level, in three sizes, Small, Medium and Large: trunks, limbs, hanging vines and slanting twigs. Then the traditional boards: the Triangle, the Cross and the European board. Nest and Classic are separate tracks on every board, and each starts easy and climbs slowly. Solve 10 levels on a board, Nest and Classic together, to open the next. Solved levels can be played again.\n\nSimple to play\n- Tap a squirrel, then a glowing perch\n- Squirrels glide either way along a straight branch, never round a corner\n- No lives: at a dead end, Undo or Restart\n- A hint shows the next glide on a way through, or how many glides to undo to get back on track\n\nA daily puzzle\nOne forest in Nest mode a day, the same for everyone, offline. Statistics count the days you solve and your longest run.\n\nSquirrels with personality\nEvery squirrel has a name and its own looks. They blink, look about and watch the one you choose. It glides wings out, it dips on its perch as it lands, and the friend it glided over heads happily home. Solve a level and friends glide back to cheer.\n\nFelt and heard\nSoft woodland sounds and gentle vibration as squirrels are chosen, glide and land, and bells when the last one reaches the nest. Vibration and sound each have their own switch.\n\nAt your own pace\nA clock you can pause, your best time on every board and goal, and statistics.\n\nPlay anywhere\n- Squirrulo works offline. No Squirrulo account.\n- Optional progress backup through Game Center and iCloud, so your progress can follow you to a new iPhone or iPad while you are signed in.\n- Achievements, earned as you play.\n- In English and Norwegian.\n\nFree, with a few ads\nSquirrulo is free. There are no ads in Getting started. After 15 minutes of play on the boards and the daily puzzle, a short ad break comes between levels now and then, at most once every 10 minutes, never during a level. The first Undo and the first hint in each level are free; a further one costs a short optional video, and it's free whenever no video can be shown. One purchase removes the ad breaks for good, and makes every Undo and hint free."
+  },
+  {
+    "track_id": 6842773504,
+    "name": "Starsign: Daily Horoscope",
+    "seller_name": "Hall Charter",
+    "primary_genre": "Lifestyle",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/starsign-daily-horoscope/id6842773504?uo=4",
+    "bundle_id": "com.fanisin.starsign",
+    "description": "Starsign reads today's sky against your own birth chart, then lets you ask about it.\n\nYOUR DAY\nA personal reading worked out from the real positions of the planets: the Moon's place in your chart, love, career, wellness and money. Look back to yesterday or a week ahead, and see which planets are touching your chart today, in plain words.\n\nASK THE STARS\nChat with an AI that knows your chart. Ask about love, work, your day or what your Moon sign means. You get 10 messages a month. It can remember things you tell it, so its answers fit you better: turn that off, or see and delete its notes, at any time. Chat is for ages 18 and over, needs Sign in with Apple, and isn't available in every country.\n\nYOUR BIRTH CHART\nThe Sun to Pluto, your Rising sign and Midheaven (with your birth time and place), houses, aspects, element balance, life-path number and Chinese zodiac.\n\nCOMPATIBILITY\nCompare your chart with people you save, or any two signs, planet by planet.\n\nTHE TWELVE SIGNS\nIn-depth portraits with original artwork and narrated introductions.\n\nTHE SKY AHEAD\nNew and full moons, sign changes and retrogrades for the next 30 days, placed in your own houses.\n\nPRIVATE BY DEFAULT\nEverything except chat works without an account, and your birth details stay on your iPhone. If you use chat, your messages and a summary of your chart go to our server and to the AI company Anthropic. The app asks you first, and deleting your chat account in the app deletes your chats and memories too.\n\nStarsign is for entertainment and reflection. It isn't medical, legal, financial or other professional advice."
+  },
+  {
+    "track_id": 6842610222,
+    "name": "Struggle: Progress Journal",
+    "seller_name": "Almaz Khayrullin",
+    "primary_genre": "Lifestyle",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/struggle-progress-journal/id6842610222?uo=4",
+    "bundle_id": "com.struggle",
+    "description": "Everyone online seems to have made it. You only ever see the finish line, so it's easy to feel you're behind.\n\nStruggle shows the path instead.\n\nLOG A STEP\nWrite or say what happened today. Struggle splits it into what you did and what didn't work, in your own words. Setbacks count as steps too, so a hard day still adds to your count.\n\nSEE HOW FAR YOU'VE COME\nEvery path has its own count, its own terrain of ups and dips, and a weekly run. Open it on a bad day and see what you've already done.\n\nREAD PEOPLE WHO STARTED WHERE YOU ARE\nStories are matched to your start: same area, similar age, level, budget and time. Or filter by level, age, time a week, budget, outcome, length and setbacks. You see the setbacks and the stops, not just the finish.\n\nPRIVATE BY DEFAULT\nEvery step is \"Only me\" until you choose to share it. The text of a public step is checked against the community rules before anyone sees it. You can report any story or photo and block anyone. Your exact age and your email are never shown.\n\nYOUR PACE\nNo deadlines, no programs, no streak shaming, no follower counts.\n\nFor languages, sport, music, a new job, your own business, studies, habits, moving abroad, or anything else you're starting.\n\nStruggle uses AI from OpenAI to turn your voice into text, sort an entry into its two parts and check public text. It never writes your steps for you.\n\nStruggle is for people aged 18 and over. It is a journal, not medical or mental health care."
+  },
+  {
+    "track_id": 6842909128,
+    "name": "The Village That Lies",
+    "seller_name": "DAVID JONES",
+    "primary_genre": "Games",
+    "price": 4.99,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/the-village-that-lies/id6842909128?uo=4",
+    "bundle_id": "com.worthhallbooks.villagethatlies",
+    "description": "Everyone has a secret. Someone is lying. Can you discover the truth before the village closes ranks?\n\nThe Village That Lies is a detective game set in Blackthorn, a small English village with long memories. Question the villagers in your own words, catch them out with the evidence you find, and make your accusation before time runs out.\n\nTHREE CASES INCLUDED\n• Case 1: The Vanishing of Edmund Blackthorn. A man has disappeared from a bolted house, and five villagers are lying about it.\n• Case 2: The Harrow Letters. Three chapters, three letters, and a blackmailer who knows what the village keeps in its drawers.\n• Case 3: The Blackthorn Bank. Six households are told their mortgages are due in full. The answer is somewhere in the Building Society vault.\n\nHOW IT PLAYS\n• Ask anything: type your own questions, or tap a suggested one\n• Shout \"Objection!\" when a statement doesn't match your evidence\n• Search scenes, solve puzzles, and keep everything in your notebook\n• Every question and journey costs time on the case clock\n• Three difficulty levels, star ratings and detective ranks, from Constable to Chief Inspector\n\nAll three cases are included. No adverts, no in-app purchases, no account needed. Your progress is kept on your device.\n\nMade in the UK by WorthHallBooks. A work of fiction."
+  },
+  {
+    "track_id": 6842697068,
+    "name": "This Is So Fun",
+    "seller_name": "Bulut Tasci",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/this-is-so-fun/id6842697068?uo=4",
+    "bundle_id": "com.thisissofun.classic",
+    "description": "ONE SQUARE. ONE TAP. PURE REFLEX.\n\nThink fast. Tap faster.\n\nThis Is So Fun is a minimalist reflex arcade game where every tap matters. Clear incoming squares from every direction, build your streak, and challenge yourself to reach the next stage.\n\nEASY TO LEARN. HARD TO MASTER.\n\n• 360° reflex-based gameplay with intuitive tap controls.\n• Progressive stages that challenge your speed and precision.\n• Intense Rush moments that put your reflexes to the test.\n• Five powerful abilities: Freeze Field, Pulse Sweep, Shield, Orbit, and Double Score.\n• Strategic ability combinations to turn the tide.\n• Streaks, combos, and personal high scores.\n• Practice your skills and master increasingly challenging stages.\n• Discover unique visual themes and make the experience your own.\n\nSimple controls. Satisfying gameplay. Endless challenges.\n\nHow far can you go?\n\nOne more tap. One more run.\n\nThis Is So Fun."
+  },
+  {
+    "track_id": 6842804358,
+    "name": "Time Zoner: Time Zone Planner",
+    "seller_name": "Behnam Saba",
+    "primary_genre": "Productivity",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/time-zoner-time-zone-planner/id6842804358?uo=4",
+    "bundle_id": "dev.bensaba.timezoner",
+    "description": "Find overlapping work hours across time zones, then share each city’s local time in one message. Compare your favorite cities side by side or open the meeting in your iPhone calendar to review and save it.\n\nSee upcoming calendar events in your favorite time zones. Set a reminder for 9 a.m. in Tokyo and see when it will ring where you are. Working-day reminders follow that city’s workweek and skip the holidays Time Zoner covers there.\n\nConvert dates between the Gregorian, Persian (Jalali), Hijri (Umm al-Qura), Hebrew, Chinese, Korean lunar, Japanese, Indian, Buddhist, and Minguo calendars. Add an event to your iPhone calendar using a date from any of the 10. Count the days between two dates and see upcoming holidays for the places and calendars you follow.\n\nAdd the “Today in your calendars” widget to your Home Screen: today’s date in up to three calendars, with your next holiday.\n\nNo account is required. You choose whether to show calendar events or allow reminder notifications."
+  },
+  {
+    "track_id": 6842343519,
+    "name": "Toilet Siege: Last Stand",
+    "seller_name": "Hieu Phan Dinh Minh",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/toilet-siege-last-stand/id6842343519?uo=4",
+    "bundle_id": "com.toiletsiege.laststand",
+    "description": "Hold the line against a wave of porcelain invaders in this arcade defense shooter. Aim the bunker turret, switch between five weapons, and pick an upgrade after each wave. Survive 20 campaign waves and four boss encounters to unlock Endless mode.\n\nPlay with landscape touch controls. Campaign progression and upgrades are saved on your device. You start with three attempts. Each defeat uses one. When they run out, wait for a free refill or choose a rewarded video for one immediate attempt. Videos require an internet connection and ad availability."
+  },
+  {
+    "track_id": 6842338919,
+    "name": "trace plus +",
+    "seller_name": "mahmut muselleti",
+    "primary_genre": "Navigation",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/trace-plus/id6842338919?uo=4",
+    "bundle_id": "com.traceplus.fleet",
+    "description": "trace+ is a GPS fleet and vehicle tracking platform for managers and operators.\n\nView your vehicles and trackers on a live map, review travel history, monitor device status, and receive alarms and notifications from one mobile app.\n\nFeatures include:\n• Real-time GPS tracking\n• Live location and fleet status\n• Travel history and routes\n• Device battery and mileage information\n• Geofence monitoring\n• Alarm and notification management\n• Account and device management\n• Arabic and English support\n• Light and dark themes\n\nSign in with your TracePlus account to access authorized devices and fleet data."
+  },
+  {
+    "track_id": 6843030832,
+    "name": "Unfazed: Boxing & MMA Mindset",
+    "seller_name": "Mark Comerford",
+    "primary_genre": "Sports",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/unfazed-boxing-mma-mindset/id6843030832?uo=4",
+    "bundle_id": "com.masofistudios.unfazed",
+    "description": "Every fighter feels it. The tight chest before sparring. The racing heart before a roll. The night before a fight when sleep won't come.\n\nUnfazed doesn't try to make your nerves go away. Elite fighters feel the same intensity you do. The difference is what they do with it. Unfazed trains you to aim your nerves instead of fighting them.\n\nBEFORE TRAINING: 3 MINUTES\n- Guided breathing with a calm, coach-like voice\n- Rehearse the exact situation that gets to you: getting caught in a sub, a heavy hitter, a crowd watching\n- Pick one simple focus for the session\n\nAFTER TRAINING: 30 SECONDS\n- Rate how it went, tap-only\n- Save one win to your evidence bank\n- Read your own wins back before hard nights\n\nPROGRAMMES FOR WHERE YOU ARE\n- Sparring and Rolling Confidence\n- First Steps, for your first months in the gym\n- Fight Night, Comp Prep and Grading Day\n- Moving Up and The Comeback\n\nFIGHT CAMP\nSet your fight date and get a countdown with what to do each phase: camp, fight week, the night before and fight day.\n\nQUICK TOOLS\n- 60-second Reset (free)\n- Between Rounds, for the corner\n- Walkout Breath\n- Night Before wind-down\n\nWATCH IT WORK\nTrack your nerves before every session and watch the trend change over weeks. Earn belts as you move through each programme. Share your progress, never your nerves.\n\nBuilt by a kickboxing coach with 12 years in the gym. No camera. No social feed. Nothing to type unless you want to.\n\nUnfazed is mental performance training for combat sports. It is not a medical app and does not diagnose or treat any condition.\n\nSUBSCRIPTION\nUnfazed Pro is available as a yearly subscription with a 7-day free trial, or monthly. Payment is charged to your Apple Account at confirmation of purchase, or when the free trial ends. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel any time in your Apple Account settings.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://getunfazed.app/privacy"
+  },
+  {
+    "track_id": 6842700517,
+    "name": "VisaSnap: India Visa Photo",
+    "seller_name": "Splourish Inc.",
+    "primary_genre": "Photo & Video",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/visasnap-india-visa-photo/id6842700517?uo=4",
+    "bundle_id": "com.splourish.visasnapindia",
+    "description": "Free at launch. First download VisaSnap India within six months of its initial App Store release to save and share visa photos, print sheets and passport-page PDFs free for life, with unlimited exports.\n\nPrepare your India visa files on your iPhone. Choose e-Visa or Regular visa, take a guided photo or import a portrait, adjust the framing and preview your files before saving.\n\nPHOTO FILES FOR YOUR APPLICATION\nCreate a square JPEG with a default size of 600 × 600 pixels. You can also choose 350 × 350, 800 × 800 or 1000 × 1000 pixels. The app checks the encoded file before export and applies the selected route's file-size range, 10 KB–1 MB for e-Visa or 10–300 KB for regular visas.\n\nA SEPARATE PASSPORT-PAGE PDF\nFor e-Visa, scan your passport biographical page or import a page image. Adjust the four corners, preview the generated single-page PDF and zoom in to check the details. Save or share a PDF within 10–300 KB. Keep the full page and both machine-readable lines clear and legible.\n\nGUIDANCE AND PRECISE ADJUSTMENTS\nFollow the face-framing guide and level indicator while taking your photo. Replace the background with white, then fine-tune your portrait with buttons that move it 0.2 mm or rotate it 0.2° per tap. Review your hair, chin, background and framing before saving.\n\nDIGITAL PHOTO AND PRINT SHEET\nSave or share a digital JPEG, a 4 × 6 inch print sheet with four 2 × 2 inch photos, and a separate print-settings image together. For a physical print, use 100% / Actual Size and turn off automatic cropping or enlargement. A printed photo is normally unnecessary for an online e-Visa application.\n\nON-DEVICE PROCESSING\nPhotos, face measurements and passport-page preparation are processed on your iPhone. There are no ads, tracking SDKs or photo-upload servers. Choose where to save or share your exports.\n\nLIFETIME ACCESS\nPhotography, editing and previews are free. Accounts that first acquire the app during the six-month launch offer receive lifetime exports automatically. Users who first acquire it after the offer can unlock unlimited exports with a one-time in-app purchase. Existing eligible users keep lifetime access. Restore Purchases is available in the information menu using the Apple Account associated with the purchase.\n\nVisaSnap India is independently developed by Splourish Inc. Follow the latest instructions for your application route and submission office. Check the full head, expression, lighting and document readability yourself. Final acceptance is decided by the relevant authority.\n\nSupport is available at splourish@gmail.com."
+  },
+  {
+    "track_id": 6842596790,
+    "name": "Wirewood Modular",
+    "seller_name": "JOSEPH DANZIGER",
+    "primary_genre": "Music",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/wirewood-modular/id6842596790?uo=4",
+    "bundle_id": "com.djcentral.wirewoodmodular",
+    "description": "Wirewood Modular puts a wall of big, photorealistic modular synth panels on your iPad or iPhone. Drag patch cables between them with your finger, play it from the on-screen keys or a MIDI keyboard, and learn how synthesis works one cable at a time.\n\nLEARN AS YOU PLAY\n• A 23-lesson course in six levels, from your first sound to West Coast plucks\n• Each lesson builds a real patch with you: blue rings show which jack or knob comes next, and the lesson moves on when you do it\n• Challenges set a goal and check your patch however you solve it, with a Hint button\n• Tap any knob or jack and the Learn panel explains what it does and shows its live voltage\n• Your progress is saved, so you can pick up where you left off\n\nA REAL MODULAR, MADE FOR TOUCH\n• Any output into any input, feedback loops included\n• Turn knobs by dragging, patch by dragging from jack to jack, touch and hold for menus\n• Slide the cabinet with one finger and pinch to zoom with two\n• On iPhone, one row of panels fills the screen so every knob is easy to reach\n• Mono like the classics, or 2 to 8 voices of polyphony\n• MIDI keyboards plug and play, wired or Bluetooth, with velocity, pitch bend, mod wheel, aftertouch and sustain\n• Save your own patches; they show up in the Files app\n\n28 MODULES\nOscillators with FM, PWM and hard sync, a complex oscillator with wavefolder, noise, LFOs, ADSR envelopes, sample and hold, slope generator, ladder and multimode filters, a filter bank, low pass gate, VCA, mixer, ring modulator, echo, spring reverb, an 8-step sequencer with scale quantizer, clock divider, oscilloscope and more. Signals follow hardware conventions (1 volt per octave, 5 volt gates), so what you learn carries straight over to real Eurorack and studio gear.\n\nFREE TO START\nThe Studio System cabinet, all its modules and starter patches, and lessons 1 to 12 are free, with no time limit and no ads.\n\nWIREWOOD MODULAR FULL: ONE PURCHASE, NO SUBSCRIPTION\nFull adds the Coastline and Tower systems with their eight modules, and lessons 13 to 23: new timbres, other schools of synthesis and the challenges. Buy it once and it is yours on all your iPads and iPhones, shared with your family through Family Sharing.\n\nPRIVATE BY DESIGN\nNo account, no ads and no tracking. The app collects no data.\n\nWirewood Modular is an original instrument inspired by the large studio modulars of the early 1970s. It is not affiliated with any hardware maker."
+  },
+  {
+    "track_id": 6842935659,
+    "name": "Yukon Gold: Wild Frontier",
+    "seller_name": "FKR GmbH",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/yukon-gold-wild-frontier/id6842935659?uo=4",
+    "bundle_id": "com.yuk22.golden.wild",
+    "description": "Welcome to the Yukon, prospector!\n\nA calm river, a patch of forest and an old journal full of clues: that is all you start with. Build a riverside camp, explore an abandoned mine and uncover the rare gems the old prospectors left behind.\n\nBUILD YOUR CAMP\nPlace fishing nets and a sawmill on the river, upgrade them and watch your camp come to life with deer, chimney smoke and jumping fish.\n\nEARN WHILE YOU REST\nYour buildings keep working while you are away. Come back to coins, wood and stone waiting to be collected.\n\nTRADE AT THE POST\nSwap coins, wood and stone at the Trading Post to get exactly what your next building needs.\n\nFOLLOW THE CLUES\nThe journal points the way: claim the East Bank, build the bridge and climb down into the old mine.\n\nFIND THE FIRST EMERALD\nBreak through three galleries, follow the green glow and add your first gem to the collection.\n\nDRESS YOUR PROSPECTOR\nEarn premium gems by playing and spend them on helmets and a backpack. Cosmetic only, never resources or progress.\n\nCOZY BY DESIGN\n• No energy bars, no lives, no failing\n• Short sessions: every important action is one to three taps away\n• A day and night that follow your clock\n• Plays fully offline\n• No ads, no tracking, no account\n\nQuestions or ideas? Visit https://yukongoldwildfrontier.com/support/"
+  },
+  {
+    "track_id": 6842456862,
+    "name": "Zoomdrop",
+    "seller_name": "mert karagoz",
+    "primary_genre": "Games",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/zoomdrop/id6842456862?uo=4",
+    "bundle_id": "com.karagozstudios.snowcourier",
+    "description": "Zoomdrop is a fast, good-looking winter runner: you ride a delivery scooter through a snowy town and get the gifts to their doors before they go cold.\n\nHOW IT PLAYS\n• Swipe to change lane, jump and duck. One finger, portrait, easy to learn.\n• Ride past the food shop on the side of the road: the shopkeeper hands you the order. Ride past the customer further on and throw the parcel to them.\n• Beat the clock for tips, keep a combo going with close calls, and launch off ramps for barrel rolls.\n\nA WORLD THAT CHANGES AS YOU RIDE\n• Village, downtown, a frozen lake, a harbour and a mountain tunnel.\n• Day turns to dusk and night, with headlights and glowing windows. Icy roads and blizzards make it harder.\n• Cars, trucks, barriers, snowmen, sleds, snowballs, dogs, cars pulling out of side streets and big snowploughs.\n\nMAKE IT YOURS\n• 16 outfits and rides, two of them seasonal, including a reindeer, a golden scooter, an off-road bike and snowmobiles.\n• Upgrades and three companions that help on the road.\n• Daily missions, achievements, a daily challenge with the same road for everyone, daily gifts and seasonal events.\n\nWHY YOU'LL LIKE IT\n• Real-time 3D graphics with lighting, shadows, wet roads and falling snow, tuned to run smoothly on phones.\n• Sleigh-bell music, snow crunching under the tyres and a soundscape for every place you ride through.\n• No sign-up. Your progress stays on your device. Ads are optional and only if you choose to watch one.\n• Eight languages: English, Türkçe, Deutsch, Español, Français, Português, Русский and Italiano.\n\nGrab your scarf. The gifts won't deliver themselves!"
+  },
+  {
+    "track_id": 6842555715,
+    "name": "إدهام للوجستيات",
+    "seller_name": "AHMED ALAWDAH",
+    "primary_genre": "Business",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/%D8%A5%D8%AF%D9%87%D8%A7%D9%85-%D9%84%D9%84%D9%88%D8%AC%D8%B3%D8%AA%D9%8A%D8%A7%D8%AA/id6842555715?uo=4",
+    "bundle_id": "com.edham.logistics",
+    "description": "تطبيق إدهام للوجستيات هو المنصة الرسمية لشركة إدهام للنقل البري لإدارة شحنات الشركات المبرّدة والمجمّدة والجافة في أنحاء المملكة العربية السعودية. يجمع التطبيق العملاء وفريق العمل في حساب واحد يعمل على الجوال والويب.\n\nللشركات والعملاء\n- تقديم طلب شحن بخطوات واضحة: نقطة الاستلام، ونقاط التسليم، ونوع البضاعة ونطاقها الحراري، والموعد المطلوب.\n- استلام عرض السعر من فريق إدهام بعد مراجعة الطلب، والموافقة عليه أو رفضه من التطبيق قبل بدء أي تنفيذ.\n- متابعة مراحل الشحنة لحظة بلحظة حتى التسليم، مع إثبات التسليم بالصورة وتوقيع المستلم.\n- الاطلاع على الفواتير الإلكترونية وحالة السداد في أي وقت.\n\nللسائقين\n- استلام الرحلات المسندة مع إشعار فوري.\n- تنفيذ الرحلة خطوة بخطوة: الوصول إلى نقطة الاستلام، وتصوير البضاعة، وبدء الرحلة، والتسليم بصورة وتوقيع.\n- مشاركة موقع المركبة مع مشرف العمليات أثناء الرحلة فقط، ويتوقف التتبع تلقائياً عند اكتمالها.\n- تسجيل قراءات الحرارة والإبلاغ عن الأعطال أثناء الطريق.\n\nلفريق إدهام\n- أدوات داخلية لموظفي الشركة لتسعير الطلبات وإسنادها ومتابعة الأسطول والفواتير والصيانة.\n\nالتطبيق مخصص لعملاء إدهام من الشركات ولموظفيها. يمكن للشركات إنشاء حساب جديد من التطبيق مباشرة، ويحصل الموظفون على حساباتهم من إدارة الشركة."
+  },
+  {
+    "track_id": 6842565489,
+    "name": "اكاديمية الفرسان",
+    "seller_name": "Mustafa Sameer",
+    "primary_genre": "Education",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D8%B3%D8%A7%D9%86/id6842565489?uo=4",
+    "bundle_id": "com.forsan.academy",
+    "description": "الفرسان – منصة تعليمية تجمع كل دروسك في مكان واحد.\n\nدورات مصوّرة مع نخبة المدرسين، بنوك أسئلة، اختبارات وامتحانات بوقت محدد، وباقات توفّر عليك أكثر. كل ما تحتاجه للتفوّق في دراستك، بين يديك وفي أي وقت.\n\n■ محاضرات مصوّرة مرتبة حسب الفصول\n• شاهد المحاضرات بجودة عالية ومنظّمة فصلاً بفصل.\n• ملفات وملازم مرفقة مع الدروس يمكنك فتحها مباشرة.\n• اطرح سؤالك على المدرس وسيصلك إشعار عند الرد.\n\n■ تعلّم مع نخبة المدرسين\n• تصفّح المدرسين واطّلع على دوراتهم وتقييمات الطلاب.\n• اختر دورتك حسب المادة والمرحلة الدراسية والمدرس.\n• شارك رأيك بالتعليقات والتقييمات.\n\n■ اختبر نفسك\n• بنوك أسئلة لكل دورة لتراجع وتتدرّب.\n• اختبارات قصيرة بعد الدروس لتثبيت المعلومة.\n• امتحانات بوقت محدد تحاكي أجواء الامتحان الحقيقي.\n• نتائج فورية، وتصحيح للأسئلة المقالية مع إشعارك بالنتيجة.\n\n■ تابع تقدّمك\n• اعرف إلى أين وصلت في كل دورة بنسبة إنجاز واضحة.\n• قسم \"كورساتي\" يجمع دوراتك قيد التقدّم والمكتملة والمفضّلة.\n• أكمل من حيث توقفت بضغطة واحدة.\n\n■ باقات بخصومات قوية\n• باقات تجمع عدة مواد وكورسات وامتحانات بسعر أقل.\n• خصومات تصل إلى 90% على الباقات المختارة.\n• محفظة داخل التطبيق للشراء بسهولة، مع إمكانية تفعيل الكورسات بكود.\n\n■ كل ما تحتاجه في تطبيق واحد\n• بحث سريع عن الدورات والمدرسين والمواد.\n• إشعارات فورية بالكورسات الجديدة والامتحانات والنتائج.\n• دعم فني ومحادثة مباشرة مع فريق المنصة.\n• واجهة عربية بسيطة وسهلة الاستخدام.\n\nلمن هذا التطبيق؟\nلطلاب المرحلة الإعدادية، وخاصة طلاب السادس الإعدادي، ولكل طالب يريد أن يدرس بذكاء ويحقق أعلى الدرجات.\n\nحمّل الفرسان الآن، وانضم إلى صفوف الفرسان!"
+  },
+  {
+    "track_id": 6842840127,
+    "name": "인스픽 - 고화질 인스타 이미지 영상 수집",
+    "seller_name": "linkroute inc.",
+    "primary_genre": "Entertainment",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/%EC%9D%B8%EC%8A%A4%ED%94%BD-%EA%B3%A0%ED%99%94%EC%A7%88-%EC%9D%B8%EC%8A%A4%ED%83%80-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%98%81%EC%83%81-%EC%88%98%EC%A7%91/id6842840127?uo=4",
+    "bundle_id": "com.inspick.app",
+    "description": "인스타 원본 사진 및 릴스 저장, 아이돌 랭킹"
+  },
+  {
+    "track_id": 6842400274,
+    "name": "云桶管家",
+    "seller_name": "良升 王",
+    "primary_genre": "Business",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/%E4%BA%91%E6%A1%B6%E7%AE%A1%E5%AE%B6/id6842400274?uo=4",
+    "bundle_id": "com.bucketbrowser.mobile",
+    "description": "云桶管家帮助企业和合作团队把手机上的文件、照片和视频上传到指定的对象存储目录。\n\n使用管理员分配的账号登录，选择要上传的内容和目标目录。任务页可查看上传进度和结果，并回看近期上传记录。我的页面可查看账号和已授权的存储信息。"
+  },
+  {
+    "track_id": 6842786177,
+    "name": "鸥小湾",
+    "seller_name": "俊逸 陆",
+    "primary_genre": "Utilities",
+    "price": 0,
+    "currency": "USD",
+    "release_date": "2026-12-24T08:00:00Z",
+    "storefronts": [
+      "us"
+    ],
+    "track_view_url": "https://apps.apple.com/us/app/%E9%B8%A5%E5%B0%8F%E6%B9%BE/id6842786177?uo=4",
+    "bundle_id": "cn.org.ovo.ouxiaowan",
+    "description": "鸥小湾，游戏群的约局小站。\n和熟人开黑，约得齐，记得住。\n\n【约得齐】\n发起一局，写明玩什么、几点开、要几人，群友轻点「上船」即可加入。时间、人数、名单都在一页，不必再翻聊天记录。\n开局前 10 分钟、满员、有人上下车，都会通知你，点开直达那一局。提醒哪些，由你决定。\n\n【记得住】\n每周一份周报，谁常来，打卡表上一目了然。\n每月一次颁奖，车王、船头、补位侠、夜猫子、气氛组，按记录自动评选。\n上车、当船头都能积累徽章，选一枚戴在头像上。\n周报和战绩卡有多款样式，长按存进相册，发回群里。\n\n【适合谁】\n有固定玩伴的游戏群、桌游群、剧本杀群、球友群。这里不匹配陌生人，凭群口令加入。\n\n【如何开始】\n加入：向群主要群地址和群口令。\n开群：凭开群码创建；没有开群码，可以在 App 里申请。\n\n无广告，注册无需手机号。\n\n鸥小湾与 Steam、Valve 没有关联，可选使用 Steam 登录。"
+  }
+]
