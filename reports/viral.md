@@ -4,8 +4,8 @@ Apps gaining fast on the App Store, from daily snapshots of Apple's public top c
 
 ## Coverage
 
-- Snapshot run: **done**. 123 charts fetched; rating counts of 43,949 apps in 220 Lookup calls.
-- Today: 123 charts (top 100 each; Top Free, Top Paid, Top Grossing; all apps plus 40 genres) with 8,957 distinct apps; rating counts for 42,064 apps.
+- Snapshot run: **done**. 0 charts fetched; rating counts of 59 apps in 1 Lookup calls.
+- Today: 123 charts (top 100 each; Top Free, Top Paid, Top Grossing; all apps plus 40 genres) with 8,957 distinct apps; rating counts for 42,123 apps.
 - History: chart snapshots on 40 days since 2026-11-15; rating snapshots on 40 days since 2026-11-15. Apple keeps no history, so 7- and 30-day comparisons fill in as snapshots accumulate.
 - Tracked for ratings: apps in any chart in the last 60 days and apps from the new-apps reports of the last 30 days. An app outside every top 100 that the daily scan didn't list is not covered.
 - Rating counts stand in for downloads (only a small share of users rate). They are per storefront and Apple updates them with a lag of up to a day.
@@ -336,7 +336,7 @@ Released in the last 30 days with at least 20 ratings, by ratings per day since 
 | 33 | [Word Shuffle - Tile Puzzle](https://apps.apple.com/us/app/word-shuffle-tile-puzzle/id6801065637?uo=4) | Games | 2026-12-04 | 412 | 18.7 | 4.9 | — |
 | 34 | [Light Wars AR: Paintball](https://apps.apple.com/us/app/light-wars-ar-paintball/id6850826004?uo=4) | Games | 2026-12-24 | 36 | 18.0 | 4.2 | #4 Top Free · Games: Family |
 | 35 | [Brillion - Daily Trivia Dive](https://apps.apple.com/us/app/brillion-daily-trivia-dive/id6838256868?uo=4) | Games | 2026-11-30 | 463 | 17.8 | 4.7 | #25 Top Free · Games: Trivia |
-| 36 | [SKRAP: Wrestling Fighting Game](https://apps.apple.com/us/app/skrap-wrestling-fighting-game/id6840813385?uo=4) | Games | 2026-12-01 | 443 | 17.7 | 4.9 | #75 Top Free · Games: Sports |
+| 36 | [SKRAP: Arcade Wrestling](https://apps.apple.com/us/app/skrap-arcade-wrestling/id6840813385?uo=4) | Games | 2026-12-01 | 443 | 17.7 | 4.9 | #75 Top Free · Games: Sports |
 | 37 | [AR Warzone: Laser Tag](https://apps.apple.com/us/app/ar-warzone-laser-tag/id6848654139?uo=4) | Games | 2026-12-19 | 124 | 17.7 | 4.3 | #13 Top Free · Games: Action |
 | 38 | [Basketball Club: Scout & Draft](https://apps.apple.com/us/app/basketball-club-scout-draft/id6822079435?uo=4) | Games | 2026-12-01 | 441 | 17.6 | 4.7 | #29 Top Free · Games: Sports |
 | 39 | [Hold The Wall: Zombie Defense](https://apps.apple.com/us/app/hold-the-wall-zombie-defense/id6840026158?uo=4) | Games | 2026-12-01 | 428 | 17.1 | 4.7 | #28 Top Free · Games: Strategy |

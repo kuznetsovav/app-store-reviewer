@@ -8,18 +8,18 @@
     "firstRatingDate": "2026-11-15",
     "chartsToday": 123,
     "appsCharting": 8957,
-    "appsRated": 42064,
+    "appsRated": 42123,
     "run": {
-      "id": 41,
+      "id": 42,
       "snap_date": "2026-12-26",
-      "started_at": "2026-12-26T00:31:34.095Z",
-      "finished_at": "2026-12-26T00:51:22.526Z",
+      "started_at": "2026-12-26T23:59:09.134Z",
+      "finished_at": "2026-12-26T23:59:12.371Z",
       "status": "done",
-      "chart_calls": 123,
-      "lookup_calls": 220,
-      "charts_ok": 123,
+      "chart_calls": 0,
+      "lookup_calls": 1,
+      "charts_ok": 0,
       "charts_failed": 0,
-      "apps_tracked": 43949,
+      "apps_tracked": 59,
       "error": null
     }
   },
@@ -6351,13 +6351,13 @@
     {
       "app": {
         "trackId": 6840813385,
-        "name": "SKRAP: Wrestling Fighting Game",
+        "name": "SKRAP: Arcade Wrestling",
         "seller": "Adam Gusky",
         "genre": "Games",
         "releaseDate": "2026-12-01T08:00:00Z",
         "price": 0,
         "currency": "USD",
-        "url": "https://apps.apple.com/us/app/skrap-wrestling-fighting-game/id6840813385?uo=4",
+        "url": "https://apps.apple.com/us/app/skrap-arcade-wrestling/id6840813385?uo=4",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/f6/7a/43f67ac8-317c-c3c9-22ef-92eea0b56335/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg"
       },
       "ageDays": 25,
