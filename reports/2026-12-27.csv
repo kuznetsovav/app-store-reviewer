@@ -1,0 +1,1565 @@
+track_id,name,seller_name,primary_genre,price,currency,release_date,storefronts,track_view_url,bundle_id,description
+6842647390,Business Network Albania,ruzvelt shehu,Business,0,USD,2026-12-27T08:00:00Z,us,https://apps.apple.com/us/app/business-network-albania/id6842647390?uo=4,al.bna.app,"Business Network Albania (BNA) brings the Albanian business community together across the world.
+
+Designed for entrepreneurs, executives, professionals and investors, BNA is a platform for building meaningful business relationships, discovering opportunities and developing professional knowledge.
+
+With BNA, you can:
+
+• Connect with business professionals across Albania and the global Albanian diaspora.
+• Discover business events, conferences and networking opportunities.
+• Explore local clubs and professional communities.
+• Identify relevant business connections and collaboration opportunities.
+• Follow business trends and industry insights.
+• Compare business performance through benchmarking tools.
+• Develop your knowledge through strategic missions, interactive challenges and business simulations.
+• Create your professional profile and digital business card.
+
+BNA Discovery gives eligible new users 90 days of complimentary access to selected platform features.
+
+The application is available in Albanian and English.
+
+Networking, Collaboration and Success.
+
+Business Network Albania"
+6842763845,Corvalove: Verified Dating,Code Nexus LLC,Social Networking,0,USD,2026-12-27T08:00:00Z,us,https://apps.apple.com/us/app/corvalove-verified-dating/id6842763845?uo=4,com.codenexus.corvalove,"Corvalove is the dating app where everyone is exactly who they say they are.
+
+Before anyone can see you, and before you can see anyone, every member verifies with a government ID and a live selfie. One verified person, one account. No catfish, no bots, no AI faces.
+
+DATING WITHOUT THE GUESSWORK
+• ID + live selfie for everyone. Age comes from a real ID, so it's adults 18+ only.
+• A few hand-picked people a day. No endless swiping. Fewer, better matches chosen for you each morning.
+• Three conversations at a time. Focus on real conversations, and close one politely to make room for someone new.
+• Chats that lead somewhere. Say hi within 24 hours and plan a date within a couple of days, or the chat ends.
+
+BUILT FOR SAFETY FIRST
+• Photos you can't screenshot. Other people's photos are protected and carry the viewer's name.
+• Your location stays rough. We only use an area about 3 miles wide, and you can hide your distance.
+• Block and report in one tap. Every report is reviewed by a person.
+• Messages and profiles are encrypted, and your ID images are deleted right after verification.
+
+CORVALOVE+ (OPTIONAL)
+See who liked you, get a 4th chat slot, rewind your last pass, more time to plan a date, and ask to reopen an ended chat. Corvalove+ is $14.99/month, billed through Stripe. Cancel anytime and keep it until the end of the month you paid for. Verification, blocking and reporting are always free.
+
+Corvalove is available in the United States for adults 18 and older.
+
+Terms: https://corvalove.com/terms
+Privacy: https://corvalove.com/privacy"
+6842931104,KobiGPT,X MIND SOLUTIONS YAZILIM VE DANISMANLIK ANONIM SIRKETI,Business,0,USD,2026-12-27T08:00:00Z,us,https://apps.apple.com/us/app/kobigpt/id6842931104?uo=4,com.xmindsolutions.kobigpt,"KobiGPT is an enterprise AI assistant built for businesses. It connects your company's documents and linked systems to department-based AI assistants with access control. Your team asks questions in natural language; the assistant answers from the sources you have authorized and shows which document the answer is based on.
+
+Designed with Turkish as its first language, KobiGPT helps small and medium-sized businesses and corporate teams reach information quickly, reduce repetitive work and preserve company knowledge.
+
+EXPERT ASSISTANTS
+• Separate assistants for areas such as Accounting / Finance, Human Resources, Sales, Legal, IT and Management
+• Each assistant has its own knowledge base and tools
+• Pick an assistant on the home screen and ask right away
+• Return to earlier conversations with chat history
+
+ANSWERS WITH SOURCES
+• Answers are presented together with the sources they rely on
+• Verify information by seeing which document it came from
+• Rate answers by giving negative feedback and choosing a reason
+
+DOCUMENTS
+• Upload files in PDF, Word, Excel and other supported formats
+• Link documents to the relevant assistants
+• Track processing status, search and filter
+• Ask questions by adding photos and files to the chat
+
+TASKS AND READY-MADE AUTOMATIONS
+• Have your assistant set up scheduled tasks and reminders
+• Pause, resume or run tasks immediately
+• See the actions waiting for your approval on one screen
+• Add ready-made task templates to your assistants with one tap; results reach you by notification and email
+
+INTEGRATIONS
+• View the status of the services and assistant tools connected for your company
+• Assistants that work with supported ERP and CRM systems (setup is done by your company administrator)
+
+NOTIFICATIONS
+• When the assistant is waiting for your approval or for more information
+• Task results, reminders and announcements
+
+TEAM AND ASSISTANT MANAGEMENT (FOR ADMINISTRATORS)
+• Invite users by email
+• Set the scope of access with administrator, manager and viewer roles
+• Activate or deactivate users
+• View assistants and their members, create new assistants
+
+ACCESS CONTROL AND SECURITY
+• Your organization sets the scope of access; users can only use the assistants they are assigned to
+• Your data is used only in the assistants you choose
+• Optional biometric lock when opening the app
+• You can permanently delete your account from within the app
+
+PERSONALIZATION
+• Light, dark or system theme
+• Language options: Turkish, English, German, Spanish, French and Arabic
+
+WHO IS IT FOR?
+Teams working in different departments, from accounting to human resources and from sales to legal, and businesses that want secure, fast and source-based access to company information.
+
+HOW DO I GET STARTED?
+You can sign up for free in the app or sign in with the corporate account your company has set up for you. If you received an invitation, activate your account with the invitation link.
+
+Note: AI answers may be incorrect or incomplete; we recommend checking the sources before making important decisions.
+
+KobiGPT is developed by X Mind Solutions Yazılım ve Danışmanlık A.Ş.
+Web: kobigpt.com"
+6842346355,LocalDeck Studio,C60 LLC,Developer Tools,0,USD,2026-12-27T08:00:00Z,us,https://apps.apple.com/us/app/localdeck-studio/id6842346355?uo=4,app.c60.studioollama,"LocalDeck is a free, MIT-clean local and self-hosted AI studio built for iPhone, iPhone Duo, and iPad. Run quantized open-weight GGUF models 100% offline directly on your device, or connect to your LAN, Tailscale, and OpenAI-compatible Ollama servers with zero ads, zero subscriptions, and zero data collection.
+
+100% OFFLINE ON-DEVICE AI ENGINE
+• Download and run Apache-2.0 and MIT quantized GGUF models directly on iPhone and iPad with zero PC or internet connection required.
+• Automatic device RAM guardrails for 4GB, 6GB, 8GB, and 12GB+ devices protect against out-of-memory crashes and recommend safe context sizes.
+• Curated catalog of compact starter, coding, and reasoning models (from 271 MB), SHA-256 verification, resumable background downloads, storage meter, one-tap delete, and custom .gguf import from Files.
+• Instant Offline Demo & Diagnostics mode works immediately on first launch before downloading any model.
+
+FULL REMOTE OLLAMA & OPENAI-COMPATIBLE CLIENT
+• Complete Ollama REST workflow: streaming /api/chat, /api/tags, live host VRAM monitor (/api/ps) with keep_alive control, /api/show inspection, /api/pull with live layer progress bars, and /api/delete.
+• OpenAI-compatible /v1/chat/completions and /v1/models support plus multi-server switching across LAN and Tailscale hosts with iOS Keychain authentication.
+• Collapsible think-tag reasoning trace cards, live tokens/sec telemetry HUD, stop generation, and structured Tool-Use JSON Inspector.
+
+STUDIO CHAT & PRODUCTIVITY WORKFLOWS
+• Syntax-highlighted Markdown code blocks with one-tap Copy Code, vision photo attachments, and PDF, TXT, Markdown, and source-code file context attachments.
+• 12 offline Prompt Presets, live Temperature, Top-P, Repeat Penalty, Context Length, and Seed controls, full-text local search, message regenerate and session branching, Markdown/JSON export, and on-device voice dictation plus Read Aloud.
+
+DESIGNED FOR iPHONE, iPHONE DUO & iPAD
+• Normal iPhones: clean full-bleed chat workspace with comfortable touch targets and expandable studio inspector.
+• iPhone Duo: adapts smoothly across the closed 5.4-inch outer display, unfolded 7.6-inch inner display (2-column model grids + navigation rail), Book Fold posture (workspace and inspector split cleanly around the vertical hinge), and Tabletop Fold posture (angled chat display on top, tactile control deck below).
+• iPad: persistent 3-column studio with sidebar, wide workspace, docked inspector, Split View, Stage Manager, and hardware keyboard shortcuts.
+
+100% FREE & ZERO DATA COLLECTION
+• Zero ads, zero subscriptions, zero third-party telemetry SDKs, zero tracking, and zero personal data collection by C60 LLC.
+• No built-in third-party AI service: before sending any prompt, attachment, or API request to a remote server you configure, LocalDeck discloses what data is sent, identifies the exact destination host, and asks your explicit permission (revocable per host anytime in Settings).
+
+TRADEMARK & INDEPENDENCE NOTICE
+LocalDeck is an independent third-party product created by C60 LLC for interoperability with the MIT-licensed Ollama OpenAPI server protocol and open-weight local models. It is not affiliated with, endorsed by, or sponsored by Ollama Inc., and uses zero Ollama branding or logo assets.
+
+Support, Privacy Policy, and Terms of Use:
+https://c60llc.com/apps/localdeck/support/
+https://c60llc.com/apps/localdeck/privacy/
+https://c60llc.com/apps/localdeck/terms/"
+6842465892,Nova Rivals: Mini Games,Yazan Mohamed,Games,0,USD,2026-12-27T08:00:00Z,us,https://apps.apple.com/us/app/nova-rivals-mini-games/id6842465892?uo=4,com.Novagames.NovaRivals,"Nova Rivals is a pack of quick, colorful games where you face funny rivals who talk back.
+
+Slice meteors, match crystals, link stars, turn power lines, climb sky towers and more. Every game has its own levels, helpers and surprises.
+
+PLAY YOUR WAY
+• Free play: levels that get harder as you go
+• League: climb from Bronze to Crown
+• Tournament: beat the rivals and win the cup
+• Co-op: team up and clear levels together
+
+RIVALS WITH PERSONALITY
+Every rival has their own style, jokes and special moves that shake up your screen.
+
+COLLECT HEROES
+Unlock characters, skins and weapons by finishing missions. Each hero gives you its own bonus.
+
+PHOTO ALBUMS
+Win pieces in games and complete beautiful picture albums.
+
+PLAY ANYWHERE
+No internet needed to play.
+
+SPARKS
+Each game uses Sparks, which refill over time. Watch an ad for extra Sparks, or get Unlimited Sparks.
+
+Unlimited Sparks is an optional monthly subscription. It renews automatically unless you cancel at least 24 hours before the end of the current period. You can manage or cancel it in your Apple ID settings.
+
+Terms of Use: https://novarivals.pages.dev/terms/
+Privacy Policy: https://novarivals.pages.dev/privacy/"
+6842447087,PEACE QR,SACHI SUZUKI,Education,0,USD,2026-12-27T08:00:00Z,us,https://apps.apple.com/us/app/peace-qr/id6842447087?uo=4,app.peaceqr.ios,"Students scan their own QR code, and you see who turned it in. PEACE QR is a classroom app for teachers.
+* You create classes and scan QR codes on iPad. iPhone is for viewing your iPad's classes and requires Pro (iCloud sync).
+It was made to lighten the load on teachers and help kids get along peacefully.
+
+■ Just scan
+Scan an assignment QR to record a submission, or use the attendance QR to record who is present or absent.
+The chalkboard on the home screen shows Incomplete and Needs Check at a glance, and Random picks a student in one tap.
+
+■ One class at a time
+Create a class for each group you teach, and keep students, assignments, and records separate for each one.
+
+■ Turn on only what you need
+• Basic: students, assignments, QR scanning, QR printing
+• Group (Pro): job, team, and support QR codes so students help run the class
+• Peace (Pro): collect and share Peace with Thanks QR codes
+• Economy · Growth (Pro): salary, tax, and spending QR codes help the class grow, stage by stage
+
+■ More features
+• QR printing: print student, assignment, and group QR cards in several sizes
+• Scanning: iPad camera or a supported Bluetooth QR scanner (tested with Tera HW0002)
+• Broadcast (Pro): show class updates and rankings on the scan screen
+• iCloud sync (Pro): view your admin device's data on other iPads and iPhones with the same Apple Account
+• Tutorial: on-screen guide for your first steps
+• Available in English, Japanese, and Korean
+
+■ No sign-up, no servers of our own
+Install it and start right away. Data is stored on your device, and is synced only between devices on your Apple Account when you turn on iCloud sync.
+
+■ About PEACE QR Pro
+• Pro is an auto-renewing subscription (monthly or annual).
+• Payment is charged to your Apple Account at confirmation of purchase.
+• It renews automatically unless cancelled at least 24 hours before the end of the current period.
+• Manage or cancel it in Settings → Apple Account → Subscriptions.
+• If a free trial is offered, you will not be charged if you cancel before it ends.
+
+Privacy Policy: https://peace-qr.github.io/en/privacy/
+Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+
+QR Code is a registered trademark of DENSO WAVE INCORPORATED."
+6842816588,Qibla & Azan: Prayer Times,Ahmadzai Group LLC,Reference,0,USD,2026-12-27T08:00:00Z,us,https://apps.apple.com/us/app/qibla-azan-prayer-times/id6842816588?uo=4,com.qiblaazan.app,"No ads. No account. Your location stays on your phone.
+
+Qibla & Azan is free and does two things: it points you to the Kaaba, and it reminds you of every prayer on time. Nothing else, so it stays small, quiet and private.
+
+QIBLA COMPASS
+• A clear compass that turns to the Kaaba from wherever you are
+• Tells you when you are facing the Qibla, and which way to turn when you are not
+• Shows the bearing in degrees and the distance to the Kaaba
+
+PRAYER TIMES
+• Fajr, Dhuhr, Asr, Maghrib and Isha for today, with sunrise and the Hijri date
+• Worked out on your phone, so they are there without an internet connection
+• The calculation method usual for your country is picked for you, or choose one of 13 methods yourself
+• Asr follows the school usual in your country (Hanafi, or Shafi'i, Maliki and Hanbali), or pick one yourself
+• Use your phone's location, or pick a city by hand and see its times on its own clock
+
+PRAYER REMINDERS
+• For each prayer, choose the azan, a short tone, vibrate, a silent notification, or nothing
+• The azan in one of two voices, and the Fajr azan at Fajr
+• An optional heads-up 5 to 30 minutes before each prayer
+• Reminders are set on the phone itself. No server and no internet needed
+
+WIDGETS
+• The next prayer and how long until it, on your home screen
+• A larger widget that also lists the day's five times
+• On iPhone, Lock Screen widgets too
+
+PRIVATE BY DESIGN
+• No account. No ads. No tracking
+• Your location, your city and your time zone never leave your phone
+• The only things the app sends are anonymous crash reports, usage counts, and a check that your version is still supported
+
+IN YOUR LANGUAGE
+English, Arabic, Pashto, Dari, Persian, Urdu, Turkish, Indonesian, Malay, Bengali, Hindi, French, German, Spanish, Russian, Chinese, Azerbaijani, Kazakh, Kurdish, Uzbek, Tajik, Hausa, Somali and Swahili. The app follows your phone's language and dark mode, right to left too, with a 12 or 24 hour clock."
+6842870138,School Mystery: Armenian Clues,Seyed Reza Madahzadeh,Education,0,USD,2026-12-27T08:00:00Z,us,https://apps.apple.com/us/app/school-mystery-armenian-clues/id6842870138?uo=4,co.iequity.schoolmystery,"Turn one classroom into three detective teams. School Mystery is an offline group game played in Armenian. Choose The Lost Gift or The Locked Library Shelf, pick one of three puzzle levels, and read or print a clue for each team. The Sun, Moon and Star teams compare their answers and enter a three-digit code to reveal the final message.
+
+Teachers can add a photo of a classroom hiding place and write their own ending. The photo and message stay on the device. One phone or tablet is enough to lead the activity. No student accounts, advertising or in-app purchases."
+6842377290,Sledline: Snowmobile Ride Info,Michael Helfrick,Sports,0,USD,2026-12-27T08:00:00Z,us,https://apps.apple.com/us/app/sledline-snowmobile-ride-info/id6842377290?uo=4,com.mahelfrick.sled-sicamous,"Your one-stop shop for all your local club information, including grooming, events, trails and cameras, as well as local avalanche conditions, weather, and custom personal tracking and trail creation you can save, export or import. Built for snowmobile clubs everywhere: pick your province or state and your home club. Sicamous, BC is the first club, with more on the way.
+KNOW WHAT'S FRESHLY GROOMED
+Official club trails are drawn on a detailed topo map. When the groomer goes out, the trail turns green for 24 hours, so you can see at a glance where the fresh corduroy is. Tap any trail for grooming notes, riders since the last groom, and safety information.
+CABINS AND PARKING
+Find warming cabins and trailhead parking lots on the map, with a clear legend and a full-screen view.
+AVALANCHE AND WEATHER FOR EVERY AREA
+Regional avalanche danger ratings from Avalanche Canada, live weather, and a 7-day snow forecast for each riding area, based on the location of its cabin.
+CABIN CAMERAS
+See the latest cabin photos and when they were taken, before you load the truck.
+MY RIDES
+Record your ride with GPS while the app is open, and see distance, time, climb and top speed. Import GPX tracks, show several rides on the map at once in different colours, and export any ride as a GPX file. Your rides are saved on your phone.
+OFFLINE MAPS
+Download maps on Wi-Fi before you head out, so the map still works when you lose cell service.
+CLUB NEWS AND EVENTS
+Club rides, family events and fundraisers. Current Events link straight to charity auctions, event tickets and season passes.
+RIDE SAFE
+Snowmobiling in the backcountry is dangerous. Maps, forecasts and camera photos may be late, incomplete or wrong. Don't rely on this app for navigation or as your only source of safety information. Check avalanche.ca, carry avalanche safety gear and know how to use it, and ride with a partner.
+Sledline is not run by Avalanche Canada. Avalanche information courtesy of Avalanche Canada. Weather data by Open-Meteo.com. Trail, weather and camera information needs an internet connection.
+
+Terms of Use (EULA): https://www.sled-line.com/terms.html
+Privacy Policy: https://www.sled-line.com/privacy.html"
+6842443793,SSH-over-DNS,Alexandre Fenyo,Utilities,0,USD,2026-12-27T08:00:00Z,us,https://apps.apple.com/us/app/ssh-over-dns/id6842443793?uo=4,net.fenyo.apple.vpnoverdns,"SSH-over-DNS carries SSH connections inside DNS queries. Almost every network lets DNS through, even when it blocks everything else: a WiFi whose password you no longer remember, an airport captive portal, a filtered company or school network. With SSH-over-DNS, your iPhone or iPad reaches your servers through that DNS resolver.
+
+It is a complete SSH client:
+• Terminals with tabs, pinch to zoom, light and dark themes
+• Keys (import or generate ed25519 keys in the Files app), passwords, keyboard-interactive
+• Host keys checked on first use, secrets kept in the keychain
+• Jump hosts (ProxyJump) to reach the machines of a private network
+• Local and remote port forwarding (-L / -R) inside SSH
+• Persistent sessions with tmux, screen or zellij: the app finds your screen again after a network loss
+• Permanent tunnels: local ports forwarded through the DNS to any allowed host and port
+
+And a DNS tunnel built for speed: protocol v3 carries data both ways in every query, measures your resolvers and picks the best encoding. When the network is not filtered, the direct mode connects without the DNS.
+
+Free anonymous access, without account: SSH (port 22) to any server, each connection lasting 2 minutes, plenty to fix something or to resume a persistent session. A free account (sign in with Google on www.vpnoverdns.com) gives tokens without time limit, within a monthly quota.
+
+Only tunnel through networks you are allowed to use. The server, the core and the clients are open-source (GPLv3)."
+6842889221,Stop Eating!,ROBERT SCHLANGER,Health & Fitness,0,USD,2026-12-27T08:00:00Z,us,https://apps.apple.com/us/app/stop-eating/id6842889221?uo=4,com.robertschlanger.stopeating,"Miso runs a one-table diner on your Lock Screen. Pick your fasting and eating windows, and this little raccoon chef keeps time. At halfway, Miso counts spoons. When the eating window opens, the diner is ready to serve.
+
+Choose 12/12, 14/10, 16/8 or 18/6, or save your own plan in 15-minute steps. Start from an earlier time, check the next boundary or end a fast whenever you choose. Add the Lock Screen widget for a countdown alongside Miso. Pick Bell only, Regular or Chatty for reminders and set your quiet hours.
+
+Dress Miso and share an illustrated diner sign. Your timer history stays on your iPhone. No app account is required.
+
+For adults who already choose a fasting routine. This is a scheduling tool. Speak to your clinician if you are unsure whether fasting suits you.
+
+An active subscription is required for the tracker. Eligible new subscribers can confirm a seven-day free trial with Apple. The selected monthly or annual subscription renews automatically unless canceled at least 24 hours before the current period ends. Manage or cancel in Apple Subscriptions. US prices are $2.99 per month or $19.99 per year.
+
+Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+6842339054,TOUEN : Aura Cloak Glow FX,kenji hara,Photo & Video,0,USD,2026-12-27T08:00:00Z,us,https://apps.apple.com/us/app/touen-aura-cloak-glow-fx/id6842339054?uo=4,jp.piece-app.touennokoromo,"Add a glowing anime-style aura to your photos!
+
+Cosplay, custom cars, action figures, and plastic models—enhance your favorite photos with dynamic energy auras and light effects. Just select a photo, and the app automatically detects your subject to surround it with an aura.
+
+In photo editing, you can also make manual adjustments to your liking.
+
+Export your edited photos as videos with flickering auras.
+
+[Great For Your Hobbies]
+• Add an anime-style energy aura to cosplay and portrait photos
+• Cloak just a sword in a glowing aura
+• Surround your car or motorcycle with a glowing light effect
+• Give plastic models and action figures a dramatic battle aura
+• Enhance your toy photography and hobby collections
+• Highlight just one person in a group photo
+
+[Create Dramatic Scenes]
+Wrap your favorite ride in energy, or give your figures a battle-ready aura.
+Enjoy creating visuals inspired by power-ups, awakenings, and special moves!
+
+[Make Your Favorite Shots Stand Out]
+Whether it's cosplay, a custom model build, or your car—have fun adding a unique visual touch to your photos.
+
+What will you cloak in an aura?
+Create and enjoy your own aura photos and videos!
+
+[Offline Editing Supported]
+Photo processing is done offline directly on your device, so you can edit without an internet connection."
+6842554421,VaseraStay,Ankit Choudhary,Lifestyle,0,USD,2026-12-27T08:00:00Z,us,https://apps.apple.com/us/app/vaserastay/id6842554421?uo=4,com.vaserastay.app,"VaseraStay helps residents discover, book and manage PG and co-living stays.
+
+FIND AND BOOK PGs
+• Browse PG properties by city, locality, sharing type and budget.
+• View property photos, amenities, house rules and pricing.
+• Schedule property visits or reserve a bed or room.
+• Track booking approvals and refund requests.
+
+RESIDENT DASHBOARD
+• View your stay and pay monthly rent.
+• Access payment receipts and track move-out settlements.
+• Upload KYC documents and track verification.
+• View daily food menus, raise support tickets and request room cleaning.
+• Switch between English and Hindi."
+6842385526,Dalga Radio: Pixel Friend,Hasa Taner,Utilities,0,USD,2026-12-26T18:11:59Z,us,https://apps.apple.com/us/app/dalga-radio-pixel-friend/id6842385526?uo=4,com.dalgaradio.app,"Dalga plays live radio from 200+ countries, with a tiny pixel radio for company.
+
+Pick a station and the little radio goes there: a city at night, a fair with a big wheel, a train under the stars. It dances to the music, shows you what to tap, and every note it catches counts toward its wardrobe.
+
+• Live radio from 200+ countries, from big stations to small local ones
+• Roll the die and land somewhere new
+• Every country one tap away, with its own genres
+• Your favorites on one wall, in your order
+• A pixel world to play with: tap, catch notes, unlock 42 things to wear
+• Names the song on stations that send no titles
+• A sleep timer that fades out, and a wake-up alarm
+• Widgets, the Lock Screen, the Dynamic Island, Control Center and Siri
+• CarPlay
+• Favorites, notes and outfits in sync on your iPhone and iPad
+• In 22 languages
+
+Free, and no account needed."
+6842961194,Poipoilog,瑞锋 蒋,Lifestyle,0,USD,2026-12-26T16:33:39Z,us,https://apps.apple.com/us/app/poipoilog/id6842961194?uo=4,com.jiangyiyi.Poipoilog,"Poipoilog is a warm paper journal made for life with your pets.
+
+Keep photos at the heart of every page while tracking the everyday details that matter—expenses, weight, homemade recipes, favorite finds, and clinic visits—all in one calm, editorial space.
+
+Key Features:
+• Warm Paper Home & Six-Category Logging: Capture Photo & Text stories, Spending, Weight, Recipes, Good Finds, and Health Records in seconds with clean, modular cards.
+• Polaroid Wall: Your pet photos automatically come together on a monthly washi-taped Polaroid wall. Pinch smoothly between 2-column reading, 3-column wall, and 6-column overview, and export keepsake prints.
+• Clear Summaries & Trends: Review monthly net spending and category breakdowns, per-pet weight trend charts with goal lines, your homemade recipe library, categorized good finds, and a chronological health archive.
+• Editorial Reading & Timeline: Revisit memories on dotted warm paper with Day and Month calendar views, instant search, and filters.
+• 100% Local & Private: All photos and records stay directly on your iPhone—no account required, no ads, and offline by design. Switch seamlessly between English and Simplified Chinese anytime.
+
+Note: Weight and health entries are for personal record keeping only and do not replace professional veterinary advice."
+6842801642,Abby Schools,Abbotsford School District 34,Education,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/abby-schools/id6842801642?uo=4,com.appazur.abbyschools,"This is the official Abbotsford School District mobile app. NOTE: This app is only useful for students, parents, and staff at this district.
+
+Subscribe to updates from your school and the district,
+and always have up-to-date event calendars and other information at hand.
+
+Other benefits: 
+
+* Push notifications will keep you updated about school closures and other important news.
+* You’ll always have your school calendars and resources on hand and up-to-date.
+* Conveniently e-mail, phone, or navigate to the school, or reach the website, social media, and other online resources.
+* Spread the word about school events! To do so, tap on the event on the Calendar screen, then tap the Share icon.
+* Want school events in your regular Calendar app? Go to the Calendar screen, tap the Export icon (top right), and follow the instructions.
+
+Visit abbyschools.appazur.com to learn more.
+
+This is a new product designed for your district. If you have suggestions or problems, we welcome you to contact us using the Feedback feature on the Help screen. Thank you.
+
+Terms and Conditions: abbyschools.appazur.com/help/terms
+Abbotsford School District
+2790 Tims Street
+Abbotsford BC V2T 4M7"
+6842739447,Art Voyage: Art History,博 杨,Education,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/art-voyage-art-history/id6842739447?uo=4,com.artvoyage.learner,"What makes a painted room look deep enough to walk into?
+
+Start on the Renaissance island. Put two paintings side by side and tap the details that changed over nearly three centuries. Then follow the lines in a painting of the Annunciation to see how a flat surface becomes a room.
+
+In Florence, look closely at Masaccio’s Holy Trinity. Find three clues in the diagram, then work out why the vanishing point is so low. Try another answer if the first one doesn’t fit.
+
+Finish both Renaissance lessons to unlock Early Modern. The Baroque lesson follows the light across a canvas and shows how a gesture can change the whole scene. Each of the three lessons adds a work to your collection book.
+
+Use your iPad in landscape with an internet connection. Start as a guest or sign in with Apple or a learning account to sync your progress. You decide whether to merge your guest work. The interface is available in eight languages. Some lessons are in English only."
+6843038848,Arty: Recognize Paintings,Nicolas Neveu,Education,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/arty-recognize-paintings/id6843038848?uo=4,com.nikangourou.arty,"Arty teaches you to recognize the great masterpieces of painting, a few minutes a day.
+
+A MUSEUM TO EXPLORE
+Each room introduces an art movement and its major works: Renaissance, Baroque, Romanticism, Realism, Impressionism, Japanese prints, all the way to the dawn of abstraction. Finish a room to open the next one.
+
+QUICK GAMES TO HELP YOU REMEMBER
+• Find the title of an artwork
+• Guess its date, or put several works in order
+• Recognize a painting from a zoomed-in detail or a pixelated image
+• Name the painter, the movement or the odd one out
+The works you struggle with come back later, until you know them.
+
+ARTWORKS THAT STICK
+Each work is presented as in a museum: title, artist, date and movement, with a color for each movement. You also learn what to look for, a story behind it, and the museum where you can see it.
+
+YOUR GALLERY
+Every artwork you discover joins your gallery. Mark the ones you’ve seen in person, and review the ones that still trip you up.
+
+A DAILY HABIT
+Keep your streak going, earn XP and, if you like, turn on a daily reminder at the time of your choice.
+
+NO ACCOUNT
+No sign-up: your progress stays on your phone, and Arty works offline.
+
+Available in English, French, German, Spanish and Italian."
+6842645697,BDT Cookie Cutter Studio,Brian Does Things LLC,Graphics & Design,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/bdt-cookie-cutter-studio/id6842645697?uo=4,com.briandoesthings.cookiecutterstudio,"BDT Cookie Cutter Studio turns a photo, drawing, or built-in shape into a sturdy, print-ready cookie cutter.
+
+A SIMPLE 4-STEP WORKFLOW
+1. Shape: Import a photo or sketch from Photos, Files, the camera, or the clipboard, or start from a starter shape like a star, heart, or paw print. On-device tracing finds clean edges.
+2. Style: Choose an Outline Cutter, a 2-Piece Set with a matching embosser stamp, a 3-Piece Set with a fine detail stamp, or an Integrated cutter with a stamp recessed below the blade.
+3. Size: Set the cutter size and batch options, with dimensions shown in millimeters and inches.
+4. Export: Check Print Readiness, then export print-ready files.
+
+FEATURES
+- Real-time 3D preview with a satin machined-aluminum finish, plus Top, Side, Bottom, and Bed views
+- Single outline cutters and two-piece cutter + stamp sets
+- Batch sizing for making several cutters at once
+- Built-in Photo Capture Tips and How-To video guides
+- Print Readiness check with rim, wall, blade, and chamfer details, plus a Print & Food-Safety Guide
+- Binary STL export that drops straight into Bambu Studio, PrusaSlicer, or OrcaSlicer and prints flat, flange-down, with zero supports
+- Works on iPhone and iPad
+
+PRICING
+Free with ads: outline cutters, 2-piece cutter + stamp sets, Binary STL export, AI photo tracing, the full 3D machined preview, and the Print/Food-Safety Guide, supported by a non-intrusive banner ad.
+
+Baker Pro: $4.99/month or $49.99/year. Baker Pro unlocks unlimited STL exports, batch sizes, and an ad-free studio, plus 3-piece complete sets, 3MF build-plate export and multi-cutter gang sheets, custom monogram and text embossing, mirror cutters, the baker's batch dough calculator, saved presets, unlimited designs with private iCloud sync, and commercial bakery and Etsy shop use.
+
+SUBSCRIPTIONS
+Baker Pro Monthly ($4.99/month) and Baker Pro Annual ($49.99/year) are auto-renewable subscriptions. Payment is charged to your Apple Account at confirmation of purchase. The subscription renews automatically unless canceled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours prior to the end of the current period. You can manage or cancel your subscription in your App Store account settings after purchase.
+
+Privacy Policy: https://briandoesthings.com/privacy-policy/"
+6842811525,Bed Remote,"Huayantai Technology (shanghai) Co., Ltd",Utilities,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/bed-remote/id6842811525?uo=4,com.adjustablebed.bedRemote,"Bed Remote is a Bluetooth remote for compatible adjustable beds.
+
+Use it to:
+- Raise and lower the head and foot sections
+- Lay the bed flat
+- Save and recall memory positions
+- Adjust massage intensity for the head and foot
+- Control the under-bed light and timer
+- Choose the bed model that matches your base
+- Send an official firmware package to the bed controller
+
+The app needs a phone with Bluetooth Low Energy and a compatible bed controller. Nearby beds appear as MC_BED_ plus a serial number. Open Settings, then Bluetooth, to scan and save a bed. You can save up to two controllers. The first saved bed is the left side, and the second is the right side.
+
+No account is required. Bed Remote does not collect personal data and does not upload information to a server. Saved bed details stay on this phone.
+
+Bed Remote is an accessory remote. It is not a medical device and does not provide diagnosis, treatment, or health monitoring.
+
+Before moving the bed, make sure people, pets, and objects are clear of the moving parts.
+
+Privacy Policy: https://huayantai.com/en/app-privacy/
+Terms of Service: https://huayantai.com/en/app-terms/"
+6842804299,Catchphase: Fishing Camera,Minkyeong Kang,Photo & Video,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/catchphase-fishing-camera/id6842804299?uo=4,com.nodeonworks.catchphase,"Take the photo, and the day is written on it.
+
+Catchphase is a camera made for anglers. Press the shutter and your photo carries the date and time, the place, the tide, the weather, wind and water temperature. Nothing to type.
+
+WHAT GETS STAMPED
+· Date, time and place
+· High and low tide times
+· Weather, temperature, wind, wave height, water temperature, pressure
+· Sunrise, sunset, moonrise, moonset and moon phase
+· Species and length (pick or type)
+
+TEMPLATES
+· Poster, Magazine, Data, Sketch and more
+· Multi-shot: three photos in one image
+· Seasonal templates for New Year and winter
+· On cold days, messages that include the actual temperature
+
+BUILT FOR THE WATER
+· Shoot with the volume buttons, with gloves on or one-handed
+· Keep the flash on at night while you shoot
+· Swipe the screen to change templates
+· Saltwater and freshwater modes
+· Metric or imperial units
+
+AFTER THE SHOT
+· Change the template, message and text color in the Library
+· Make a 9:16 version for Stories
+· Share to any app
+· Export and import your Library
+
+NO ACCOUNT, NO ADS
+· No sign-up.
+· Your photos are never uploaded.
+· Your exact location is not sent to our server. Only an approximate location is used to get weather and tide data.
+
+FREE AND ""UNLIMITED""
+· You can take a set number of photos each month for free.
+· ""Unlimited"" is a one-time purchase, not a subscription.
+· It removes the monthly limit and lets you replace the app mark on your photos with your own signature.
+
+Tide times are available in Korea, Japan and the United States. Elsewhere you get weather, sea conditions and moon data.
+Tide and weather information is based on public data and is for reference only.
+
+Contact: admin@nodeonworks.com"
+6842464404,Encrypt Camera,小淋 周,Utilities,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/encrypt-camera/id6842464404?uo=4,com.cupsm.securitycamera,"Keep scans of personal documents, handwritten notes and other photos behind a cover image. Take a new photo or choose one from your library. Your iPhone encrypts the original, and the cover is what you see when you open the encrypted image in Photos.
+
+Capture and verify
+Set a photo password and tap “Take a photo.” After you confirm the shot, the app encrypts it and verifies the saved copy. You can also encrypt several existing photos at once. You decide whether to keep the originals in Photos.
+
+Choose a cover
+Pick a random landscape from 200 built-in images, choose noise or a solid color, or use a photo of your own. You can also blur the original and adjust the effect. Blur can still reveal outlines, so choose an unrelated cover for sensitive images. Add a timestamp or decryption instructions if you like.
+
+Browse by date
+Private Album groups encrypted photos by the date you took them. You can also save an encrypted copy to Photos automatically. Swipe between unlocked photos, pinch to zoom or decrypt a group of photos with the same password in one step.
+
+Encrypt for someone else
+In Advanced mode, import the recipient’s public key and use it to encrypt a photo. Only the matching private key can decrypt it. Choose “Share encrypted file” to keep the file intact. Compression, cropping or conversion can prevent decryption.
+
+Lock the app separately
+Use a six-digit PIN, Face ID or Touch ID to open the app. An optional decoy PIN opens a separate album. Unlocking the app does not decrypt your photos.
+
+Back up before switching devices
+Export your encrypted album to Files and restore it on your new device. Backups exclude passwords and private keys. Store them separately. Changing your password only affects new photos. The developer cannot recover a lost password or private key.
+
+No account is required. Encryption and decryption take place on your device. The developer does not receive your photos, passwords or private keys. Files you export to Photos or cloud storage may sync according to your settings."
+6842600567,Film Ribbon: Movie & TV Diary,Emre Bas,Entertainment,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/film-ribbon-movie-tv-diary/id6842600567?uo=4,com.emrebas.screencompanion,"Film Ribbon keeps track of the films and series that you watch.
+
+Mark a film or an episode as watched with one tap. Home then shows what to watch next, the new episodes of your series and the release dates that come up.
+
+TRACK
+• Mark films, episodes and full seasons as watched. Undo with one tap.
+• Rate titles and keep a watchlist, favorites and your own collections.
+• See your progress in each series and the date of the next episode.
+• Spoiler-free mode hides the details of episodes that you have not seen.
+
+DISCOVER
+• Browse trending titles, moods, genres and acclaimed films.
+• See where to stream a title in your country, filtered by your services.
+• Search for films, series and people.
+• Ask the watch assistant for a suggestion when you cannot decide.
+
+YOUR YEAR IN FILM
+• See your activity and statistics.
+• Get a monthly recap that you can share.
+
+FRIENDS
+• Invite friends with a private link or code.
+• Send a title with a note to a friend.
+• Pick a film together: link with your partner and get suggestions that suit you both, with a reason for each of you.
+• Choose what your friends can see.
+
+NOTIFICATIONS
+• Get a notification for new episodes, releases, friend activity and your monthly recap. You choose the types.
+
+PRIVACY
+• No ads. No tracking across apps or websites.
+• Delete your account and all of its data in Settings.
+
+Film and series data come from TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB. Streaming availability comes from JustWatch."
+6842436884,Finders Bureau: Hidden Objects,Ugur Cakmakcı,Games,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/finders-bureau-hidden-objects/id6842436884?uo=4,com.ifloop.NeredeKalmisti,"Welcome to the Finders Bureau, Hana's office where everything lost gets found: an old dog, a captain who went missing on a stormy night, a painting that vanished on the day of its show.
+
+WHAT YOU DO IN THE FIRST MINUTE
+• Open the case file. The items you need are listed by name.
+• Search the colorful, detailed scene and tap each item when you spot it. Wrong taps are free in the first scene; after that you have 3 tries per scene and each wrong tap uses one.
+• Pinch to zoom and check every corner. Nothing gets past you!
+
+A NEW ROLE IN EVERY CASE
+In one case you follow a runaway dog; in others you are a pirate deckhand, a train conductor, a town postman or an apprentice to the castle tailor. In the secret file, you are an agent in disguise. Every case takes place in three linked places: the clue items you find lead you to the next place, and in the third, what was lost goes back to its owner and the case is closed.
+
+KESTANE HELPS
+When you get stuck, Kestane, the bureau dog, sniffs and shows you the area where an item is hiding. The rest is up to your eyes.
+
+FIND THE MISSING MASTER
+Elias, Hana's old master, set out on a journey and never came back. Eight cases, from today back to the 1400s, each bring you one step closer to him. Solve all eight to open the finale: find Elias and bring him home!
+
+WHAT'S INSIDE
+• 10 chapters, 30 scenes: 8 cases, a grand finale and 1 secret file
+• No energy, and no timer in the main cases
+• Expert tour: replay finished scenes in four modes (Shadow, One by one, Flashlight, Against the clock)
+• Every day: one of your finished scenes returns as the daily scene in an expert mode, plus a streak, 3 tasks and a 6-card reward path
+• Earn bones, open parcels, decorate the Bureau Room and dress up Kestane
+• An album of badges and lost item cards
+• Solve each case's closing picture as a jigsaw, if you like
+• Optional list that shows items as pictures instead of names
+• English and Turkish
+
+BONES AND THE SHOP
+You earn bones from scenes, tasks and parcels, and spend them on extra Sniffs, extra tries, room decorations and accessories for Kestane. If you like, you can also buy a bone pack in the Shop. Bone packs do not remove ads. Parcels are never sold; they fill as you play.
+
+ADS AND THE AD-FREE PACK
+No ad appears on its own until you open the third case or a secret file. After that, an ad can appear only in the break after a finished scene or jigsaw; no ad pops up while you play a scene. If you want, you can watch an ad for extras such as a try, a Sniff or more bones. The one-time Ad-Free Pack removes all ads and gives those extras without one. No case is locked behind a purchase.
+
+No account needed. Your solved cases, badges, bones, decorations, cards and daily streak are backed up with iCloud if it is on. You can reset your progress in Settings."
+6842446964,Fir Play,雨刚 米,Entertainment,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/fir-play/id6842446964?uo=4,com.firplay.app,"Open Fir Play - Voice Party and find a voice room that sounds interesting. Listen in, take an available mic seat, or say hello in the room chat. Have a topic of your own? Create a room and send an invite to friends.
+
+Browse Popular, Latest, and Following in the community feed. Share an update with text and photos, leave a like or comment, and follow people whose posts you enjoy. To pick up a conversation later, open a direct message from Contacts or check your unread chats.
+
+Voice rooms support virtual gifts. Some gifts require virtual coins, which are available through in-app purchases. You can report inappropriate content or behavior, block users, and manage your blocked list from your profile.
+
+Fir Play is for users aged 18 and older."
+6842849236,Gelancha Курьер,Rustam Shikhab,Business,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/gelancha-%D0%BA%D1%83%D1%80%D1%8C%D0%B5%D1%80/id6842849236?uo=4,ru.gelancha.courier,"Gelancha Курьер — приложение для курьеров сервиса доставки Gelancha в Грозном.
+
+НОВЫЙ ЗАКАЗ
+• Сумма, расстояние и маршрут на карте видны до решения
+• Примите заказ или откажитесь
+• О новом заказе сообщают звук и уведомление
+
+ДОСТАВКА
+• Адреса, этапы пути и навигатор под рукой
+• Чат и звонок отправителю и получателю прямо из заказа
+
+ПОКУПКИ И СБОРКА
+• Список товаров клиента, отметки и фото чека
+• Сканер штрихкода при сборке заказа из магазина
+
+БАЛАНС
+• Начисления и история операций
+• Заработок по дням
+
+КАК НАЧАТЬ
+Войдите по номеру телефона, отправьте документы на проверку и выходите на линию, когда удобно.
+
+ГЕОЛОКАЦИЯ
+Пока вы на линии, приложение передаёт ваше местоположение, даже если экран выключен, — чтобы подбирать заказы рядом и показывать клиенту путь. Уйдёте с линии — передача прекратится. Геолокация в фоне расходует заряд аккумулятора быстрее.
+
+ПОДДЕРЖКА
+Чат в приложении, go@gelancha.app, +7 937 403-77-77
+
+Заказать доставку можно в приложении «Gelancha»."
+6842701027,JTS Admin,Daulet Niyazov,Business,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/jts-admin/id6842701027?uo=4,kz.justtostudy.jtsAdmin,"JTS Admin — мобильный рабочий кабинет сотрудников онлайн-школы just to study. Вход только по корпоративному логину, который выдаёт школа: самостоятельной регистрации в приложении нет. Набор разделов зависит от роли.
+
+ПРЕПОДАВАТЕЛЮ
+• Расписание на день и неделю, подтверждение и перенос уроков
+• Урок с видео и звуком прямо в приложении
+• Учебные материалы и программы
+• Заявки на аванс и зарплату, личный расчётный лист
+• Рейтинг и связь с координатором
+
+КООРДИНАТОРУ И АДМИНИСТРАТОРУ
+• Ученики, доступы и журнал событий
+• Проверка и подтверждение проведённых уроков
+• Жалобы и обращения, сертификаты
+• Воронка и аналитика школы
+
+ОТДЕЛУ ПРОДАЖ И МЕНЕДЖЕРАМ
+• Доска сделок CRM и карточка сделки
+• Беседы с клиентом из карточки
+• Передачи с пробных уроков
+• Скрипты, правила и материалы
+
+ФИНАНСИСТУ
+• Начисления преподавателям и сверка выгрузок
+• Правила расчёта и выплаты
+
+HR
+• Кандидаты, этапы найма и онбординг преподавателей
+
+ВСЕЙ КОМАНДЕ
+• Чаты школы и команды
+• Задачи команды и новости
+• Push-уведомления по типам событий — каждый тип можно отключить
+
+Приложение предназначено для сотрудников just to study. Если вы ученик — установите приложение «Just To Study».
+
+Поддержка: support@justtostudy.kz"
+6842643027,Keramos Turma,Thiago Andre Carcamo,Education,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/keramos-turma/id6842643027?uo=4,com.keramos.aluno,"O Keramos Turma é o app grátis para alunos de ateliês e escolas de cerâmica. A sua professora usa o Keramos para organizar as turmas, e você acompanha tudo pelo celular.
+
+COMO ENTRAR
+Sem e-mail e sem senha: a professora manda um código pelo WhatsApp, você digita e pronto.
+
+O QUE VOCÊ FAZ NO APP
+• Vê as suas próximas aulas, com dia, horário e turma
+• Avisa que vai faltar, dentro do prazo do ateliê, e ganha uma reposição
+• Marca a reposição numa turma com vaga, sem precisar mandar mensagem
+• Recebe um lembrete na véspera da aula
+• Lê os recados da professora
+• Acompanha a conta do mês: mensalidade, materiais e queimas, com o que já foi pago (quando a professora mostra)
+• Faz aula em mais de um ateliê? Entre em todos no mesmo celular
+• Recebe um aviso quando duas aulas caem no mesmo horário
+
+FEITO PARA SER SIMPLES
+Letras grandes, botões claros e só o que importa para quem faz aula.
+
+PRIVACIDADE
+Não pedimos nome, e-mail, telefone, localização nem fotos. Os outros alunos não veem o seu nome. Sem anúncios.
+
+O Keramos Turma funciona com o app Keramos, usado pela sua professora (Diário do Professor → Turmas)."
+6842781094,Life Paths: Trip Planner,EDWARD JOSEPH HENRY JONES,Travel,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/life-paths-trip-planner/id6842781094?uo=4,com.smartfx.lifepaths,"Life Paths is your travel planner, bucket list and travel journal in one calm, private app.
+
+PLAN TRIPS YOUR WAY
+• Build a day-by-day plan around what's close together, opening hours, the weather and your pace
+• Rain on the way? See what to swap, and why
+• Give plans a time, and add hotels, flights and bookings
+• Track your budget, split costs between some or all of you, and mark debts as paid
+• Packing lists, with suggestions based on where you're going and the forecast
+• To-dos with a date and a name
+• Keep tickets and insurance with your trip, encrypted with a passcode only you know
+• Changed your mind? Put a trip back to an earlier version
+
+ON THE TRIP
+• Today in order, with directions, tonight's hotel and a quick way to write down what you spent
+• What's nearby, spoken phrases, and your address in big letters for a driver
+• Plugs, tipping, public holidays and emergency numbers for each country
+
+KEEP A BUCKET LIST
+• Save places, experiences and goals with photos, notes and target dates
+• Tap Share in Safari or Google Maps to save a link or place
+• Start from ready-made idea packs, or import your saved Google Maps lists
+
+SEE IT ON A MAP
+• Places you want to go, planned trip stops and places you've been
+• Your flights, with distances and records worked out for you
+• Countries you've visited, and a photo map of your memories
+
+REMEMBER WHERE YOU'VE BEEN
+• A travel log and trip journal with dates, notes and photos
+• Add a whole past trip in one go
+• Your year in review, and a recap when you get home
+
+TRAVEL TOGETHER
+• Share a trip with friends or an invite link. Planners can edit; Travelers can view it and check off their own packing list
+• Comments, polls and live changes for everyone on the trip, with notifications if you want them
+• Send a trip to your group chat from Messages, or a public page to people without the app
+• Read and share travel guides for places you know well
+
+WORKS WHEN YOU DO
+• Opens with no signal and saves your changes when you're back online
+• Widgets, today's plan on your Lock Screen, and ""What's next?"" with Siri
+• Today's plan, packing and ideas on your Apple Watch
+• English, with Spanish (Spain and Latin America), French, Portuguese and German in beta
+• Sign in with Apple, Google or email, and use it on the web at lifepathstravel.com
+
+LIFE PATHS WAYFARER (OPTIONAL)
+• Calendar sync with Apple, Google or Outlook Calendar
+• Email import: forward booking emails to add flights, hotels, trains and more
+• Help during a trip: when you're running late, and what to do with free time
+• Reminders before flights and plans, and airport maps
+• Receipt photos, reward points, and a trip book with your journal and photos
+• Polls and stickers in Messages, and friends added to every new trip
+Wayfarer is a monthly or yearly subscription that starts with a free week for new subscribers. The price is shown before you buy. It renews automatically unless you cancel at least 24 hours before the end of the period, in your App Store account settings. Everything else in Life Paths is free.
+
+Private by default: your trips are only seen by people you invite. No ads.
+
+Terms of Use: https://lifepathstravel.com/terms
+Privacy policy: https://lifepathstravel.com/privacy"
+6842454160,Lintelo,Gillenwater Group LLC,Business,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/lintelo/id6842454160?uo=4,app.lintelo.ios,"Lintelo is the all-in-one suite for your real estate business: every deal, deadline, contact and follow-up in one place, so nothing slips between executed contract and closing.
+
+Enter the execution date once and Lintelo works out the rest: inspection, appraisal, financing, WDIR and closing, in calendar or business days, skipping weekends and federal holidays. The Upcoming feed shows what's overdue, due today and coming up across all of your transactions.
+
+Keep buyers, sellers, lenders and title contacts with each deal, and follow up with prospects and past clients with birthday, check-in and closing anniversary reminders.
+
+For brokers: start a brokerage, invite your agents, and run the office from your phone with a shared events calendar, RSVPs, potluck sign-ups, desk duty scheduling and team messages. Agents can choose to share their deadlines with you, read-only.
+
+Your data syncs securely to your account. Delete your account at any time from Settings.
+
+Lintelo Pro is an optional auto-renewing subscription. Payment is charged to your Apple Account, and the subscription renews unless you cancel at least 24 hours before the end of the current period. Manage or cancel anytime in your Apple Account settings.
+
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://lintelo.app/privacy"
+6842847236,Mileworth: Mileage Log,Hung Pham,Finance,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/mileworth-mileage-log/id6842847236?uo=4,com.hungpv.roadcents,"Mileworth keeps your business mileage log for tax time, without you having to remember it.
+
+Drive as usual. Mileworth notices the drive, measures it and saves it. Swipe right if it was for business, left if it was personal. That is the whole routine.
+
+AUTOMATIC
+• Drives are detected and measured in the background. You do not open the app.
+• Each drive is saved with its date, start, destination, route and distance.
+• GPS runs only while you are moving, so your battery lasts the day.
+• Prefer control? Start and stop a drive by hand, with Siri, or with a Shortcuts automation when your phone connects to CarPlay or your car's Bluetooth.
+
+ONE SWIPE, THEN NONE
+• Right for business, left for personal. Medical, charity and commute drives are one tap away.
+• See what every drive is worth before you choose.
+• Classify a new drive straight from the notification on your Lock Screen.
+• Regular routes: after you mark the same route three times, Mileworth offers to classify it for you from then on.
+• A Sunday reminder tells you how much your unclassified drives are worth.
+• A stop split one drive in two? Merge them.
+• Name the places you visit often, such as Home or a client's site.
+
+READY FOR TAX TIME
+• Your deduction for the year, always up to date, valued at the U.S. standard mileage rate in force on the day of each drive.
+• Parking fees and tolls are added on top.
+• Export a PDF mileage log by month or by year: summary, the rates applied and every deductible drive.
+• The numbers your tax form asks for, per vehicle: business, commuting and other miles for Schedule C Part IV and Form 4562 Part V, with odometer readings if you have them.
+• Export a CSV for a spreadsheet or accounting software.
+• Or set your own rate, for employer reimbursement or for use outside the United States.
+
+PRIVATE BY DESIGN
+• No account and no sign-in.
+• Your drives are stored on your iPhone only. Nothing is uploaded.
+• No ads, no analytics, no tracking.
+• Back up your whole log to a file in iCloud Drive or on a computer, and restore it on a new phone.
+
+FREE AND PRO
+The free plan logs 40 drives every month, with CSV export. Mileworth Pro adds:
+• Unlimited drives
+• PDF mileage logs
+• Regular routes that classify themselves
+• Work hours: drives inside your working hours are marked Business for you
+• More than one vehicle
+
+Mileworth Pro is available as a yearly subscription with a 7-day free trial, or as a one-time lifetime purchase with no subscription. The yearly subscription renews automatically unless cancelled at least 24 hours before the end of the current period. Payment is charged to your Apple Account. Manage or cancel in your Apple Account settings.
+
+Mileworth is an independent record-keeping tool. It is not affiliated with or endorsed by any government agency, and it does not give tax advice.
+
+Continued use of GPS running in the background can dramatically decrease battery life.
+
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://pvhung1403.github.io/mileworth-privacy/privacy.html"
+6842701549,MultifamLink,Multifamlink LLC,Social Networking,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/multifamlink/id6842701549?uo=4,com.multifamlink.app,"MultifamLink is a networking platform for multi-family real estate owners. Users can engage in discussions, share news articles and industry events, and find vendors. Users can join different markets, so you can engage with owners from their area."
+6842761797,NailCarte: Nail Client Records,KYUNGHWAN KIM,Business,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/nailcarte-nail-client-records/id6842761797?uo=4,com.dogfoot.nailcarte,"Tap a nail, pick its shape and color, and watch that exact nail change on the hand diagram.
+
+NailCarte is a client card app built for solo nail techs. Every client gets one card holding her service history, start-and-finish photos, and the consent forms she signed.
+
+MAP EVERY NAIL ON ITS OWN
+Chrome on the ring fingers only? Easy. Each of the ten nails gets its own:
+- Shape: square, squoval, round, oval, almond, coffin, stiletto
+- Length
+- Product: acrylic, hard gel, builder gel, gel polish, regular polish
+- Color and finish
+In a hurry, tap ""All ten nails"" or ""Other hand too"" to copy a nail across in one go.
+
+HAND OVER THE PHONE FOR CONSENT
+Pass your phone to the client and only the consent form opens. She answers the allergy and past-reaction questions and signs with her finger. A PDF stamped with the signing date and time lands on her card. You can edit the wording, the questions, and your salon name in Settings.
+
+NEVER LOSE TRACK OF REFILLS
+When you save an appointment, set the next refill for two weeks, three weeks, or a specific date. On refill mornings your phone tells you how many clients are due, and the Refills tab lists who is coming up. Tap ""New appointment with this set"" on a card to reopen last time's set, with the nails you change this visit clearly marked.
+
+SEND CLIENTS THEIR RECORD
+Turn a whole card into a single-page PDF and share it through whatever messaging or email app you already use.
+
+WHAT NAILCARTE LEAVES OUT
+No booking, no payments, no texting clients. It is a record book meant to sit next to the scheduling app you already have. NailCarte doesn't assess allergies or give legal advice. Check with your licensing board whether the consent form meets the rules where you work.
+
+PRIVATE BY DESIGN
+There is no sign-up and no cloud account. Client photos, signatures, and allergy notes are kept on your own device and never uploaded anywhere by the app."
+6842894577,neuf,BRYAN JOSE ISRAEL LEIVA LOPEZ,Games,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/neuf/id6842894577?uo=4,fun.playneuf.app,"Make room for a little puzzle break. Neuf is a paper-inspired puzzle desk with Sudoku, crosswords, and word searches in English and Spanish.
+
+• Play the daily trio or pick up a solo puzzle whenever you have a few minutes.
+• Learn new Sudoku rules with examples and explore variants at your own pace.
+• Race a friend on the same puzzle, then play a rematch.
+• Make your desk your own with illustrated stationery themes.
+
+You can play solo without an account. Create a free account to host a race and use account features."
+6842837405,Patika: Rota ve Aktivite,KAMIL SAIM,Health & Fitness,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/patika-rota-ve-aktivite/id6842837405?uo=4,com.kamilsaim.patika,"Patika; yürüyüşten dağ bisikletine, koşudan kanoya kadar doğadaki her adımını kaydeden, rotanı çizen ve güvenle dönmene yardım eden bir GPS aktivite uygulamasıdır. Hesap açmadan kullanabilirsin; GPS kaydı internet olmadan da sürer. Ücretsiz ve reklamsızdır.
+
+9 SPOR TÜRÜ, ARKA PLANDA GPS
+• Yürüyüş, koşu, bisiklet, dağ bisikleti, doğa yürüyüşü, kayak, kano, rafting ve gezi
+• Ekran kapalıyken, telefon cebindeyken de kayıt sürer
+• Mesafe, süre, hız, tempo, rakım, tırmanış ve tahmini kalori
+• Durduğunda otomatik duraklama
+• Her kilometrede Türkçe sesli özet
+
+ROTA OLUŞTUR, İÇE AKTAR, TAKİP ET
+• Harita üzerinde kendi rotanı çiz, yükselti profilini gör
+• GPX, KML ve KMZ dosyalarını içeri al, kayıtlarını GPX olarak paylaş
+• Rotadan çıkınca titreşim ve bildirimle uyarı al
+• Topoğrafya, uydu ve sokak harita katmanları
+
+ARAZİ İŞARETLERİ
+• Kamp yeri, su, manzara, tehlike ve notlarını haritaya işaretle
+• İstersen fotoğraf ekle; işaretler cihazında kalır
+
+SOS VE GÜVENLİK
+• Acil durum kişilerini ekle
+• Konumun, rakımın ve pil durumunla hazır yardım mesajı aç; göndermek için tek dokunuş
+• 112'yi uygulamadan ara
+• Dönüş saati kur, geç kalırsan hatırlatalım
+
+ARKADAŞLAR VE CANLI KONUM
+• Kayıt sırasında konumunu güvendiklerinle canlı paylaş
+• Uygulaması olmayanlar özel bağlantıyla web'den izleyebilir
+• Kayıt bitince canlı iz sunucudan silinir
+
+PATİKA STUDIO
+• Aktiviteni harita, uydu görüntüsü, hazır doğa kapakları ya da kendi fotoğrafınla paylaşım kartına dönüştür
+
+İSTATİSTİK VE ROZETLER
+• Haftalık, aylık ve yıllık grafikler, önceki dönemle karşılaştırma
+• Aylık hedef, kişisel rekorlar ve başarı rozetleri
+
+KEŞFET
+• Erciyes, Aladağlar, Yedigöller gibi Türkiye'nin doğa rotaları
+• Topluluğun paylaştığı rotalar, puanlar ve yorumlar
+
+GİZLİLİK
+• Bulut yedekleme, arkadaşlar ve canlı paylaşım isteğe bağlıdır (Apple veya Google ile giriş)
+• Topluluğa açtığın rotaların başlangıç ve bitişinden yaklaşık 200 m kırpılır, ev adresin görünmez
+• Reklam yok, takip yok; hesabını uygulama içinden silebilirsin
+
+Not: Arka planda sürekli GPS kullanımı pil ömrünü belirgin şekilde azaltabilir. SOS özelliği telefon şebekesi gerektirir ve acil yardım hizmetlerinin yerini tutmaz."
+6842987726,Plimbolo,Volker Schaefer,Games,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/plimbolo/id6842987726?uo=4,at.privategames.killerballs,"Willkommen bei Plimbolo! Ein flauschiges kleines Wesen, ein Seifenblasenstab und ein Garten voller hüpfender Blasen warten auf dich.
+
+ZIEHEN, BLUBBERN, FREUEN
+Ziehe deinen Finger im Spielfeld nach links und rechts: Plimbolo läuft mit und lässt automatisch Seifenblasen steigen. Die bisherigen Richtungstasten und der rosa Blubberknopf bleiben als Alternative erhalten. Große Blasen teilen sich, die kleinsten zerplatzen.
+
+MITMACHEN STATT LESEN
+Eine bewegte Hand, deutliche Symbole und eine freundliche deutsche Sprecherstimme begleiten die spielbare Einführung. Dabei verlierst du keine Herzen. Über „So geht’s“ kannst du jederzeit noch einmal üben. Auch Begrüßung und wichtige Spielereignisse haben gesprochene Hinweise. Einige Informationen, darunter Testende und Freischaltung, werden als Text angezeigt.
+
+ZWÖLF LEVELS, ZWEI SPIELMODI
+• Entdecken: sanfteres Tempo und nach jedem Level ein Herz zurück – bis zu drei Herzen.
+• Meisterrunde: schnelleres Tempo und drei Herzen für alle zwölf Levels. Auch für große Blasenfreunde eine Herausforderung!
+Nach jedem geschafften Level freut sich Plimbolo in voller Größe. Meistere alle zwölf Levels und feiere mit Feuerwerk, Fanfare und einem Pokal.
+
+SOFORT KOSTENLOS AUSPROBIEREN
+Tutorial und erstes Level sind sofort ohne Kauf spielbar und bleiben dauerhaft kostenlos. Im geschützten Bereich „Freischaltung & Infos“ kannst du den vollständigen Spielumfang sieben Tage kostenlos testen. Die Testwoche beginnt erst nach deiner Bestätigung des kostenlosen Tests bei Apple.
+Nach der Testzeit kannst du alle Levels und beide Modi freiwillig einmalig für 0,99 € dauerhaft freischalten. Kein Abo und keine automatische Abbuchung. Maßgeblich ist der vor dem Kauf im App Store angezeigte Preis. Teststart, Kauf, Wiederherstellung und externe Links liegen hinter einer Schutzfrage.
+
+FÜR KLEINE UND GROSSE BLASENFREUNDE
+• Keine Werbung, kein Chat und kein eigenes Spielkonto.
+• Das eigentliche Spiel und die eingebauten Sprachaufnahmen funktionieren offline. Für Teststart, Kauf und Wiederherstellung werden Internet und ein Apple-Account benötigt.
+• Musik, Effekte und gesprochene Hinweise lassen sich einstellen beziehungsweise ausschalten.
+• Erreichte Pokale bleiben auf deinem Gerät gespeichert.
+• Eine laufende Runde wird nach dem vollständigen Beenden der App nicht gespeichert.
+
+Viel Freude beim Blubbern!"
+6842992073,Pommilu: Cozy Virtual Pet,Vietstar Technology Company Limited,Lifestyle,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/pommilu-cozy-virtual-pet/id6842992073?uo=4,com.vietstar.pommilu,"Meet Pommilu, your adorable virtual pet and daily self-care companion.
+
+Take care of your little friend while taking care of yourself. From feeding and playing with your pet to building healthy habits and recording your feelings, Pommilu brings a little warmth and joy to your everyday life.
+
+• Adopt & Care for Your Virtual Pet
+Find your favorite pet and create special moments together. Feed, bathe, play, cuddle, and help your little companion drift off to sleep.
+
+• Build Healthy Daily Habits
+Make self-care part of your everyday routine. Track your water intake, stay focused with a timer, practice breathing exercises, stretch, take eye breaks, and track your daily steps.
+
+• Express Yourself with Mood Journal
+Take a moment to reflect on your day. Record your thoughts and feelings, and receive comforting little messages from your virtual companion.
+
+• Create Your Own Cozy World
+Discover adorable pets, dress them in cute outfits, and personalize their living spaces with different room styles.
+
+• Bring Your Pet Everywhere
+Keep your little companion close with Home Screen and Lock Screen widgets, or enjoy its adorable presence on Dynamic Island through Live Activities on compatible devices.
+
+• Enjoy Daily Rewards
+Complete quests, check in daily, and build self-care habits to earn coins and discover more ways to personalize your pet's world.
+
+• Discover Pommilu Premium
+Unlock premium pets, cozy rooms, exclusive outfits, and enjoy your experience without banner or interstitial ads.
+
+No account required. Start your cozy journey and make every day a little brighter with Pommilu.
+
+Note: Pommilu is designed for general wellness and personal enjoyment, not for medical diagnosis or treatment.
+
+Terms of use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+6842781350,Robot Perception: Maploc,"EqualInformation, LLC",Education,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/robot-perception-maploc/id6842781350?uo=4,com.equalinformation.course-ai-grad-robot-perception.app,"Robot Perception: Maploc is an adaptive graduate course in how robots and self-driving vehicles see, localize and map their world.
+
+Two ways to study the same course, with one shared record of what you know:
+- Classical: 29 topics in 7 units, in syllabus order. Typeset lessons, key equations, worked examples, adaptive quizzes you size yourself (5, 10, 20 or all), and a full explanation after every answer, including why each wrong option is wrong.
+- Real-World: 31 jobs written the way a robotics team would hand them over, each with a brief, a deliverable and a build checklist. The queue puts the jobs where you are weakest first, on purpose, so each job strengthens you.
+
+Five interactive 3D labs, each with its model and sources: pinhole camera and lens distortion, scan matching (ICP), EKF-SLAM uncertainty ellipsoids with a live consistency chart, pose-graph loop closure, and a log-odds occupancy grid painted by a GPU shader.
+
+What you cover: camera geometry and calibration, features and multi-view geometry, PnP and RANSAC, Bayesian estimation and Kalman filtering, nonlinear least squares, point-cloud registration, factor graphs, visual-inertial fusion, occupancy mapping, uncertainty, EKF-SLAM, 3-D detection from lidar, bird's-eye-view perception and sensor fusion.
+
+Built to teach: a mastery estimate per topic, spaced review of what you missed, the next topic suggested with a reason, a course map with prerequisites and university course mappings, and every source opens inside the app. Text size runs from 50% to 300%, in portrait and landscape.
+
+Free: topics 1 to 15, the jobs that use them, and two labs. The free part is supported by short study-break ads after a finished quiz round, also for subscribers; the paid part carries none. Maploc Plus Classical Monthly (3.99 USD) unlocks topics 16 to 29 and three advanced labs; Maploc Plus Real-World Monthly (4.99 USD) unlocks the jobs behind them. Without a plan you can open the paid part for one calendar month by choosing to watch 8 rewarded videos. Each plan renews monthly and you can cancel any time in your store account settings.
+
+Educational use only. Not a safety case, certification or professional engineering advice.
+
+Privacy Policy: https://equalinformation.com/privacy-course-ai-grad-robot-perception.html
+Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+6842943943,Romantica: Date Night Planner,nathan king,Lifestyle,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/romantica-date-night-planner/id6842943943?uo=4,com.getromantica.app,"Every little thing they love, remembered. Every evening, handled.
+
+Your partner mentions a show, a restaurant, a class they've always wanted to try. By Friday it's gone, and you're both asking, ""What do you want to do tonight?""
+
+Romantica is a private app for two. Save the small things as you hear them, and turn them into evenings you'll both look forward to.
+
+CATCH THE SPARK
+• Snap a photo, record a voice memo, paste a link or type half a sentence
+• Share from Safari, Photos, Maps and other apps
+• Forward emails to your own private Romantica address
+• With AI on, Romantica fills in the details, such as price, neighborhood and whether to book ahead. You approve everything before it joins your list
+
+DECIDE TONIGHT, TOGETHER
+• Send your partner a short menu of ideas you've saved, plus their reliable favorites
+• They answer in their own words, and the concierge helps narrow it down
+• You both see the plan once it's set
+
+PLAN THE BIG NIGHTS
+• Build anniversaries, birthdays and weekends away stop by stop
+• Get two draft versions of an evening, then make it yours
+• Keep a plan secret, tease a part of it, or schedule little hints for the days before
+• Track what needs booking, and by when
+
+REMEMBER THE DETAILS
+• Keep notes on sizes, favorites, dislikes and important dates
+• Save gift ideas only you can see
+• What they love moves up the list. What they don't stays off it
+
+PRIVATE BY DESIGN
+• You choose who sees each idea: both of you, only you, or only once you've both opted in
+• No ads and no trackers
+• Romantica asks before sending anything you save to an AI service, and works without it
+• Delete your account in the app at any time
+
+ON IPHONE AND IPAD
+• A ""This weekend"" widget for your Home Screen
+• Notifications when tonight's options or a reply arrive
+• A roomier layout for iPad
+
+You can start on your own and invite your partner when you're ready. Romantica is for adults 18 and over.
+
+AI suggestions can be wrong. Check times, prices and availability before you go.
+
+Questions? support@getromantica.com"
+6842829984,Shooting Car Puzzle,"Hainan Yueqi Network Technology Co., Ltd.",Games,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/shooting-car-puzzle/id6842829984?uo=4,com.yuegame.shoot,"Promotional Text (Optional, max 170 chars)
+Study the arrows, plan your departure order, and launch balls to break apart 3D voxel creations. Clear traffic puzzles piece by piece and grow your model collection!
+
+Description
+Step into a colorful world of cars, cubes, and clever puzzles!
+
+Study the arrows, plan your moves, and send cars onto the road to launch balls at towering voxel creations. Clear blocks piece by piece as you untangle the crowded parking area and progress through each level.
+
+KEY FEATURES
+
+Plan Your Next Move: Each car points in a different direction. Look for a clear path and choose your departure order carefully to free the parking lot.
+Break Apart 3D Blocks: Watch balls hit their targets and colorful cubes tumble away as voxel creations break down one block at a time.
+Discover Playful Designs: From bananas, pears, and pineapples to adorable animals, take on varied challenges and unlock voxel models for your collection.
+Helpful Boosters: Stuck on a tricky level? Use handy boosters to adjust the situation and find your next move.
+
+Look ahead, clear the road, and see how many puzzles you can solve and how many creations you can collect!"
+6842652263,Snooze & Juice,SONNE GOL LLC,Travel,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/snooze-juice/id6842652263?uo=4,com.snoozeandjuice.app,"Snooze & Juice finds hotels where your electric car can charge overnight, and parks and playgrounds where the family can play during a charging stop, across the United States.
+
+Plan along a route
+Enter where you start and where you are going. The app works out the drive and shows the hotels or parks with a charger on site or a short walk away, in order of miles along the route. Pick the stretch of the drive where you want to stop tonight.
+
+Search near a place
+Type a town, address or landmark, or tap Use my location, to see what is close by.
+
+Overnight charging, made clearer
+One tap shows hotels with their own overnight charger. Where the charger's power is listed, the app estimates how many miles a night's charge can add. It warns you when a hotel lists only one plug, and you can filter for two or more.
+
+If the plug is taken
+For any hotel, see the nearest other chargers that fit your car, the nearest fast charger for a morning top-up, and the charging network's help line.
+
+See the charger before you go
+Each result shows how fast the charger is, which plugs it has (J1772, CCS, NACS, CHAdeMO), whether it is for hotel guests only, and how far the walk is. Filter by your car, plug type, charging speed and walking distance.
+
+Parks mode
+Switch to Parks to find parks and playgrounds next to chargers, so a charging stop is time well spent.
+
+Everything on one map
+An interactive map shows every result and its chargers. Tap a pin for details, directions in Google Maps, the hotel's own website, or a link you can share.
+
+Ratings from other drivers
+Rate how charging went with stars and ready-made tags. There are no written comments, ratings are shown only as totals, and you can change or remove yours at any time.
+
+Free
+No account, no sign-in, no ads and no in-app purchases. Your settings stay on your phone.
+
+Please confirm before you rely on a charger
+Charger details come from the U.S. Department of Energy's Alternative Fuels Data Center; hotels, parks and map data from OpenStreetMap contributors. This information can be wrong or out of date: chargers break, change, or are for hotel guests only, and walking distances are straight lines. Confirm with the hotel or your car's charging app before you count on a charger.
+
+Snooze & Juice is made by Sonne Gol LLC. It is not affiliated with any hotel, charging network or carmaker."
+6842905358,Soccer Glory: Flick Football,Aman Tiwari,Games,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/soccer-glory-flick-football/id6842905358?uo=4,com.madishangames.soccerglory,"One flick can win the match. It can also leave your goal wide open. In Soccer Glory, you control five player discs in turn-based soccer matches against computer opponents. Play core matches offline, with no sign-in required.
+
+Make every turn count
+Pull back on a disc to aim, then release to shoot. Bank the ball around a defender, take a direct shot or use your turn to close a gap in front of goal.
+
+Choose your match
+• Rival Duel. Jump into a quick game against a computer opponent.
+• Career League. Put your formation to the test across league matches.
+• Glory Cup. Play for the trophy with the squad you’ve built.
+• Training Ground. Practice tricky angles and rebounds at your own pace.
+
+Build your starting five
+Collect player cards, recruit fictional footballers and upgrade your squad. Choose a formation that gives you room to attack while keeping a defender back. Scout Crates contain random player cards and use in-game currency you can earn by playing. Check the odds on the Scout screen.
+
+Soccer Glory is an independent game by Madishan Games. All players are fictional. The game is unaffiliated with real players, clubs, leagues or football governing bodies."
+6842855439,Sol Egress,Jonathan Lochhead,Games,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/sol-egress/id6842855439?uo=4,app.solegress.game,"You are a black hole, born in the first instant of the universe and smaller than an atom.
+
+You never stop drifting. Touch where you want to go and you curve toward it. Circle glowing matter and it spirals into you. That's how you start. The rest you learn on the way.
+
+Six epochs, from the first instant to the far future
+I · Primordial Plasma. Feed on knots of energy before expanding space carries them away.
+II · First Light. The first stars burn blue-white. Tear them apart, and get clear when they burst.
+III · The Hungry Dark. You are not alone. Bigger black holes hunt you; smaller ones run.
+IV · Galactic Core. Everything orbits a giant. The richest matter lies closest to it.
+V · The Cosmic Web. You are the heart of a galaxy now, and galaxies are your food.
+VI · The Long Dark. The last stars are going out. What is left is all there is.
+
+49 stages, each built on one idea
+Hide in a star's shadow while the giant flares. Let a dead star's gravity sling you after faster prey. Feed in the dark while something hunts your light. No stage is the last one made harder.
+
+Calm, and hard to finish
+No high scores, no lives. Every loss is one you can see coming, and a retry is instant. Each phase is a checkpoint, so a sitting can be five minutes or thirty.
+
+One thumb
+Point to steer. One button, Pulse, flings you forward. It costs a tenth of your mass and takes five seconds to gather again. Later you learn to stop beside a star, to flare, and to sling. Prefer a game controller? The stick steers and A pulses.
+
+Made of code and sound
+Every star, every black hole and every sound effect is generated as you play; there isn't a single image file in the game. The music is written in scenes: it drifts while you drift, and when something bigger comes for you, you hear it first. Best with headphones.
+
+The first two epochs are free. One purchase opens the other four for good, and your family shares it. No ads, no account, and the game collects nothing about you. Tell us what's too hard, too easy or broken: solegress.com/feedback.html"
+6842790327,SponsorStep,D&B Evergreen Adventures LLC,Productivity,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/sponsorstep/id6842790327?uo=4,app.sponsorstep.mobile,"SponsorStep is not a law firm and not legal advice; it is not a substitute for the advice of an attorney. It is not affiliated with USCIS, the Department of State or the U.S. government, and it is not a government app. It works from the facts you enter and shows each rule and its government source, such as USCIS's family pages (https://www.uscis.gov/family), Form I-130 (https://www.uscis.gov/i-130), Form I-864 (https://www.uscis.gov/i-864), the Department of State's Visa Bulletin (https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html) and 8 CFR 204.2 (https://www.ecfr.gov/current/title-8/section-204.2). It never picks a route for you and never fills in or files forms. Wherever a case reaches a question the rules can't settle, it points you to an immigration attorney through USCIS's Find Legal Services page.
+
+SponsorStep is a private planner for U.S. citizens and green card holders who want to bring family to the United States: a spouse, a fiancé(e), children, parents, brothers and sisters. It keeps a record for each relative on your phone and follows each one.
+
+FAMILY CATEGORY, BY THE RULES
+• From your status and each relative's facts, see the family category the rules give (such as an immediate relative, F1 to F4 or K-1), or why none fits today and what could change that, with the rule and its source.
+• See who could come along on a relative's petition, and the country their place in line is counted under.
+
+THE WAIT
+• An estimate of the wait from how the Visa Bulletin has moved, with the early, likely and late months. An estimate, not a promise: bulletins can move backward.
+• This month's two charts and where a priority date stands.
+
+JOURNEY
+• The routes the rules leave open, a visa abroad, a green card application inside the U.S. or a fiancé(e) visa, each as steps with who does what and the forms. You pick the route; SponsorStep never picks it for you.
+• Typical times from USCIS's published processing times.
+
+MONEY AND THE I-864
+• The I-864 income line for your household size, your entries against it, and the ways the form allows to close a gap.
+• An estimate of the government fees for the route you pick.
+
+DOCUMENTS
+• Checklists for each relative and step, the current edition of each USCIS form, and a reminder before a document expires.
+
+AGE-OUT RADAR AND LIFE EVENTS
+• The day each child turns 21, a CSPA age worked out from the dates you enter, and what turning 21 would change.
+• What becoming a citizen, a marriage, a divorce or moving abroad would change for each relative.
+
+RULE UPDATES
+• Dated rule cards with their status (proposed, final, in effect, blocked by a court), history and government sources, checked by a person before they reach the app. Filter to the ones that touch your family.
+
+REMINDERS
+• Alerts made on your phone when a date moves or a rule or form changes, and reminders before key dates. Neither names a person, country or category; reminders show dates only with Show details on.
+
+PRIVATE BY DESIGN
+• No account and no cloud backup. Your family's records stay on your phone, encrypted, with an optional app lock.
+• Your answers about a relative's status or history are never saved.
+• Move to a new phone with a file locked by your passphrase.
+• Usage analytics never include names, dates, countries, categories or incomes, and turn off in Settings.
+• The free version shows one non-personalized banner, on the Family screen only.
+
+SPONSORSTEP PREMIUM
+• One purchase, not a subscription, for every relative on your phone, shared through Family Sharing on iPhone: the evidence vault (photos and scans, encrypted on your phone), exports (the packet index, evidence timeline and I-864 worksheet as PDF, the family list as CSV), the ""what if"" planner, six more color themes and no ads.
+• Every category, wait estimate, Journey, I-864 check, checklist, age-out date, reminder and rule update stays free.
+
+Terms of Service: https://sponsorstep.app/terms · Privacy Policy: https://sponsorstep.app/privacy"
+6842603965,Stayline: Schengen 90/180 Days,Abdussamed TEMIZ,Travel,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/stayline-schengen-90-180-days/id6842603965?uo=4,com.stforge.stayline,"Stayline is a Schengen calculator for the 90/180 rule. It shows your Schengen days left today, your latest exit date, and when used days come back. You enter your stays by hand, and everything stays on your phone.
+
+Stayline is an independent app by ST Forge. It is not affiliated with, endorsed by or representing the EU, any Schengen state, Türkiye, the UK, the US or any other government entity.
+
+FREE
+• Schengen days left today, counted over the last 180 days
+• Your latest exit date and the dates your days come back
+• Your trips on a world map
+• Visa sticker limits: the validity, duration of stay and number of entries of a C visa
+• Residence permits and D visas: days they cover are not counted
+• The Türkiye 90/180 rule for foreign visitors
+• Reminders before you reach the limit
+• Unlimited stays, backup export and import
+• English, Turkish, Spanish and Brazilian Portuguese
+
+STAYLINE PRO (optional)
+• Planner: pick a future entry date and see the latest exit date it allows, with a check against your visa sticker
+• Tax-day counts: 183-day rules by country (calendar or tax year), the UK tax year from 6 April, and the US Substantial Presence Test
+• PDF stay report: stays, 90/180 summary, visas and permits, to print or share at a border check
+
+Pro is a weekly or yearly subscription (the yearly plan starts with a free trial) or a one-time lifetime purchase. The free Schengen calculator keeps working without Pro.
+
+PRIVATE BY DESIGN
+• No account, no sign-in, no ads
+• No location permission: you enter your stays from your passport stamps
+• No analytics, no tracking
+• No server: your data never leaves the phone unless you export it
+• Works offline
+
+HOW IT COUNTS
+For any day, Stayline looks at that day and the 179 days before it: the 90/180 rule. Entry and exit days count as full days. Schengen membership is dated, so older trips are counted under the rules of their time. The rule engine is tested against the worked examples in the EU's short-stay calculator manual.
+
+IMPORTANT
+Stayline is an independent app by ST Forge. It is not affiliated with, endorsed by or representing the EU, any Schengen state, Türkiye, the UK, the US or any other government entity. Stayline is for information only and is not legal, immigration or tax advice. Results depend on the dates you enter. Border officers make the final decision, and EES keeps its own record of your crossings. Tax residency depends on more than a day count. Check the official sources below before you travel.
+
+OFFICIAL SOURCES
+• Schengen 90/180 and how it is counted: https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en
+• Schengen visas and longer stays: https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas_en
+• Schengen area members: https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en
+• Entry/Exit System (EES): https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en
+• Türkiye 90/180, Law No. 6458 art. 11: https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6458&MevzuatTur=1&MevzuatTertip=5
+• Tax residence in EU countries: https://europa.eu/youreurope/citizens/work/taxes/income-taxes-abroad/index_en.htm
+• UK tax year and Statutory Residence Test: https://www.gov.uk/tax-foreign-income/residence
+• US Substantial Presence Test: https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test
+
+Subscriptions: payment is charged to your Apple Account when you confirm the purchase. Weekly and yearly plans renew automatically unless cancelled at least 24 hours before the end of the current period; manage or cancel them in your App Store account settings. The free trial turns into a paid yearly subscription unless you cancel before it ends.
+
+Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://stforge.dev/stayline/privacy/"
+6842778797,The Alpha,"Nova Supports, LLC",Games,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/the-alpha/id6842778797?uo=4,com.kylan.thealpha,"I'm the Alpha. I'd never help my wife around the house. It's my house too. I just do the dishes.
+
+The Alpha is a cozy idle game about the most powerful move there is: being good to people. He has a suit, a tie, rectangular glasses and total confidence. He's taking on one student. It's you. Congratulations.
+
+BECOME THE ALPHA
+Hold one button and watch people come running. That's your Pack. Give them a home, and their good vibes ride out into the world by bicycle, bus, train and, one day, THE MINIVAN. The world sends back Aura. Aura builds a bigger town.
+
+GO TO THERAPY
+Real alphas book a therapist. Work through 60 sessions, from Showed Up to Breakthrough. Every one makes the whole Pack better.
+
+FLEX YOUR HOBBIES
+Juggling. Puzzle cubes. Close-up magic. Knitting. Tabletop campaigns. Ten hobbies, each with its own skill tree. He'd like you to know his best cube time is forty-nine seconds.
+
+COLLECT EVERYDAY ALPHAS
+The Cart Returner. The Turn Signaler. Remembers Your Birthday. Find the cards, slide them into the Binder and send them off for grading.
+
+TAKE IT TO THE STARS
+Start in one small village. Reach towns, cities, continents, the Moon and beyond. There are 15 places to win over, each with its own look.
+
+ASCEND
+When your Pack is ready, let them go. They graduate, get on the bus and start Packs of their own. You keep the Legacy and begin again, stronger. He isn't crying. He brought a handkerchief. Ironed.
+
+REST IS ALPHA
+Put the phone down. Your Pack keeps earning while you're away.
+
+NO ADS, EVER
+Free to play, with optional purchases if you'd like to go faster.
+
+ALPHA ACADEMY (OPTIONAL SUBSCRIPTION)
+Members get 12 hours of away earnings at the full rate, 60% more XP, one-tap Grow the Pack, double Therapy Journal rewards, a new Vault card every month, and the gold tie and Academy crest.
+
+Alpha Academy is $2.99 a month or $24.99 a year in the US. Prices in other countries may differ. Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically until cancelled. To avoid the next charge, cancel at least 24 hours before the current period ends. You can manage or cancel it any time in your Apple Account settings.
+
+Music by Dylann Taylor (https://www.dylanntaylor.com)
+
+Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://thealphamale.co/privacy"
+6843016783,The Little Bookshop Mysteries,Adanma Dukes,Games,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/the-little-bookshop-mysteries/id6843016783?uo=4,com.lastchapter.littlebookshop,"Every book holds a story. But some stories hold secrets.
+
+Hidden away on a quiet little street stands The Last Chapter, a bookshop that has been forgotten for years. Its shelves are dusty, its rooms are locked, and its greatest stories remain undiscovered. Biscuit the shop cat has been waiting for you.
+
+COZY BOOK PUZZLES
+Read each customer's clue and find the books that belong. Pick, order, odd-one-out, two-shelf and grand sorting puzzles, with 60 hand-made story shelves across three chapters, plus 500 extra shelves in the Reading Nook.
+
+A GENTLE MYSTERY
+Follow Auntie Mae's letters and clues through the Mystery Journal, and watch illustrated story scenes as each chapter unfolds.
+
+RESTORE THE SHOP
+Spend the stars you earn to sweep, polish and light up the Front Shop, the Storeroom and the Reading Garden. Decorate with plants, lamps and furniture, and dress Biscuit in scarves, hats and bows.
+
+COLLECT RARE EDITIONS
+Find 16 rare and common editions across four sets, each with its own history, and fill Biscuit's Scrapbook with picture puzzles.
+
+PLAY YOUR WAY
+- No ads and no purchases
+- No timers and no lives
+- Wrong guesses never cost anything, and free help recharges on its own
+- A daily shelf, seasonal events and a reading streak that never resets
+- Larger text, higher contrast, reduced motion and an easier ""pictures on books"" mode
+- Plays offline. No account needed"
+6842881808,Timity – Here and Now,Ultraluminary Labs s.r.o.,Social Networking,4.49,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/timity-here-and-now/id6842881808?uo=4,app.timity,"Take a break from the world of social feeds, podcasts and AI. Meet new people, go for a good coffee, dinner or a beer, get talking — and live the bit of life that doesn't happen on a screen. Better than a dating app. Here and now!
+
+Timity shows you who around you has time and feels like doing something right now — a coffee, a beer, a chat, help with studying, practicing a language. You write a few words about what you're up for. People nearby can reach out. And you recognize each other by a short sign you choose: blue jacket, book in hand.
+
+HOW IT WORKS
+1. Share — say what you feel like doing and how people will recognize you.
+2. Reach out — see who nearby has time too. Just tap.
+3. Experience it — find each other in the real world. It's worth it.
+
+PRIVACY FIRST
+• No registration, no account, nothing stored permanently.
+• Only people around you can see you, and only while you're sharing.
+• You're in control. On when you want. Off anytime.
+
+You don't need a plan. You just need to feel like it.
+Timity — here and now!
+
+Terms of use: timity.app/terms"
+6842787280,VisaSnap: Saudi Visa Photo,Splourish Inc.,Photo & Video,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/visasnap-saudi-visa-photo/id6842787280?uo=4,com.splourish.visasnapsaudi,"Prepare a Saudi tourist eVisa photo on your iPhone. See how much of the square your head fills, then check the exact file size before saving.
+
+Download for the first time during the six-month launch offer to get unlimited free saves for life. If you first download later, you can still take a photo, adjust it and preview the result for free. A one-time in-app purchase unlocks unlimited saves. No subscription.
+
+1. Take a recent photo against a plain white background or choose one from Photos or Files.
+2. Mark the crown of your head and the bottom of your chin. Center your face using the vertical guide.
+3. Aim for 70–80% head height. Adjust the crop and the space above your head while watching the percentage change.
+4. Preview the 200 × 200 pixel JPEG, check the byte count and save it to Files. The app checks the 5–100 KB target before export.
+
+Your photo is processed on your iPhone. No app account, ads or photo uploads to Splourish.
+
+Your marks determine the head measurement. The light check samples the two upper corners only. Check the entire background, shadows, expression, framing and photo age yourself.
+
+VisaSnap is an independent tool for the Visit Saudi tourist eVisa. It does not submit applications, represent a government or guarantee acceptance. Check the current photo instructions at https://visa.visitsaudi.com/Home/PhotoSpecifications before applying."
+6842465326,War Card Game & 101,Airat Khabibullin,Games,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/war-card-game-101/id6842465326?uo=4,com.duelio.pyanytsa101,"Play War and 101 in one app. Play against the computer, take turns on the same device, connect two nearby devices via Bluetooth and Wi-Fi, or invite a friend to a private online room.
+
+In War, both players reveal a card at the same time. The higher card takes both cards. The aim is to collect the whole deck.
+
+In 101, match a card by suit or rank to get rid of your cards. Special cards change the course of the round. The first player to empty their hand wins.
+
+Choose a deck and appearance, learn the rules, get hints and see your statistics. Games against the computer, on the same device and in nearby mode work without internet.
+
+Play your first three games against the computer or with a friend on one device as a guest. After that, sign in or create an account. Hosting a room requires an account. Guests can join with a friend's code.
+
+The game interface is in Russian."
+6842483038,Will It Close?,Hikmet Alkan,Games,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/will-it-close/id6842483038?uo=4,com.hyphainteractive.willitclose,"The camera fits perfectly next to the socks. Then the lid comes down and the lens bumps into a sneaker. What would you move?
+
+Pack both halves of a 3D suitcase in Will It Close? Try the lid whenever you like. Watch where the objects touch, swap the camera and socks, turn a boot or slide the headphones until the lens nestles inside. Get it right and the two latches click into place.
+
+• Solve 100 puzzles across 20 stops, from a weekend getaway to a trip through the stars.
+• Drag, turn, fold and slide objects with your finger. Combine moves as the puzzles get trickier.
+• Ask Pip for a hint when you need one.
+• Collect travel stickers, arrange them on your suitcase and revisit a puzzle to earn its gold star.
+• Explore 40 suitcase designs, including cases earned by playing, optional video rewards and separate cosmetic purchases.
+
+Play in English or Turkish without an account. The game includes ads and optional one-time purchases. No Ads removes ads between levels and includes the First Class case. Rewarded videos stay optional. An internet connection is required for ads and store features."
+6842371265,Workout Editor: Fix & Add Data,Bramhand Consultancy Services Inc.,Health & Fitness,1.99,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/workout-editor-fix-add-data/id6842371265?uo=4,com.bramhand.WorkoutEditor,"Workout Editor: Fix & Add Data fills the gap left by indoor workouts recorded without a speed sensor, footpod, or GPS signal. Treadmill runs, indoor cycling sessions, and gym walks often show no distance, speed, or pace in Apple Health — this app lets you add it.
+
+HOW IT WORKS
+1. Open the app — it lists your workouts from the last 7 days via Apple Health.
+2. Tap any workout that is missing distance data.
+3. Enter the distance you covered (miles or km — your choice).
+4. The app calculates average speed and pace from the workout's recorded duration.
+5. Tap Save — a new enhanced workout entry is written to Apple Health with the distance, speed, and pace included.
+6. The original workout entry remains in Apple Health unchanged. If you want only the enhanced entry, delete the original manually from the Health app.
+
+Your original workout is never automatically touched or deleted. The enhanced copy sits alongside it in Apple Health and is visible in the Activity and Fitness apps.
+
+WHAT GETS FIXED
+• Distance — the number you enter
+• Average speed — computed from distance ÷ duration
+• Pace — computed from duration ÷ distance
+• Active and total calories — copied exactly from the original workout
+• Heart rate data — preserved from the original session
+
+PRIVACY FIRST
+Workout Editor reads and writes exclusively to Apple Health on your device. No data leaves your phone. No account required. No analytics. No network calls. Everything stays local.
+
+SUPPORTED WORKOUT TYPES
+Treadmill running, indoor walking, indoor cycling, elliptical, rowing, stair climbing, and any other indoor workout type recorded in Apple Health.
+
+Support: https://app.bramhand.com/support/workouteditor
+Privacy Policy: https://app.bramhand.com/privacy/workouteditor
+Terms of Use: https://app.bramhand.com/terms/workouteditor"
+6842768843,Wound Up: Robot Escape,Saigid Rabadanov,Games,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/wound-up-robot-escape/id6842768843?uo=4,design.cleo.woundup.ios,"King Tangle has turned the toy store against you.
+Wind up your robot and dash through the crowd.
+Fight through 24 nights to reach the exit.
+
+Wound Up is a top-down action roguelite for iPhone. Drag to move while your weapons fire on their own. Lift your thumb to wind up, then drag again to dash out of trouble. Pick a card when you level up during a night. Send Paper Planes after toys, knock them back with the Toy Trumpet, or power up a weapon you already have.
+
+There are four nights in each department. Start in Toy Cars, then fight through Robots, Dolls, Soft Toys, and Building Sets before facing the green toy soldiers. Every department has its own bosses. Take on the Express and the Porcelain Queen on the way to King Tangle. Short cartoons tell the story as you make your way through the store.
+
+Pick your first permanent skill as you enter the second department. Fill five skill slots or improve the skills you've already picked as you open new departments. Between nights, fit parts, spend coins on workshop upgrades, and switch between unlocked robots. Check the map, open toy boxes, earn medals, finish quests, and claim the daily gift.
+
+Leave the game mid-fight and continue from your last save. Plays in ten languages.
+
+Free to play with optional in-app purchases, ads you can watch for rewards, and ad breaks after some wins. No Ads removes the breaks and lets you claim ad rewards without watching a video.
+
+Questions about the game? Email woundup.robotescape@gmail.com."
+6842735268,Wuai: Web Video Dual Subtitles,WaldenDev LLC,Photo & Video,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/wuai-web-video-dual-subtitles/id6842735268?uo=4,ai.snagway.mobile,"Dual subtitles for any video you watch. On-device. No account.
+
+Wuai puts captions in your language on the videos you watch, with the line as it is spoken right under them, as the video plays. Open a website in Wuai, or a video file of your own, and press CC.
+
+• Translate into your language with one tap. The first time, Wuai asks once to download what it needs, then it works offline.
+• Captions from a video's own subtitles, or made from its speech when it has none, in 100 spoken languages.
+• Translation into up to 91 languages.
+• The line as spoken and its translation together, to follow a film or learn a language.
+• Wait for captions: on a slower phone the video waits a moment, so no line is missed.
+• Clip a moment with its captions drawn in, and share it to the app your audience is on.
+• Export captions as .srt or .vtt.
+• Made on your phone: no account, no ads, no tracking. Your videos are not sent to Wuai.
+
+Free: captions in the language spoken, with no limit.
+Wuai Pro is an optional subscription, yearly (7 days free for new subscribers) or monthly, cancel anytime: translation into your language, the most accurate speech model, and clips without the Wuai watermark.
+
+Wuai does not caption protected (DRM) videos, calls or sound from other apps.
+Only save and share videos you made or have the right to use.
+
+Terms of Use: https://wuai.app/terms
+Privacy Policy: https://wuai.app/privacy"
+6842519018,Zymlog - 筋トレ記録とシェア,"FREERS, K.K.",Health & Fitness,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/zymlog-%E7%AD%8B%E3%83%88%E3%83%AC%E8%A8%98%E9%8C%B2%E3%81%A8%E3%82%B7%E3%82%A7%E3%82%A2/id6842519018?uo=4,com.freers.kintorepro,"Zymlog（ジムログ）は、筋トレの記録をすばやく残して、その日の成果を写真といっしょにシェアできるアプリです。
+
+■ 記録がはやい
+・前回の重さと回数が並ぶので、同じならタップするだけ
+・ウェイト・自重・有酸素に対応。自分の種目も追加できる
+・休憩タイマーつき。通知でお知らせ
+・よく使うメニューは「マイセット」に保存
+
+■ ふり返る
+・カレンダーで記録した日がひと目でわかる
+・種目ごとの推定1RMと最大重量のグラフ
+・体重の記録とグラフ
+・自己ベストと連続記録
+
+■ シェアする
+・写真にVolume・Time・最大重量などをのせた投稿画像を作れる
+・9:16／4:5／透明ステッカー。フォントや配置も選べる
+・タイムラインに投稿して、いいね・コメント・フォロー
+
+■ Zymlog ELITE（有料）
+・筋力・体重グラフを年・全期間で
+・マイセットを20個まで（無料は3個）
+・投稿画像のフォントを10種類から（無料は3種類）
+・投稿画像のロゴ・アプリ名を消せる
+月額480円、年額3,800円（年額ははじめての方に7日間無料）。期間が終わる24時間前までに解約しない限り自動で更新されます。解約はiPhoneの「設定」＞Apple ID＞「サブスクリプション」から。
+
+利用規約：https://zymlogapp.com/terms
+プライバシーポリシー：https://zymlogapp.com/privacy"
+6843039031,طريق العمرة,SUMOU AL-SHARQ LLC,Travel,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A9/id6843039031?uo=4,com.tariqalumrah.app,"طريق العمرة هو رفيقك المتكامل لتخطيط وحجز رحلة الحج والعمرة بكل يسر وطمأنينة. استعرض باقات الحج والعمرة والرحلات الجماعية، واحجز إقامتك في أفضل الفنادق القريبة من الحرمين الشريفين في مكة المكرمة والمدينة المنورة، وتابع تفاصيل رحلتك خطوة بخطوة.
+
+المميزات:
+• باقات متنوعة للعمرة والحج والرحلات الجماعية مع تفاصيل كاملة للأسعار والخدمات.
+• برامج يومية (مسار الرحلة) توضّح كل محطة من محطات رحلتك.
+• فنادق مختارة في مكة المكرمة والمدينة المنورة مع الصور والمرافق والمسافة من الحرم.
+• حجز سريع وسهل ومتابعة حالة الحجوزات (مؤكد، قيد المعالجة، مكتمل).
+• حفظ الباقات والفنادق المفضلة للرجوع إليها لاحقاً.
+• ملف شخصي لإدارة بياناتك وحجوزاتك ومستنداتك.
+• دعم فني ومركز مساعدة للإجابة عن استفساراتك.
+• واجهة عربية كاملة مع دعم اللغتين الإنجليزية والكردية.
+
+خطط لرحلتك الروحانية بثقة مع طريق العمرة."
+6842506839,وِرد — مواقيت وأذكار,Software Art COMPANY,Lifestyle,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/%D9%88-%D8%B1%D8%AF-%D9%85%D9%88%D8%A7%D9%82%D9%8A%D8%AA-%D9%88%D8%A3%D8%B0%D9%83%D8%A7%D8%B1/id6842506839?uo=4,sa.softwareart.wird,"وِرد رفيقك اليومي: مواقيت الصلاة، والتاريخ الهجري، والقبلة، والأذكار والأدعية والأحاديث، والمصحف — في مساحة هادئة بلا إعلانات ولا صور ولا موسيقى، ولا حساب ولا تتبّع.
+
+مواقيت دقيقة
+• مواقيت الصلاة لمدينتك تُحسب في جهازك: بتقويم أم القرى في المملكة، وبالطريقة المعتمدة في بلدك خارجها.
+• عدّ تنازلي للصلاة القادمة والشروق، و«مضى على الأذان»، و«باقي على خروج الوقت».
+• الضحى ومنتصف الليل والثلث الأخير من الليل.
+• يتأكد من موقعك كلما فتحته، فتتحدّث المواقيت تلقائيًا عند سفرك.
+
+التاريخ الهجري
+• الهجري أولًا مع الميلادي، وتقويم شهري بالمناسبات وأيام صيام التطوع، وعدّ تنازلي لرمضان والعيدين ويوم عرفة.
+
+تنبيهات تتحكم فيها كلها
+• الأذان لكل صلاة، وقبل الأذان، والإقامة، وقبل خروج الوقت، والشروق، ومنبّه الفجر.
+• أذكار الصباح والمساء والنوم، وسورة الكهف وآخر ساعة يوم الجمعة، وتذكير صيام الاثنين والخميس والأيام البيض.
+• في رمضان: قبل الإفطار، وقبل انتهاء السحور، وليالي الوتر من العشر الأواخر.
+
+الويدجت وشاشة القفل
+• الصلاة القادمة بعدّ تنازلي حيّ على الشاشة الرئيسية وشاشة القفل.
+• دعاء اليوم مع وِردك من المصحف، وسبحة تعدّ بها دون فتح التطبيق.
+
+الأذكار والأدعية والأحاديث — من مصادر موثوقة
+• أذكار «حصن المسلم» كاملة بعدّاد لكل ذكر.
+• أدعية من القرآن الكريم بخط مصحف المدينة، وأدعية من السنة.
+• أكثر من 3500 حديث مع شرحها ودرجتها، وبحث يعمل دون إنترنت.
+• حديث اليوم، ودعاء اليوم، وسنّة اليوم، واسم من أسماء الله الحسنى كل يوم.
+• كل نص مع مصدره.
+
+المصحف
+• صفحات مصحف المدينة مع التلاوات والتفسير والبحث والعلامات، وخطة «ختمتي» بورد يومي.
+
+وأيضًا
+• القبلة بالبوصلة، وأورادي، وسجل صلاتي، ودليل الوضوء والصلاة، والحج والعمرة، وحاسبة الزكاة.
+• شارك أي ذكر أو دعاء أو حديث بطاقةً جميلة.
+• وضع داكن، ووضع كبار السن، ويعمل دون إنترنت عدا المصحف."
+6842480338,单词宠物-离线背单词,"Suzhou Danchen Information Technology Co., Ltd",Education,0,USD,2026-12-26T08:00:00Z,us,https://apps.apple.com/us/app/%E5%8D%95%E8%AF%8D%E5%AE%A0%E7%89%A9-%E7%A6%BB%E7%BA%BF%E8%83%8C%E5%8D%95%E8%AF%8D/id6842480338?uo=4,vip.wu.wordpet,"背单词，也可以像养一只小宠物。
+
+「单词宠物」是一款专为小学英语学习打造的离线背单词与宠物养成应用。每背会一个单词，你的专属小宠物就长大一点、吃得饱一点。它不需要网络、没有广告打扰，孩子随时打开就能学。
+
+【宠物养成，越背越有劲】
+背对单词，宠物获得食物和积分；连续打卡，宠物升级成长、解锁新造型。孩子不再是“被要求背”，而是主动想学——因为小宠物在等它。
+
+【译林版·苏教英语教材同步】
+译林版和苏教英语教材3-6年级单词同步！词表完整覆盖三年级上册至六年级下册（共 8 册、1,141 个同步词汇），与课堂单元一一对应。每个单词均配有原创卡通配图、英式与美式标准发音、音标和词义。
+
+【完全离线，随时随地】
+词表、图片、发音全部打包在应用内。飞机上、旅途中、没有 WiFi 的地方，打开就能流畅学，零流量消耗。
+
+【科学复习】
+基于遗忘曲线自动安排复习节奏，易错词智能回流巩固，记得更牢。
+
+【纯净守护，家长安心】
+· 零广告、零弹窗打扰，界面大字号大按钮专为儿童优化
+· 免注册即可完整离线使用，学习进度默认保存在本机
+· 支持可选家长邮箱云备份，换设备进度不丢失，亦支持应用内一键注销并彻底删除云端数据
+
+单词宠物，让背单词变成一件孩子自己想做的事。"
+6842592356,BookFort: Create Storybooks,"Googly, LLC",Education,0,USD,2026-12-25T08:00:00Z,us,https://apps.apple.com/us/app/bookfort-create-storybooks/id6842592356?uo=4,app.bookfort,"Write a story together with friends and family. In BookFort, young authors turn their own ideas into illustrated picture books—writing solo or co-authoring with a sibling, cousin, or friend. Every word comes from the kids themselves, with no ads, no public profiles, and no open chat.
+
+Siblings can co-author from their own profiles in the same family. To write with a friend or cousin in another household, grown-ups share an expiring invite code and approve who joins the book. Take turns writing pages to surprise each other with what happens next, or write two different endings to see where each author takes the story.
+
+START WITH A LITTLE ""WHAT IF?""
+What if a dragon was afraid of the dark? What if your dog found a jetpack? Pick a Story Spark or bring your own idea. Give your characters names, describe what makes them special, and choose an illustration style for their world.
+
+WRITE, SPEAK, AND ILLUSTRATE EACH PAGE
+Type the story or use on-device voice dictation to tell it out loud. If a young author gets stuck, they can ask Hoot for a gentle question or prompt—never written for them. They can also review spelling and grammar suggestions and choose what to change. When a page is ready, use AI illustration tools to paint the characters and scene in a consistent style.
+
+READ IT TOGETHER AND KEEP A COPY
+Open the finished book for a bedtime read or listen to pages aloud. Save a printable 8×8"" PDF to keep, print, or share with family. You can preview The Moon Dragon right from the welcome screen to see how a finished BookFort book looks.
+
+A BOOKSHELF FOR EACH YOUNG AUTHOR
+In Parent Studio, a grown-up can set up child profiles, open the family's books, and manage or revoke friend invitations anytime. Each child can choose a nickname and an avatar, and families can add an optional 4-digit story PIN for shared devices.
+
+SAFE BY DESIGN
+• 100% kid-authored: Hoot only coaches and illustrates
+• No ads, no public feeds, and no open chat
+• On-device voice dictation
+• Parent-approved invites and controls in Parent Studio
+
+BOOKFORT PLUS
+BookFort includes a monthly AI illustration allowance. BookFort Plus is an optional, paid, auto-renewing subscription that increases that allowance. Price and billing period are shown before purchase. Payment is charged to your Apple Account at confirmation of purchase and renews automatically unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in your Apple Account settings.
+
+Privacy Policy: https://bookfort.app/privacy
+Terms of Use (Apple Standard EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+BookFort Service Terms: https://bookfort.app/terms"
+6842594839,Myndory: Smart Memory Vault,Chamod Madhusanka,Productivity,0,USD,2026-12-25T08:00:00Z,us,https://apps.apple.com/us/app/myndory-smart-memory-vault/id6842594839?uo=4,com.myndory.app,"Myndory is your private second brain. Save the moments, dates, people, documents and passwords that matter, and find any of it again by simply asking.
+
+When does my car insurance renew? What did Emma say she wanted for her birthday? Where's the TV warranty? Myndory remembers, so you don't have to.
+
+ASK MYNDORY
+Ask in plain words and get an answer from what you've saved. Myndory's AI knows your memories, reminders and people, and shows you where each answer came from.
+
+CAPTURE
+Paste a message, an email or a screenshot. Myndory pulls out the dates, reminders and details about people, and you tick what to save.
+
+SCAN BILLS AND RECEIPTS
+Snap a bill, receipt or warranty card. Myndory reads it and fills in the title, date and category for you to check, then saves it as a memory or a reminder.
+
+DOCUMENTS
+Keep your passport, licence, insurance and warranties in folders. Documents stay on your phone, and their text is read on the device so you can search them.
+
+MEMORIES
+Keep trips, receipts, medical notes, gift ideas and links in one place. Add photos and files, and browse everything by date on your timeline. ""On this day"" brings back what happened a year ago.
+
+REMINDERS
+Renewals, bills, birthdays and check-ups. Repeat them daily, weekly, monthly or yearly, and get alerts on the day or days ahead.
+
+PEOPLE
+Remember the little things about the people you love: birthdays, likes, allergies, sizes and the memories you share. Link memories, reminders and notes to the person they're about.
+
+NOTES
+Jot down links, lists and quick details in seconds, add tables for shopping lists or expenses, and pin the ones you need often.
+
+PASSWORD VAULT
+Store logins, bank accounts, cards, Wi-Fi, ID documents and secure notes. Scan a card to fill in its details, or import passwords from a CSV file. Your vault is encrypted on your phone with a passphrase only you know, and unlocks with a PIN or Face ID. We store only the locked version, so we can't read it. Password health shows weak and reused passwords.
+
+PRIVATE BY DESIGN
+• Your vault is encrypted on your device before it's saved
+• Your vault and documents are never sent to AI features
+• Sign in with Apple, Google or email
+• Delete your account and all your data at any time, right from the app
+
+WORKS OFFLINE
+Everything you save is available with no connection, and changes sync automatically when you're back online.
+
+MYNDORY PREMIUM
+Myndory is free to use, with a daily AI allowance. Premium adds about 100 AI chats and 50 scans a month, lets Ask Myndory add and change items for you, 2 GB for photos and files, alerts before documents expire, and look-backs at past weeks and months. Choose monthly or yearly, both with a 7-day free trial.
+
+Payment is charged to your Apple Account when you confirm the purchase, or when the free trial ends. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel any time in your Apple Account settings.
+
+Privacy policy: https://myndory.com/privacy-policy
+Terms of use: https://myndory.com/terms-of-use
+Questions or ideas? We'd love to hear from you at myndory.com/support"
+6842477470,Ourlime,Uptech Incorporated Ltd,Social Networking,0,USD,2026-12-25T08:00:00Z,us,https://apps.apple.com/us/app/ourlime/id6842477470?uo=4,com.ourlime.app,"Ourlime is a social and community platform designed to help people connect, communicate, share content, learn, and discover new opportunities in one place.
+
+With Ourlime, you can:
+
+Connect with friends and other users
+Share posts, photos, videos, and updates
+Discover short-form videos through Limes
+Join and participate in communities based on your interests
+Chat and communicate with other users
+Create and interact with engaging content
+Explore learning and educational opportunities
+Build your profile and connect with people who share similar interests
+
+Ourlime brings social interaction, communities, entertainment, and learning together in a simple and accessible platform.
+
+Whether you want to keep up with friends, discover new content, join meaningful communities, or learn something new, Ourlime gives you one place to stay connected.
+
+Join Ourlime and become part of a growing community."
